@@ -1,43 +1,37 @@
 [
  {
-  "id": "3c6728c1bfd19879",
-  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "id": "a4c3fb2f4ae04137",
+  "title": "FCC approves SpaceX plan to put AI data centers in space",
   "topic": "ai",
-  "story": "gpt-6-protein-design",
-  "score": 9,
+  "story": "space-ai-datacenters",
+  "score": 8,
   "raw_score": 9,
-  "weight": 1.0,
-  "reason": "Frontier-lab announcement of GPT-6 protein-design capability with lab-validated binding results is frontier-shifting.",
+  "weight": 0.9,
+  "reason": "Regulatory approval for space-based AI infrastructure is a frontier-shifting development.",
   "sources": [
    {
-    "source": "openai",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "published": "Tue, 24 Nov 2026 13:00:00 GMT"
-   },
-   {
-    "source": "hn",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-    "summary": "<p>Article URL: <a href=\"https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/\">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50634658\">https://news.ycombinator.com/item?id=50634658</a></p> <p>Points: 168</p> <p># Comments: 40</p>",
-    "published": "Tue, 24 Nov 2026 21:02:22 +0000"
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+    "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
+    "published": "Wed, 25 Nov 2026 20:56:44 +0000"
    }
   ]
  },
  {
-  "id": "832b59fd38834106",
-  "title": "Italy\u2019s UniCredit launches six-year bitcoin certificate with gains capped at 65%",
-  "topic": "bitcoin",
-  "story": "unicredit-bitcoin-certificate",
+  "id": "707319c903aa5aba",
+  "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
+  "topic": "ai",
+  "story": "nvidia-credit-downgrade",
   "score": 7,
-  "raw_score": 7,
-  "weight": 1.0,
-  "reason": "Major bank bringing a bitcoin product to roughly 8 million retail customers is a notable adoption milestone.",
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "Potential credit downgrade for a key AI hardware supplier is a significant market signal.",
   "sources": [
    {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/business/2026/11/25/italy-s-unicredit-debuts-six-year-bitcoin-certificate-with-100-capital-protection-and-65-cap",
-    "summary": "UniCredit brings bitcoin investing to its roughly 8 million retail customers in Italy, offering them a six-year product that caps the redemption value but promises to return their capital.",
-    "published": "Wed, 25 Nov 2026 11:51:54 +0000"
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+    "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
+    "published": "Wed, 25 Nov 2026 22:44:32 +0000"
    }
   ]
  }

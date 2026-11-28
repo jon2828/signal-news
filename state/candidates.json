@@ -266,20 +266,6 @@
   ]
  },
  {
-  "id": "66287db3ab0f9a75",
-  "title": "Predicting LoRA size for any dataset",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://engram.com/blog/lora-size",
-    "summary": "<p>Article URL: <a href=\"https://engram.com/blog/lora-size\">https://engram.com/blog/lora-size</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50635783\">https://news.ycombinator.com/item?id=50635783</a></p> <p>Points: 13</p> <p># Comments: 0</p>",
-    "published": "Tue, 24 Nov 2026 22:34:29 +0000"
-   }
-  ]
- },
- {
   "id": "8137568c5ca5cab5",
   "title": "Allstate suffers multi-day tech outage ahead of Thanksgiving",
   "topic": "ai",
@@ -588,292 +574,6 @@
     "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3AEQ9Y8JV78QH3H8M1G3403/analitycs2021-hype-1.jpg\" alt=\"Franklin Templeton makes room for HYPE in crypto index ETF\" class=\"type:primaryImage\"></p><p>The addition comes as US spot investment products tracking Hyperliquid\u2019s native token reach $266.5 million in assets under management.</p>",
     "published": "Fri, 27 Nov 2026 21:15:29 +0000"
-   }
-  ]
- },
- {
-  "id": "6571f4f6b23a50cf",
-  "title": "Tell HN: Lots of Ask HNs again",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://news.ycombinator.com/item?id=50649864",
-    "summary": "<p>There have been questions about why the /ask page (<a href=\"https://news.ycombinator.com/ask\">https://news.ycombinator.com/ask</a>) was running dry of Ask HN posts - e.g.:<p><i>Ask HN: Why is Ask HN only showing me 14 posts?</i> - <a href=\"https://news.ycombinator.com/item?id=49984484\">https://news.ycombinator.com/item?id=49984484</a> - Oct 2026 (47 comments)<p><i>Ask HN: Why is pagination gone on \"Ask HN\", and showing only 19 items?</i> - <a href=\"https://news.ycombinator.com/item?id=50280719\">https://news.ycombinator.com/item?id=50280719</a> - Oct 2026 (3 comments)<p>I believe I found the",
-    "published": "Thu, 26 Nov 2026 00:43:34 +0000"
-   }
-  ]
- },
- {
-  "id": "0452d68d882789d3",
-  "title": "Jev is probably Qwen3.5-35B-A3B",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://modaic.dev/blog/latency-doesnt-lie",
-    "summary": "<p>Article URL: <a href=\"https://modaic.dev/blog/latency-doesnt-lie\">https://modaic.dev/blog/latency-doesnt-lie</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50648823\">https://news.ycombinator.com/item?id=50648823</a></p> <p>Points: 212</p> <p># Comments: 59</p>",
-    "published": "Wed, 25 Nov 2026 22:57:04 +0000"
-   }
-  ]
- },
- {
-  "id": "a1356d98cece1a51",
-  "title": "Bare Metal Qwen",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
-    "summary": "<p>Article URL: <a href=\"https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os\">https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50648365\">https://news.ycombinator.com/item?id=50648365</a></p> <p>Points: 59</p> <p># Comments: 7</p>",
-    "published": "Wed, 25 Nov 2026 22:15:34 +0000"
-   }
-  ]
- },
- {
-  "id": "a75c867081d2bf20",
-  "title": "Deploying a payphone on a tiny Pacific Island",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
-    "summary": "<p>Article URL: <a href=\"https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/\">https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50648323\">https://news.ycombinator.com/item?id=50648323</a></p> <p>Points: 30</p> <p># Comments: 0</p>",
-    "published": "Wed, 25 Nov 2026 22:12:25 +0000"
-   }
-  ]
- },
- {
-  "id": "f63f4cad14680799",
-  "title": "Much shorter version of GRH Lean verification from Anthropic",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/lsernau/grh-lean",
-    "summary": "<p>Article URL: <a href=\"https://github.com/lsernau/grh-lean\">https://github.com/lsernau/grh-lean</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50648050\">https://news.ycombinator.com/item?id=50648050</a></p> <p>Points: 261</p> <p># Comments: 117</p>",
-    "published": "Wed, 25 Nov 2026 21:48:10 +0000"
-   }
-  ]
- },
- {
-  "id": "0cd0a8c6d8b0d0d5",
-  "title": "Defang Security Incident",
-  "topic": "both",
-  "source_count": 2,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://defang.io/blog/post/security-incident-november-2026/",
-    "summary": "<p>Article URL: <a href=\"https://defang.io/blog/post/security-incident-november-2026/\">https://defang.io/blog/post/security-incident-november-2026/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50648035\">https://news.ycombinator.com/item?id=50648035</a></p> <p>Points: 56</p> <p># Comments: 19</p>",
-    "published": "Wed, 25 Nov 2026 21:47:16 +0000"
-   },
-   {
-    "source": "hn",
-    "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-    "summary": "<p>Article URL: <a href=\"https://1password.com/blog/update-on-nov-2026-security-incident\">https://1password.com/blog/update-on-nov-2026-security-incident</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50644817\">https://news.ycombinator.com/item?id=50644817</a></p> <p>Points: 1123</p> <p># Comments: 483</p>",
-    "published": "Wed, 25 Nov 2026 17:18:26 +0000"
-   }
-  ]
- },
- {
-  "id": "dc69597abec1a000",
-  "title": "The New York Times warns photographers not to update Photoshop over AI features",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-    "summary": "<p><a href=\"https://archive.ph/pcUgy\" rel=\"nofollow\">https://archive.ph/pcUgy</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50647673\">https://news.ycombinator.com/item?id=50647673</a></p> <p>Points: 194</p> <p># Comments: 131</p>",
-    "published": "Wed, 25 Nov 2026 21:18:02 +0000"
-   }
-  ]
- },
- {
-  "id": "bc2737d3be642da2",
-  "title": "Slow Ubuntu security response times",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
-    "summary": "<p>Article URL: <a href=\"https://www.openwall.com/lists/oss-security/2026/11/25/9\">https://www.openwall.com/lists/oss-security/2026/11/25/9</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50647181\">https://news.ycombinator.com/item?id=50647181</a></p> <p>Points: 134</p> <p># Comments: 55</p>",
-    "published": "Wed, 25 Nov 2026 20:38:00 +0000"
-   }
-  ]
- },
- {
-  "id": "0e01e5db69b904cf",
-  "title": "Nfs2root: A 12-year-old pre-auth remote root in the Linux kernel's NFS server",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://opensec.in/blog/nfs2root-cve-2026-99362",
-    "summary": "<p>Article URL: <a href=\"https://opensec.in/blog/nfs2root-cve-2026-99362\">https://opensec.in/blog/nfs2root-cve-2026-99362</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50647161\">https://news.ycombinator.com/item?id=50647161</a></p> <p>Points: 80</p> <p># Comments: 26</p>",
-    "published": "Wed, 25 Nov 2026 20:35:50 +0000"
-   }
-  ]
- },
- {
-  "id": "601d91d3e4b0113e",
-  "title": "72-hour fasting can reset your immune system, USC study shows",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/",
-    "summary": "<p>Article URL: <a href=\"https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/\">https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50647158\">https://news.ycombinator.com/item?id=50647158</a></p> <p>Points: 155</p> <p># Comments: 109</p>",
-    "published": "Wed, 25 Nov 2026 20:35:39 +0000"
-   }
-  ]
- },
- {
-  "id": "c31465abe4a576c3",
-  "title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://scottaaronson.blog/?p=10379",
-    "summary": "<p>See also <i>The matrix multiplication exponent is nine fourths [pdf]</i> - <a href=\"https://news.ycombinator.com/item?id=50637220\">https://news.ycombinator.com/item?id=50637220</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50646108\">https://news.ycombinator.com/item?id=50646108</a></p> <p>Points: 875</p> <p># Comments: 719</p>",
-    "published": "Wed, 25 Nov 2026 19:11:27 +0000"
-   }
-  ]
- },
- {
-  "id": "43822508a9505f7a",
-  "title": "Multiagent coding is the future",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/",
-    "summary": "<p>Article URL: <a href=\"https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/\">https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50645541\">https://news.ycombinator.com/item?id=50645541</a></p> <p>Points: 25</p> <p># Comments: 8</p>",
-    "published": "Wed, 25 Nov 2026 18:20:11 +0000"
-   }
-  ]
- },
- {
-  "id": "694a58f469665cf7",
-  "title": "Britain's ghost stations",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://spectator.com/article/britains-ghost-stations-are-fascinating/",
-    "summary": "<p><a href=\"https://archive.ph/pfVdX\" rel=\"nofollow\">https://archive.ph/pfVdX</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50645074\">https://news.ycombinator.com/item?id=50645074</a></p> <p>Points: 97</p> <p># Comments: 19</p>",
-    "published": "Wed, 25 Nov 2026 17:43:46 +0000"
-   }
-  ]
- },
- {
-  "id": "b209f0b86f39c8f4",
-  "title": "The polynomial Hirsch conjecture is false [pdf]",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
-    "summary": "<p>Article URL: <a href=\"https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf\">https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50644980\">https://news.ycombinator.com/item?id=50644980</a></p> <p>Points: 119</p> <p># Comments: 30</p>",
-    "published": "Wed, 25 Nov 2026 17:34:34 +0000"
-   }
-  ]
- },
- {
-  "id": "6b48cdab7a5fdaf1",
-  "title": "In C++, = default and {} are not the same constructor",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
-    "summary": "<p>Article URL: <a href=\"https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/\">https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50643199\">https://news.ycombinator.com/item?id=50643199</a></p> <p>Points: 108</p> <p># Comments: 168</p>",
-    "published": "Wed, 25 Nov 2026 15:20:15 +0000"
-   }
-  ]
- },
- {
-  "id": "f13df2f7366e7faa",
-  "title": "I checked Clojure's core with Lean and found unreported bugs",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://s.conao3.com/blog/2026/e4f733",
-    "summary": "<p>Article URL: <a href=\"https://s.conao3.com/blog/2026/e4f733\">https://s.conao3.com/blog/2026/e4f733</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50642939\">https://news.ycombinator.com/item?id=50642939</a></p> <p>Points: 184</p> <p># Comments: 64</p>",
-    "published": "Wed, 25 Nov 2026 14:56:52 +0000"
-   }
-  ]
- },
- {
-  "id": "707319c903aa5aba",
-  "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-    "published": "Wed, 25 Nov 2026 22:44:32 +0000"
-   }
-  ]
- },
- {
-  "id": "a4c3fb2f4ae04137",
-  "title": "FCC approves SpaceX plan to put AI data centers in space",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-    "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-    "published": "Wed, 25 Nov 2026 20:56:44 +0000"
-   }
-  ]
- },
- {
-  "id": "dc85126b0ac71765",
-  "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-    "published": "Wed, 25 Nov 2026 20:03:27 +0000"
-   }
-  ]
- },
- {
-  "id": "fb5a7d58c9a946b0",
-  "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-    "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-    "published": "Wed, 25 Nov 2026 19:54:57 +0000"
    }
   ]
  },
@@ -3122,20 +2822,6 @@
   ]
  },
  {
-  "id": "9a8b0f45adbf3a86",
-  "title": "Bitcoin miner CleanSpark swings to $987 million annual loss as BTC production declines",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/business/2026-11-24-bitcoin-miner-cleanspark-swings-987-million-annual-loss-btc-production-declines-446061",
-    "summary": "CleanSpark's annual revenue fell 25% as the bitcoin miner continues to shift toward AI infrastructure.",
-    "published": "Tue, 24 Nov 2026 22:10:45 +0000"
-   }
-  ]
- },
- {
   "id": "201a8598655310f3",
   "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
   "topic": "bitcoin",
@@ -3412,6 +3098,300 @@
     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
     "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "03a68ec4a4a17f22",
+  "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "coindesk",
+    "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+    "published": "Sat, 28 Nov 2026 19:06:11 +0000"
+   }
+  ]
+ },
+ {
+  "id": "28ba82f0fcb5b2a6",
+  "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "coindesk",
+    "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+    "published": "Sat, 28 Nov 2026 16:01:54 +0000"
+   }
+  ]
+ },
+ {
+  "id": "8adadee4146720b1",
+  "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+    "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
+    "published": "Sat, 28 Nov 2026 22:09:15 +0000"
+   }
+  ]
+ },
+ {
+  "id": "d3c05a9ccbd176e2",
+  "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+    "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
+    "published": "Sat, 28 Nov 2026 20:33:47 +0000"
+   }
+  ]
+ },
+ {
+  "id": "2eb926d006c0440c",
+  "title": "CZ says Netflix\u2019s \u2018The Altruists\u2019 is \u2018basically defamation,\u2019 says he is talking to lawyers",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+    "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
+    "published": "Sat, 28 Nov 2026 15:16:48 +0000"
+   }
+  ]
+ },
+ {
+  "id": "7e44fa4e8d4d5015",
+  "title": "PocketBase has moved off GitHub",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "summary": "<p>Article URL: <a href=\"https://github.com/pocketbase/pocketbase/issues/7872\">https://github.com/pocketbase/pocketbase/issues/7872</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682659\">https://news.ycombinator.com/item?id=50682659</a></p> <p>Points: 49</p> <p># Comments: 20</p>",
+    "published": "Sat, 28 Nov 2026 22:12:15 +0000"
+   }
+  ]
+ },
+ {
+  "id": "862b503ec34e5908",
+  "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://trost.co/venndetta/",
+    "summary": "<p>Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out:<p><a href=\"https://trost.co/venndetta/\" rel=\"nofollow\">https://trost.co/venndetta/</a><p>Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts.<p>Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 fo",
+    "published": "Sat, 28 Nov 2026 21:47:13 +0000"
+   }
+  ]
+ },
+ {
+  "id": "7249d1ef88e7de92",
+  "title": "Show HN: Archive95, an independent archive of the early web",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://archive95.net/",
+    "summary": "<p>Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.<p>While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely.<p>The website contains features such ",
+    "published": "Sat, 28 Nov 2026 21:17:51 +0000"
+   }
+  ]
+ },
+ {
+  "id": "59ed202eb6650655",
+  "title": "Connect to a livestream and make a robot toss balls",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://balltoss.comma.ai/",
+    "summary": "<p>Article URL: <a href=\"https://balltoss.comma.ai/\">https://balltoss.comma.ai/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682041\">https://news.ycombinator.com/item?id=50682041</a></p> <p>Points: 11</p> <p># Comments: 1</p>",
+    "published": "Sat, 28 Nov 2026 21:07:14 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a8ab4d23dc626fd2",
+  "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+    "summary": "<p>Article URL: <a href=\"https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html\">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681878\">https://news.ycombinator.com/item?id=50681878</a></p> <p>Points: 14</p> <p># Comments: 13</p>",
+    "published": "Sat, 28 Nov 2026 20:47:38 +0000"
+   }
+  ]
+ },
+ {
+  "id": "b48e4b0df7f3aa26",
+  "title": "Show HN: I made a tiny live replica of SFO",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://tinysfo.com/",
+    "summary": "<p>Hey all!<p>For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681616\">https://news.ycombinator.com/item?id=50681616</a></p> <p>Points: 191</p> <p># Comments: 73</p>",
+    "published": "Sat, 28 Nov 2026 20:19:37 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a13d283d3b40fd3e",
+  "title": "Gmail \"Send as\" ends January 2027",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "summary": "<p>Article URL: <a href=\"https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681509\">https://news.ycombinator.com/item?id=50681509</a></p> <p>Points: 200</p> <p># Comments: 147</p>",
+    "published": "Sat, 28 Nov 2026 20:07:37 +0000"
+   }
+  ]
+ },
+ {
+  "id": "5e6d8975877282a5",
+  "title": "Language Modeling Is Compression [pdf]",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "summary": "<p>Article URL: <a href=\"https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf\">https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681474\">https://news.ycombinator.com/item?id=50681474</a></p> <p>Points: 50</p> <p># Comments: 10</p>",
+    "published": "Sat, 28 Nov 2026 20:03:12 +0000"
+   }
+  ]
+ },
+ {
+  "id": "4acaca93fa1c7939",
+  "title": "Show HN: Pippin \u2013 Message your agents from any device",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://pippin.chat",
+    "summary": "<p>Hi guys,<p>Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.<p>It's free, no account is needed and it's end-to-end encrypted.<p>Let me know if you have any issues or questions.<p>Thanks, Chris</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680411\">https://news.ycombinator.com/item?id=50680411</a></p> <p>Points: 9</p> <p># Comments: 1</p>",
+    "published": "Sat, 28 Nov 2026 18:17:58 +0000"
+   }
+  ]
+ },
+ {
+  "id": "f21c43c15a636dea",
+  "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "summary": "<p>Article URL: <a href=\"https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680175\">https://news.ycombinator.com/item?id=50680175</a></p> <p>Points: 139</p> <p># Comments: 74</p>",
+    "published": "Sat, 28 Nov 2026 17:53:53 +0000"
+   }
+  ]
+ },
+ {
+  "id": "1d21ac61bcaab777",
+  "title": "Computer Disease (2020)",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "summary": "<p>Article URL: <a href=\"https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679708\">https://news.ycombinator.com/item?id=50679708</a></p> <p>Points: 177</p> <p># Comments: 63</p>",
+    "published": "Sat, 28 Nov 2026 17:12:25 +0000"
+   }
+  ]
+ },
+ {
+  "id": "040dc1c2ba3f686d",
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/TimSweeneyEpic/status/2126682647862862063\">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678901\">https://news.ycombinator.com/item?id=50678901</a></p> <p>Points: 546</p> <p># Comments: 208</p>",
+    "published": "Sat, 28 Nov 2026 15:55:54 +0000"
+   }
+  ]
+ },
+ {
+  "id": "7bceaa832e2dadab",
+  "title": "Iran reportedly used Starlink in military operations against U.S.",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "published": "Sat, 28 Nov 2026 22:28:01 +0000"
+   }
+  ]
+ },
+ {
+  "id": "82207b12919d663e",
+  "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+    "published": "Sat, 28 Nov 2026 20:45:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "5abb7c7837008dae",
+  "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "published": "Sat, 28 Nov 2026 17:46:47 +0000"
+   }
+  ]
+ },
+ {
+  "id": "1fb67f66e9650711",
+  "title": "This new sports app is designed specifically for women\u2019s sports",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+    "summary": "A new sports app is looking to change the way fans engage with women\u2019s sports \u2014 without real-money gambling.",
+    "published": "Sat, 28 Nov 2026 16:43:39 +0000"
    }
   ]
  }
