@@ -1,37 +1,37 @@
 [
  {
-  "id": "bb17cc5df7531ce9",
-  "title": "Sens. Warren, Van Hollen lead push to scrap SEC\u2019s Regulation Crypto and innovation exemption",
+  "id": "06b5c9c1c54a5a7a",
+  "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
   "topic": "bitcoin",
-  "story": "sec-reg-crypto-pushback",
-  "score": 8,
+  "story": "binance-hack-recovery",
+  "score": 7,
   "raw_score": 8,
-  "weight": 1.0,
-  "reason": "High-profile political challenge to SEC's crypto regulatory framework by senior US senators.",
+  "weight": 0.9,
+  "reason": "Major resolution to a significant security incident involving a top-tier exchange.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-11-25-warren-van-hollen-lead-push-scrap-sec-regulation-crypto-innovation-exemption-446756",
-    "summary": "Sens. Warren and Van Hollen sent two letters to SEC Chair Atkins demanding he rescind the innovation exemption and Regulation Crypto.",
-    "published": "Wed, 25 Nov 2026 22:20:02 +0000"
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CRF7Q3J730C588BDSC03H1/hi-why-has-central-bank-of-brazil-included-crypto-assets-in-trade-balance-new-2.png\" alt=\"Binance completes withdrawal recovery four weeks after $6.3B hack\" class=\"type:primaryImage\"></p><p>The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft.</p>",
+    "published": "Thu, 26 Nov 2026 21:33:47 +0000"
    }
   ]
  },
  {
-  "id": "676a93d5845b1c5d",
-  "title": "Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections",
+  "id": "b064c2b2c510bc2a",
+  "title": "Tokenized Anthropic Holders Doubled in 3 Days",
   "topic": "bitcoin",
-  "story": "braiins-mining-attack",
-  "score": 8,
-  "raw_score": 8,
+  "story": "anthropic-tokenization",
+  "score": 7,
+  "raw_score": 7,
   "weight": 1.0,
-  "reason": "Duplicate of recent coverage regarding the same Braiins mining attack incident.",
+  "reason": "Notable adoption milestone for tokenized assets involving a frontier AI company.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
-    "summary": "Braiins warns that an attacker is redirecting miners' compute power to steal bitcoin mining rewards.",
-    "published": "Wed, 25 Nov 2026 19:37:10 +0000"
+    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-26-tokenized-anthropic-holders-doubled-in-3-days-446013",
+    "summary": "The Cash Leg Moves Onchain An onchain trade requires both the tokenized asset itself and an onchain payment that clears it. Most of this year\u2019s progress has been focused on the asset. Last week bank money started to move onchain too. Last Tuesday, Fed Governor Christopher Waller said that central bank money needs to stay [\u2026]",
+    "published": "Thu, 26 Nov 2026 17:32:00 +0000"
    }
   ]
  }
