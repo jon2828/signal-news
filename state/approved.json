@@ -1,37 +1,37 @@
 [
  {
-  "id": "a4c3fb2f4ae04137",
-  "title": "FCC approves SpaceX plan to put AI data centers in space",
-  "topic": "ai",
-  "story": "space-ai-datacenters",
+  "id": "bb17cc5df7531ce9",
+  "title": "Sens. Warren, Van Hollen lead push to scrap SEC\u2019s Regulation Crypto and innovation exemption",
+  "topic": "bitcoin",
+  "story": "sec-reg-crypto-pushback",
   "score": 8,
-  "raw_score": 9,
-  "weight": 0.9,
-  "reason": "Regulatory approval for space-based AI infrastructure is a frontier-shifting development.",
+  "raw_score": 8,
+  "weight": 1.0,
+  "reason": "High-profile political challenge to SEC's crypto regulatory framework by senior US senators.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-    "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-    "published": "Wed, 25 Nov 2026 20:56:44 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-11-25-warren-van-hollen-lead-push-scrap-sec-regulation-crypto-innovation-exemption-446756",
+    "summary": "Sens. Warren and Van Hollen sent two letters to SEC Chair Atkins demanding he rescind the innovation exemption and Regulation Crypto.",
+    "published": "Wed, 25 Nov 2026 22:20:02 +0000"
    }
   ]
  },
  {
-  "id": "707319c903aa5aba",
-  "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
-  "topic": "ai",
-  "story": "nvidia-credit-downgrade",
-  "score": 7,
+  "id": "676a93d5845b1c5d",
+  "title": "Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections",
+  "topic": "bitcoin",
+  "story": "braiins-mining-attack",
+  "score": 8,
   "raw_score": 8,
-  "weight": 0.9,
-  "reason": "Potential credit downgrade for a key AI hardware supplier is a significant market signal.",
+  "weight": 1.0,
+  "reason": "Duplicate of recent coverage regarding the same Braiins mining attack incident.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-    "published": "Wed, 25 Nov 2026 22:44:32 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
+    "summary": "Braiins warns that an attacker is redirecting miners' compute power to steal bitcoin mining rewards.",
+    "published": "Wed, 25 Nov 2026 19:37:10 +0000"
    }
   ]
  }
