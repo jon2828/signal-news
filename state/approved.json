@@ -1,43 +1,37 @@
 [
  {
-  "id": "313c61a20890712f",
-  "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
+  "id": "898e3c1f8e9537d5",
+  "title": "Bank of Japan official says stablecoins need reserve rules to preserve \u2018singleness of money\u2019",
   "topic": "bitcoin",
-  "story": "binance-hack-recovery",
-  "score": 9,
-  "raw_score": 9,
+  "story": "boj-stablecoin-rules",
+  "score": 7,
+  "raw_score": 7,
   "weight": 1.0,
-  "reason": "Major security incident resolution; full restoration of withdrawals after a $6.3 billion hack is a critical trust and market stability event.",
+  "reason": "Regulatory stance from a major central bank (BoJ) on stablecoin reserves and monetary fragmentation.",
   "sources": [
    {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-    "summary": "Binance says it has fully lifted withdrawal suspensions imposed after October\u2019s $6.3 billion hack, though a small number of networks remain paused for unrelated maintenance.",
-    "published": "Fri, 27 Nov 2026 04:45:47 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
+    "summary": "Japan\u2019s central bank warned that stablecoins and tokenized deposits need safeguards to prevent fragmentation across the financial system.",
+    "published": "Fri, 27 Nov 2026 10:45:02 +0000"
    }
   ]
  },
  {
-  "id": "ec46fa9b480f244c",
-  "title": "Brazil\u2019s stock exchange teams up with major banks to launch real-pegged stablecoin",
-  "topic": "bitcoin",
-  "story": "brazil-stablecoin-launch",
-  "score": 8,
+  "id": "31b137af76abed6d",
+  "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
+  "topic": "both",
+  "story": "discrete-log-algorithm",
+  "score": 7,
   "raw_score": 8,
-  "weight": 1.0,
-  "reason": "Major adoption milestone with a national stock exchange and major banks launching a real-pegged stablecoin.",
+  "weight": 0.9,
+  "reason": "Potential cryptographic breakthrough that could impact Bitcoin security if verified, warranting high attention.",
   "sources": [
    {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-    "summary": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
-    "published": "Fri, 27 Nov 2026 10:51:27 +0000"
-   },
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8ECVDEP6CX274CQ1JV8JWWX/stablecoin-delayed-launch.png\" alt=\"Brazil\u2019s stock exchange pushes stablecoin launch back to 2027\" class=\"type:primaryImage\"></p><p>Brazil\u2019s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027.</p>",
-    "published": "Fri, 27 Nov 2026 12:39:54 +0000"
+    "source": "hn",
+    "url": "https://eprint.iacr.org/2026/3020.pdf",
+    "summary": "<p>Article URL: <a href=\"https://eprint.iacr.org/2026/3020.pdf\">https://eprint.iacr.org/2026/3020.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665968\">https://news.ycombinator.com/item?id=50665968</a></p> <p>Points: 151</p> <p># Comments: 68</p>",
+    "published": "Fri, 27 Nov 2026 12:08:51 +0000"
    }
   ]
  }
