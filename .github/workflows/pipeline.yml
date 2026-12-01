@@ -88,3 +88,17 @@ jobs:
             echo "push failed after 3 attempts"
             exit 1
           fi
+
+      # Announce failures are recorded to a flag rather than exiting non-zero
+      # inside the pipeline step above (that step runs under `set -e`, so a hard
+      # exit there would skip the posts commit). Checked here, after the commit,
+      # so a dead X write path turns the run red instead of quietly going green.
+      - name: Fail loudly if X announcements failed
+        if: ${{ inputs.validate_only != true }}
+        run: |
+          if [ -f state/announce_failed.flag ]; then
+            echo "::error::X announcements are failing. The pipeline still published posts, but they were not announced."
+            cat state/announce_failed.flag
+            exit 1
+          fi
+          echo "No announcement failures."

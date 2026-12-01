@@ -13,6 +13,7 @@ import base64
 import hashlib
 import hmac
 import json
+import os
 import sys
 import urllib.parse
 import urllib.request
@@ -71,14 +72,19 @@ def main() -> int:
         return 0
 
     base_url = cfg.get("site_base_url", "").rstrip("/")
-    if not base_url:
-        print("[announce] site_base_url not set; cannot build links. Skipping.")
+    # Link posts cost ~13x a plain text post on X's pay-per-use pricing
+    # ($0.20 vs $0.015), so links are opt-in via config. Without a link the
+    # announcement is just the headline, which keeps the account affordable.
+    use_link = bool(cfg.get("announce_link", False))
+    if use_link and not base_url:
+        print("[announce] announce_link is on but site_base_url is not set. Skipping.")
         return 0
 
     announced_path = ROOT / "state" / "announced.json"
     announced = set(json.loads(announced_path.read_text())) if announced_path.exists() else set()
 
     posted = 0
+    failed = 0
     for p in sorted((ROOT / "posts").glob("*.md")):
         stem = p.stem
         if stem in announced:
@@ -92,10 +98,14 @@ def main() -> int:
         if not title:
             log_decision("announce_failed", json.dumps({"file": stem, "error": "no title found"}))
             continue
-        link = f"{base_url}/posts/{stem}"
-        # 280-char limit: trim the title to leave room for " — " + link + margin.
-        room = 280 - len(link) - 3
-        text = f"{title[:room]} — {link}"
+        if use_link:
+            link = f"{base_url}/posts/{stem}"
+            # 280-char limit: trim the title to leave room for " — " + link + margin.
+            room = 280 - len(link) - 3
+            text = f"{title[:room]} — {link}"
+        else:
+            # Headline only: no URL, so X bills the cheap plain-text rate.
+            text = title[:280]
         try:
             resp = post_to_x(text, creds)
             post_id = resp.get("data", {}).get("id", "?")
@@ -105,13 +115,25 @@ def main() -> int:
             log_decision("announced", json.dumps({"file": stem, "post_id": post_id, "text": text[:120]}))
             print(f"[announce] posted: {text[:70]}... (id {post_id})")
         except Exception as e:
+            failed += 1
             log_decision("announce_failed", json.dumps({"file": stem, "error": f"{type(e).__name__}: {e}"[:150]}))
             print(f"[announce] FAILED for {stem}: {type(e).__name__}: {str(e)[:100]}")
+
+    # X errors used to be swallowed here, so a dead write path (out of credits,
+    # revoked token) looked identical to a healthy run for eight days. Leave a
+    # flag behind so the workflow can fail loudly *after* it commits the posts.
+    flag = ROOT / "state" / "announce_failed.flag"
+    if failed:
+        detail = f"{failed} announcement(s) failed on the last run ({posted} posted). Check state/decisions log for the X API error."
+        flag.write_text(json.dumps({"failed": failed, "posted": posted, "detail": detail}, indent=1) + "\n")
+        print(f"[announce] {detail}")
+    elif flag.exists():
+        flag.unlink()
+        print("[announce] cleared announce_failed.flag (clean run)")
 
     print(f"[announce] {posted} new post(s) announced to X")
     return 0
 
 
 if __name__ == "__main__":
-    import os
     sys.exit(main())
