@@ -1,37 +1,19 @@
 [
  {
-  "id": "898e3c1f8e9537d5",
-  "title": "Bank of Japan official says stablecoins need reserve rules to preserve \u2018singleness of money\u2019",
+  "id": "8adadee4146720b1",
+  "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
   "topic": "bitcoin",
-  "story": "boj-stablecoin-rules",
+  "story": "tether-russian-stakeholder",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "Regulatory stance from a major central bank (BoJ) on stablecoin reserves and monetary fragmentation.",
+  "reason": "FT-sourced revelation of a named multibillion-dollar Tether stakeholder is a significant, credibly reported disclosure about the issuer's opaque ownership.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-    "summary": "Japan\u2019s central bank warned that stablecoins and tokenized deposits need safeguards to prevent fragmentation across the financial system.",
-    "published": "Fri, 27 Nov 2026 10:45:02 +0000"
-   }
-  ]
- },
- {
-  "id": "31b137af76abed6d",
-  "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-  "topic": "both",
-  "story": "discrete-log-algorithm",
-  "score": 7,
-  "raw_score": 8,
-  "weight": 0.9,
-  "reason": "Potential cryptographic breakthrough that could impact Bitcoin security if verified, warranting high attention.",
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://eprint.iacr.org/2026/3020.pdf",
-    "summary": "<p>Article URL: <a href=\"https://eprint.iacr.org/2026/3020.pdf\">https://eprint.iacr.org/2026/3020.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665968\">https://news.ycombinator.com/item?id=50665968</a></p> <p>Points: 151</p> <p># Comments: 68</p>",
-    "published": "Fri, 27 Nov 2026 12:08:51 +0000"
+    "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+    "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
+    "published": "Sat, 28 Nov 2026 22:09:15 +0000"
    }
   ]
  }
