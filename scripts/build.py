@@ -15,16 +15,49 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _common import ROOT, guarded_exit, kill_switch  # noqa: E402
 
+# Theme handling lives in ONE place: THEME_JS runs in <head> before the
+# stylesheet so there is no flash of the wrong theme, and THEME_HEAD bundles it
+# with the CSS so all four page templates pull the same block instead of each
+# keeping its own copy. Theme resolution order: saved choice, else the OS.
+THEME_JS = """
+(function(){var K='ut-theme',d=document.documentElement;
+try{var s=localStorage.getItem(K);
+if(s==='dark'||s==='light'){d.dataset.theme=s;}}catch(e){}
+function cur(){if(d.dataset.theme)return d.dataset.theme;
+return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+document.addEventListener('DOMContentLoaded',function(){
+var b=document.getElementById('theme-toggle');if(!b)return;
+function label(){var c=cur(),next=c==='dark'?'light':'dark';
+b.textContent=c==='dark'?'☀':'☾';
+b.setAttribute('aria-label','Switch to '+next+' mode');
+b.setAttribute('aria-pressed',c==='dark'?'true':'false');
+b.title='Switch to '+next+' mode';}
+label();
+b.addEventListener('click',function(){
+var next=cur()==='dark'?'light':'dark';
+d.dataset.theme=next;
+try{localStorage.setItem(K,next);}catch(e){}
+label();});});
+})();
+"""
+
 SITE_CSS = """
-:root{--accent:#333;--line:#ececec}
+:root{--bg:#fff;--fg:#262626;--hover:#111;--focus:#555;--muted:#777;--faint:#888;--body:#444;--li:#555;--line:#ececec;--border:#ddd;--accent:#333;color-scheme:light}
+:root[data-theme="dark"]{--bg:#111;--fg:#e6e6e6;--hover:#fff;--focus:#bbb;--muted:#9b9b9b;--faint:#8a8a8a;--body:#c2c2c2;--li:#b0b0b0;--line:#242424;--border:#333;--accent:#e6e6e6;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111;--fg:#e6e6e6;--hover:#fff;--focus:#bbb;--muted:#9b9b9b;--faint:#8a8a8a;--body:#c2c2c2;--li:#b0b0b0;--line:#242424;--border:#333;--accent:#e6e6e6;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0 auto;max-width:920px;padding:68px 40px 48px;background:#fff;color:#262626;font-family:Arial,Helvetica,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}a:hover{color:#111;text-decoration:underline;text-underline-offset:5px}a:focus-visible{outline:2px solid #555;outline-offset:5px}
-header.site{margin-bottom:60px}header h1{font-size:25px;font-weight:400;letter-spacing:-.5px;margin:0 0 10px}.tagline{font-size:15px;color:#777;max-width:530px;margin:0 0 22px}nav{display:flex;gap:25px;flex-wrap:wrap;font-size:13px;color:#777}nav a{padding:8px 0}
-.post{padding:0 0 48px;margin:0 0 48px;border-bottom:1px solid var(--line)}.meta{font-size:13px;color:#777;margin-bottom:16px}.post h2{font-size:26px;line-height:1.35;font-weight:400;letter-spacing:-.4px;margin:0 0 14px}.post>p{font-size:18px;color:#777;line-height:1.65;margin:0;max-width:760px}
-footer{font-size:12px;color:#888;padding-top:10px}.article{border:0}.article .post{border:0;margin:0;padding:0}.article-title{font-size:36px;font-weight:400;line-height:1.3;letter-spacing:-.7px;margin:0 0 22px}.article .post>p{color:#444;font-size:18px;margin:0 0 24px}.article h2,.article h3{font-weight:400;margin:32px 0 16px}.article li{margin:10px 0;color:#555}.article a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.article blockquote{margin:24px 0;padding:0 0 0 18px;border-left:2px solid #ddd;color:#555}.article blockquote p{margin:0;color:#555}.disclosure p{margin:20px 0}.disclosure h1{font-size:30px;font-weight:400}
+body{margin:0 auto;max-width:920px;padding:68px 40px 48px;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:hover{color:var(--hover);text-decoration:underline;text-underline-offset:5px}a:focus-visible{outline:2px solid var(--focus);outline-offset:5px}
+header.site{margin-bottom:60px}header h1{font-size:25px;font-weight:400;letter-spacing:-.5px;margin:0 0 10px}.tagline{font-size:15px;color:var(--muted);max-width:530px;margin:0 0 22px}nav{display:flex;gap:25px;flex-wrap:wrap;font-size:13px;color:var(--muted)}nav a{padding:8px 0}
+.theme-toggle{margin-left:auto;align-self:center;background:none;border:1px solid var(--line);color:var(--muted);font:inherit;font-size:13px;line-height:1;padding:7px 9px;border-radius:4px;cursor:pointer;-webkit-appearance:none;appearance:none}.theme-toggle:hover{color:var(--fg);border-color:var(--border)}.theme-toggle:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.post{padding:0 0 48px;margin:0 0 48px;border-bottom:1px solid var(--line)}.meta{font-size:13px;color:var(--muted);margin-bottom:16px}.post h2{font-size:26px;line-height:1.35;font-weight:400;letter-spacing:-.4px;margin:0 0 14px}.post>p{font-size:18px;color:var(--muted);line-height:1.65;margin:0;max-width:760px}
+footer{font-size:12px;color:var(--faint);padding-top:10px}.article{border:0}.article .post{border:0;margin:0;padding:0}.article-title{font-size:36px;font-weight:400;line-height:1.3;letter-spacing:-.7px;margin:0 0 22px}.article .post>p{color:var(--body);font-size:18px;margin:0 0 24px}.article h2,.article h3{font-weight:400;margin:32px 0 16px}.article li{margin:10px 0;color:var(--li)}.article a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.article blockquote{margin:24px 0;padding:0 0 0 18px;border-left:2px solid var(--border);color:var(--li)}.article blockquote p{margin:0;color:var(--li)}.disclosure p{margin:20px 0}.disclosure h1{font-size:30px;font-weight:400}
 @media(max-width:600px){body{padding:34px 24px}header.site{margin-bottom:46px}header h1{font-size:23px}.post{padding-bottom:34px;margin-bottom:34px}.post h2{font-size:23px}.post>p{font-size:16px}.article-title{font-size:29px}.article .post>p{font-size:17px}nav{gap:22px}}
 """
+
+THEME_HEAD = f"<script>{THEME_JS}</script><style>{SITE_CSS}</style>"
+
+THEME_BUTTON = '<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode"></button>'
 
 
 def parse_post(path: Path) -> dict | None:
@@ -341,12 +374,12 @@ def main() -> int:
              f'<meta name="viewport" content="width=device-width,initial-scale=1">'
              f'<title>Unspent Thoughts — AI and Bitcoin news that earned its place</title>'
              f'{head_meta(base_url=base_url, title="Unspent Thoughts — AI and Bitcoin news that earned its place", description=SITE_DESCRIPTION)}'
-             f'<style>{SITE_CSS}</style>{analytics}</head><body>'
+             f'{THEME_HEAD}{analytics}</head><body>'
              f'<header class="site">'
              f'<h1><a href="/">Unspent Thoughts</a></h1>'
              f'<p class="tagline">Bitcoin is scarce. Intelligence is becoming abundant. Time remains finite.</p>'
              f'<nav><a href="/">Posts</a><a href="/disclosure">How it works</a><a href="/feed.xml">RSS</a>'
-             f'<a href="https://x.com/UnspentThoughts">X</a></nav>'
+             f'<a href="https://x.com/UnspentThoughts">X</a>{THEME_BUTTON}</nav>'
              f'</header>'
              f'{items}'
              f'<footer>Selected, written, and checked by software. '
@@ -369,10 +402,10 @@ def main() -> int:
                 f'<meta name="viewport" content="width=device-width,initial-scale=1">'
                 f'<title>{title} — Unspent Thoughts</title>'
                 f'{head_meta(base_url=base_url, title=raw_title, description=meta_description(excerpt_of(m)), path=post_path, og_type="article")}'
-                f'<style>{SITE_CSS}</style>{analytics}</head><body>'
+                f'{THEME_HEAD}{analytics}</head><body>'
                 f'<header class="site">'
                    f'<h1><a href="/">Unspent Thoughts</a></h1>'
-                f'<nav><a href="/">← All posts</a><a href="/disclosure">How it works</a></nav>'
+                f'<nav><a href="/">← All posts</a><a href="/disclosure">How it works</a>{THEME_BUTTON}</nav>'
                 f'</header>'
                 f'<article class="post article">'
                 + ('<p style="display:inline-block;border:1px solid var(--accent);color:var(--accent);'
@@ -391,9 +424,9 @@ def main() -> int:
                 f'<meta name="viewport" content="width=device-width,initial-scale=1">'
                 f'<title>Not found — Unspent Thoughts</title>'
                 f'<meta name="robots" content="noindex">'
-                f'<style>{SITE_CSS}</style></head>'
+                f'{THEME_HEAD}</head>'
                 f'<body><header class="site">'
-                f'<h1>Not found</h1></header>'
+                f'<h1>Not found</h1><nav>{THEME_BUTTON}</nav></header>'
                 f'<p>The page you asked for does not exist. '
                 f'<a href="/">Back to Unspent Thoughts</a>.</p></body></html>')
     (dist / "404.html").write_text(notfound)
@@ -419,10 +452,10 @@ def main() -> int:
                        f'<meta name="viewport" content="width=device-width,initial-scale=1">'
                        f'<title>How this site works — Unspent Thoughts</title>'
                        f'{head_meta(base_url=base_url, title="How this site works", description=DISCLOSURE_DESCRIPTION, path="/disclosure")}'
-                       f'<style>{SITE_CSS}</style>{analytics}</head><body>'
+                       f'{THEME_HEAD}{analytics}</head><body>'
                        f'<header class="site">'
                        f'<h1><a href="/">Unspent Thoughts</a></h1>'
-                       f'<nav><a href="/">← All posts</a></nav>'
+                       f'<nav><a href="/">← All posts</a>{THEME_BUTTON}</nav>'
                        f'</header>'
                        f'<div class="post disclosure">'
                        f'<h1 class="article-title">How this site works</h1>'
