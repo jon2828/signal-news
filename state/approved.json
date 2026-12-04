@@ -1,37 +1,67 @@
 [
  {
-  "id": "8f7497cdef2c9571",
-  "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-  "topic": "bitcoin",
-  "story": "binance-emergency-fund",
-  "score": 8,
+  "id": "7bf28fedb3c0e380",
+  "title": "Post-quantum cryptography is still safe",
+  "topic": "both",
+  "story": "post-quantum-crypto",
+  "score": 7,
   "raw_score": 8,
-  "weight": 1.0,
-  "reason": "Binance moving its entire Bitcoin emergency fund reserve is a significant infrastructure and trust signal.",
+  "weight": 0.9,
+  "reason": "Joint statement from major tech and AI companies on post-quantum security is highly relevant to Bitcoin and AI infrastructure.",
   "sources": [
    {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-    "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set.",
-    "published": "Mon, 30 Nov 2026 13:11:34 +0000"
+    "source": "hn",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "summary": "<p>Article URL: <a href=\"https://blog.cloudflare.com/pq-is-still-safe/\">https://blog.cloudflare.com/pq-is-still-safe/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50709585\">https://news.ycombinator.com/item?id=50709585</a></p> <p>Points: 100</p> <p># Comments: 14</p>",
+    "published": "Tue, 01 Dec 2026 01:34:31 +0000"
+   },
+   {
+    "source": "openai",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
+    "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+   },
+   {
+    "source": "hn",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "summary": "<p>Article URL: <a href=\"https://openai.com/index/joint-statement-post-quantum-cryptography/\">https://openai.com/index/joint-statement-post-quantum-cryptography/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50740554\">https://news.ycombinator.com/item?id=50740554</a></p> <p>Points: 176</p> <p># Comments: 95</p>",
+    "published": "Thu, 03 Dec 2026 03:58:00 +0000"
+   },
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg\" alt=\"Anthropic, Google, Microsoft join US push for post-quantum cryptography\" class=\"type:primaryImage\"></p><p>Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.</p>",
+    "published": "Thu, 03 Dec 2026 09:13:18 +0000"
+   },
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+    "summary": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
+    "published": "Thu, 03 Dec 2026 20:25:42 +0000"
    }
   ]
  },
  {
-  "id": "f835f19ea21a5b88",
-  "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-  "topic": "ai",
-  "story": "anthropic-model-delay",
-  "score": 8,
-  "raw_score": 9,
+  "id": "4debd8bd01343095",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "topic": "both",
+  "story": "lattice-crypto-research",
+  "score": 7,
+  "raw_score": 8,
   "weight": 0.9,
-  "reason": "Frontier lab delaying a major model release and lobbying for regulation is a market-moving and frontier-shifting event.",
+  "reason": "Initial assessment of Anthropic's lattice cryptography findings is critical for understanding Bitcoin's long-term security.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "published": "Mon, 30 Nov 2026 15:59:45 +0000"
+    "source": "hn",
+    "url": "https://cirg.org/statements/1/",
+    "summary": "<p>Article URL: <a href=\"https://cirg.org/statements/1/\">https://cirg.org/statements/1/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50707834\">https://news.ycombinator.com/item?id=50707834</a></p> <p>Points: 587</p> <p># Comments: 306</p>",
+    "published": "Mon, 30 Nov 2026 22:55:32 +0000"
+   },
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+    "summary": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems.",
+    "published": "Tue, 01 Dec 2026 12:34:03 +0000"
    }
   ]
  }
