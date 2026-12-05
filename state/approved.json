@@ -1,43 +1,37 @@
 [
  {
-  "id": "6f4682fc82bd84be",
-  "title": "Trump-linked USD1\u2019s administrator moves $28 million out of Binance hacker\u2019s wallet",
-  "topic": "bitcoin",
-  "story": "usd1-binance-hack",
-  "score": 8,
-  "raw_score": 8,
+  "id": "472e764eb88a464d",
+  "title": "Bringing dots to more people in ChatGPT",
+  "topic": "ai",
+  "story": "openai-dots",
+  "score": 7,
+  "raw_score": 7,
   "weight": 1.0,
-  "reason": "Major security incident involving a Trump-linked stablecoin and Binance, with specific financial details.",
+  "reason": "Primary OpenAI announcement of worldwide Dots availability to ChatGPT Plus is a notable frontier-lab product rollout.",
   "sources": [
    {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-    "summary": "The frozen stablecoins moved to a Binance-labeled address through controls that bypass the wallet holder\u2019s key.",
-    "published": "Wed, 02 Dec 2026 13:45:23 +0000"
+    "source": "openai",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
    }
   ]
  },
  {
-  "id": "34c5bbb61c7db5c5",
-  "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
-  "topic": "ai",
-  "story": "amazon-ergo-model",
+  "id": "158dfeece7b1641f",
+  "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+  "topic": "bitcoin",
+  "story": "nvidia-congress-testimony",
   "score": 7,
-  "raw_score": 8,
-  "weight": 0.9,
-  "reason": "Major frontier lab (Amazon) releasing a first-of-its-kind open-weight model with strategic implications.",
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "Nvidia's general counsel contradicting the CEO in closed-door congressional testimony is significant, sourced legal drama for a major AI company.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "published": "Tue, 01 Dec 2026 17:45:00 +0000"
-   },
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg\" alt=\"Amazon enters open-weight AI race with first frontier model, Ergo\" class=\"type:primaryImage\"></p><p>Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.</p>",
-    "published": "Wed, 02 Dec 2026 01:42:59 +0000"
+    "source": "coindesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+    "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
+    "published": "Thu, 03 Dec 2026 04:32:15 +0000"
    }
   ]
  }
