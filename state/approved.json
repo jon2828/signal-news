@@ -1,37 +1,37 @@
 [
  {
-  "id": "472e764eb88a464d",
-  "title": "Bringing dots to more people in ChatGPT",
-  "topic": "ai",
-  "story": "openai-dots",
-  "score": 7,
-  "raw_score": 7,
+  "id": "4ade2db7a09fec56",
+  "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+  "topic": "bitcoin",
+  "story": "binance-hack",
+  "score": 8,
+  "raw_score": 8,
   "weight": 1.0,
-  "reason": "Primary OpenAI announcement of worldwide Dots availability to ChatGPT Plus is a notable frontier-lab product rollout.",
+  "reason": "Major exchange security breach with a $6.3 billion figure and named CEO response, clearly publishable though single-sourced.",
   "sources": [
    {
-    "source": "openai",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    "source": "coindesk",
+    "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+    "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
+    "published": "Wed, 02 Dec 2026 16:54:36 +0000"
    }
   ]
  },
  {
-  "id": "158dfeece7b1641f",
-  "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+  "id": "0b478f3d8d668bfe",
+  "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic\u2019s lattice research",
   "topic": "bitcoin",
-  "story": "nvidia-congress-testimony",
+  "story": "nsa-post-quantum",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "Nvidia's general counsel contradicting the CEO in closed-door congressional testimony is significant, sourced legal drama for a major AI company.",
+  "reason": "NSA post-quantum directive connected to Anthropic lattice research is a frontier-relevant development spanning AI and Bitcoin security.",
   "sources": [
    {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-    "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
-    "published": "Thu, 03 Dec 2026 04:32:15 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+    "summary": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.",
+    "published": "Wed, 02 Dec 2026 19:55:30 +0000"
    }
   ]
  }
