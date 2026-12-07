@@ -1,37 +1,37 @@
 [
  {
-  "id": "4ade2db7a09fec56",
-  "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+  "id": "add194d221f4de37",
+  "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
   "topic": "bitcoin",
-  "story": "binance-hack",
+  "story": "sec-tokenized-securities",
   "score": 8,
   "raw_score": 8,
   "weight": 1.0,
-  "reason": "Major exchange security breach with a $6.3 billion figure and named CEO response, clearly publishable though single-sourced.",
+  "reason": "Regulatory signal from the SEC Chair regarding tokenized securities, a major adoption and compliance milestone.",
   "sources": [
    {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-    "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-    "published": "Wed, 02 Dec 2026 16:54:36 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+    "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
+    "published": "Thu, 03 Dec 2026 17:50:49 +0000"
    }
   ]
  },
  {
-  "id": "0b478f3d8d668bfe",
-  "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic\u2019s lattice research",
+  "id": "97e9384337877c28",
+  "title": "Crypto teams set timelines for quantum defenses after NSA warning",
   "topic": "bitcoin",
-  "story": "nsa-post-quantum",
+  "story": "quantum-defense-timelines",
   "score": 7,
-  "raw_score": 7,
-  "weight": 1.0,
-  "reason": "NSA post-quantum directive connected to Anthropic lattice research is a frontier-relevant development spanning AI and Bitcoin security.",
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "Concrete industry response to the NSA warning with specific timelines, representing a significant infrastructure shift.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
-    "summary": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.",
-    "published": "Wed, 02 Dec 2026 19:55:30 +0000"
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg\" alt=\"Crypto teams set timelines for quantum defenses after NSA warning\" class=\"type:primaryImage\"></p><p>Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.</p>",
+    "published": "Thu, 03 Dec 2026 13:46:01 +0000"
    }
   ]
  }
