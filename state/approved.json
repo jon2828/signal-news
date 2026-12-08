@@ -1,37 +1,19 @@
 [
  {
-  "id": "178c5e90655bf2e4",
-  "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-  "topic": "bitcoin",
-  "story": "ethereum-quantum-upgrade",
-  "score": 9,
-  "raw_score": 9,
-  "weight": 1.0,
-  "reason": "Shelving a core feature of a major protocol upgrade due to AI-assisted cryptographic threats is a frontier-shifting protocol change.",
-  "sources": [
-   {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-    "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegot\u00e1 upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
-    "published": "Fri, 04 Dec 2026 15:10:31 +0000"
-   }
-  ]
- },
- {
-  "id": "5b441a4f312cff75",
-  "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-  "topic": "bitcoin",
-  "story": "metaplanet-btc-target",
-  "score": 8,
+  "id": "dde2fffd59d46fa3",
+  "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+  "topic": "ai",
+  "story": "openai-revenue-50b",
+  "score": 7,
   "raw_score": 8,
-  "weight": 1.0,
-  "reason": "Same Metaplanet event as the Cointelegraph candidate \u2014 scrapping the 100,000 BTC target and possible 15% sale \u2014 corroborated by a second source.",
+  "weight": 0.9,
+  "reason": "Major financial milestone for a frontier AI company, indicating significant adoption and market position.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-    "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
-    "published": "Fri, 04 Dec 2026 07:25:25 +0000"
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "published": "Sat, 05 Dec 2026 00:14:47 +0000"
    }
   ]
  }
