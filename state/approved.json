@@ -1,43 +1,37 @@
 [
  {
-  "id": "6d873e0e9df8ff3a",
-  "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+  "id": "178c5e90655bf2e4",
+  "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
   "topic": "bitcoin",
-  "story": "openai-revenue-miss",
+  "story": "ethereum-quantum-upgrade",
   "score": 9,
   "raw_score": 9,
   "weight": 1.0,
-  "reason": "Frontier-shifting news that OpenAI revenue missed targets, directly impacting the AI sector's valuation and spending narrative.",
+  "reason": "Shelving a core feature of a major protocol upgrade due to AI-assisted cryptographic threats is a frontier-shifting protocol change.",
   "sources": [
    {
     "source": "coindesk",
-    "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-    "summary": "The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry\u2019s spending on chips and data centers.",
-    "published": "Fri, 04 Dec 2026 10:27:10 +0000"
+    "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+    "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegot\u00e1 upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
+    "published": "Fri, 04 Dec 2026 15:10:31 +0000"
    }
   ]
  },
  {
-  "id": "1c806ea541cdf09a",
-  "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
-  "topic": "ai",
-  "story": "nvidia-ceo-testimony",
+  "id": "5b441a4f312cff75",
+  "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+  "topic": "bitcoin",
+  "story": "metaplanet-btc-target",
   "score": 8,
-  "raw_score": 9,
-  "weight": 0.9,
-  "reason": "Major regulatory and corporate governance event involving a frontier AI leader testifying on conduct violations.",
+  "raw_score": 8,
+  "weight": 1.0,
+  "reason": "Same Metaplanet event as the Cointelegraph candidate \u2014 scrapping the 100,000 BTC target and possible 15% sale \u2014 corroborated by a second source.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-    "published": "Thu, 03 Dec 2026 17:36:34 +0000"
-   },
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
-    "published": "Sat, 05 Dec 2026 16:45:11 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+    "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+    "published": "Fri, 04 Dec 2026 07:25:25 +0000"
    }
   ]
  }
