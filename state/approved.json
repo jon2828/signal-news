@@ -1,25 +1,43 @@
 [
  {
-  "id": "03ab832ce1952ba7",
-  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-  "topic": "ai",
-  "story": "crypto-vuln-response",
-  "score": 7,
-  "raw_score": 8,
-  "weight": 0.9,
-  "reason": "Joint statement from OpenAI and Anthropic regarding cryptography vulnerabilities, significant for AI security landscape.",
+  "id": "ca47f1e58267918c",
+  "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+  "topic": "bitcoin",
+  "story": "ai-crypto-weakness",
+  "score": 9,
+  "raw_score": 9,
+  "weight": 1.0,
+  "reason": "Major security disclosure from frontier labs regarding internet cryptography with immediate market reaction.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "published": "Sat, 05 Dec 2026 20:22:40 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+    "published": "Sat, 05 Dec 2026 21:31:28 +0000"
+   }
+  ]
+ },
+ {
+  "id": "27479bbb88ee5600",
+  "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+  "topic": "bitcoin",
+  "story": "ai-crypto-vulnerability",
+  "score": 9,
+  "raw_score": 9,
+  "weight": 1.0,
+  "reason": "NSA regulatory response and confirmation that frontier labs found the weaknesses is a major development.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+    "published": "Sun, 06 Dec 2026 21:53:21 +0000"
    },
    {
     "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg\" alt=\"OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat\" class=\"type:primaryImage\"></p><p>The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography. </p>",
-    "published": "Sun, 06 Dec 2026 07:40:00 +0000"
+    "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg\" alt=\"NSA mulls restrictions on AI-powered cryptography research: Reuters\" class=\"type:primaryImage\"></p><p>Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.</p>",
+    "published": "Mon, 07 Dec 2026 00:57:00 +0000"
    }
   ]
  }
