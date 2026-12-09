@@ -1,19 +1,25 @@
 [
  {
-  "id": "dde2fffd59d46fa3",
-  "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+  "id": "03ab832ce1952ba7",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
   "topic": "ai",
-  "story": "openai-revenue-50b",
+  "story": "crypto-vuln-response",
   "score": 7,
   "raw_score": 8,
   "weight": 0.9,
-  "reason": "Major financial milestone for a frontier AI company, indicating significant adoption and market position.",
+  "reason": "Joint statement from OpenAI and Anthropic regarding cryptography vulnerabilities, significant for AI security landscape.",
   "sources": [
    {
     "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "published": "Sat, 05 Dec 2026 00:14:47 +0000"
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "published": "Sat, 05 Dec 2026 20:22:40 +0000"
+   },
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg\" alt=\"OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat\" class=\"type:primaryImage\"></p><p>The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography. </p>",
+    "published": "Sun, 06 Dec 2026 07:40:00 +0000"
    }
   ]
  }

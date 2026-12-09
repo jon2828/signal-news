@@ -1,61 +1,5 @@
 [
  {
-  "id": "0e8759300aa8b9e3",
-  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-    "published": "Fri, 04 Dec 2026 22:07:35 +0000"
-   }
-  ]
- },
- {
-  "id": "a37aed59ac67f88c",
-  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "published": "Fri, 04 Dec 2026 21:02:42 +0000"
-   }
-  ]
- },
- {
-  "id": "ec2a15698833e38a",
-  "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-    "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-    "published": "Fri, 04 Dec 2026 20:51:06 +0000"
-   }
-  ]
- },
- {
-  "id": "b8ef15878878f62a",
-  "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-    "published": "Fri, 04 Dec 2026 18:52:15 +0000"
-   }
-  ]
- },
- {
   "id": "f23cb435bfad4975",
   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
   "topic": "bitcoin",
@@ -80,34 +24,6 @@
     "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
     "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
     "published": "Sat, 05 Dec 2026 09:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "2902711742928e07",
-  "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-    "summary": "The Fear & Greed index hit an 8 \u2014 extreme fear \u2014 as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
-    "published": "Sat, 05 Dec 2026 02:11:09 +0000"
-   }
-  ]
- },
- {
-  "id": "0ae24d7f17b68b42",
-  "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "coindesk",
-    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-    "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
-    "published": "Sat, 05 Dec 2026 01:33:03 +0000"
    }
   ]
  },
@@ -150,20 +66,6 @@
     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
     "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
     "published": "Sat, 05 Dec 2026 04:31:00 +0000"
-   }
-  ]
- },
- {
-  "id": "ab31356438b0468e",
-  "title": "Bitcoin\u2019s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-    "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
-    "published": "Sat, 05 Dec 2026 01:48:30 +0000"
    }
   ]
  },
@@ -408,48 +310,6 @@
     "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
     "summary": "<p>Article URL: <a href=\"https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770294\">https://news.ycombinator.com/item?id=50770294</a></p> <p>Points: 167</p> <p># Comments: 66</p>",
     "published": "Sat, 05 Dec 2026 04:34:53 +0000"
-   }
-  ]
- },
- {
-  "id": "24828f2105ea6c09",
-  "title": "Tinybrowser: A browser running directly in the browser",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://tinybrowser.ericc.ch/",
-    "summary": "<p>Article URL: <a href=\"https://tinybrowser.ericc.ch/\">https://tinybrowser.ericc.ch/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769304\">https://news.ycombinator.com/item?id=50769304</a></p> <p>Points: 154</p> <p># Comments: 57</p>",
-    "published": "Sat, 05 Dec 2026 01:48:41 +0000"
-   }
-  ]
- },
- {
-  "id": "bcd077b20f26f0bb",
-  "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://andonlabs.com/evals/mmm-bench",
-    "summary": "<p>Article URL: <a href=\"https://andonlabs.com/evals/mmm-bench\">https://andonlabs.com/evals/mmm-bench</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769052\">https://news.ycombinator.com/item?id=50769052</a></p> <p>Points: 195</p> <p># Comments: 118</p>",
-    "published": "Sat, 05 Dec 2026 01:02:50 +0000"
-   }
-  ]
- },
- {
-  "id": "b60826091ad0e17e",
-  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "published": "Sat, 05 Dec 2026 01:29:08 +0000"
    }
   ]
  },
@@ -714,292 +574,6 @@
     "url": "https://blog.ovalerio.net/archives/3359",
     "summary": "<p>Article URL: <a href=\"https://blog.ovalerio.net/archives/3359\">https://blog.ovalerio.net/archives/3359</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776982\">https://news.ycombinator.com/item?id=50776982</a></p> <p>Points: 72</p> <p># Comments: 47</p>",
     "published": "Sat, 05 Dec 2026 19:30:07 +0000"
-   }
-  ]
- },
- {
-  "id": "063580fd709b7ba4",
-  "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://dreamstation.systems/personal/dkimdebian.html",
-    "summary": "<p>Article URL: <a href=\"https://dreamstation.systems/personal/dkimdebian.html\">https://dreamstation.systems/personal/dkimdebian.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776787\">https://news.ycombinator.com/item?id=50776787</a></p> <p>Points: 138</p> <p># Comments: 24</p>",
-    "published": "Sat, 05 Dec 2026 19:12:56 +0000"
-   }
-  ]
- },
- {
-  "id": "82592450e9bad9e8",
-  "title": "Yes, P-256 is probably cooked",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-    "summary": "<p>Article URL: <a href=\"https://www.int08h.com/post/how-cooked-are-your-keys/\">https://www.int08h.com/post/how-cooked-are-your-keys/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775795\">https://news.ycombinator.com/item?id=50775795</a></p> <p>Points: 178</p> <p># Comments: 89</p>",
-    "published": "Sat, 05 Dec 2026 17:37:21 +0000"
-   }
-  ]
- },
- {
-  "id": "9de5b8e68768018f",
-  "title": "Mistral Vibe: The coding agent for chonky codebases",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://mistral.ai/products/vibe/",
-    "summary": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p> <p>Points: 295</p> <p># Comments: 109</p>",
-    "published": "Sat, 05 Dec 2026 15:38:36 +0000"
-   }
-  ]
- },
- {
-  "id": "efc461748eb8e7d3",
-  "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "summary": "<p>Article URL: <a href=\"https://journals.sagepub.com/doi/10.1177/10949968261487442\">https://journals.sagepub.com/doi/10.1177/10949968261487442</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773867\">https://news.ycombinator.com/item?id=50773867</a></p> <p>Points: 100</p> <p># Comments: 42</p>",
-    "published": "Sat, 05 Dec 2026 14:23:49 +0000"
-   }
-  ]
- },
- {
-  "id": "1455379c26d3c8f4",
-  "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://rlvrbook.com/",
-    "summary": "<p>Article URL: <a href=\"https://rlvrbook.com/\">https://rlvrbook.com/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773827\">https://news.ycombinator.com/item?id=50773827</a></p> <p>Points: 100</p> <p># Comments: 12</p>",
-    "published": "Sat, 05 Dec 2026 14:18:04 +0000"
-   }
-  ]
- },
- {
-  "id": "ea3ead4e642055f4",
-  "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://kidger.site/thoughts/just-know-stuff/",
-    "summary": "<p>Article URL: <a href=\"https://kidger.site/thoughts/just-know-stuff/\">https://kidger.site/thoughts/just-know-stuff/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773386\">https://news.ycombinator.com/item?id=50773386</a></p> <p>Points: 81</p> <p># Comments: 38</p>",
-    "published": "Sat, 05 Dec 2026 13:36:57 +0000"
-   }
-  ]
- },
- {
-  "id": "03ab832ce1952ba7",
-  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-  "topic": "ai",
-  "source_count": 2,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "published": "Sat, 05 Dec 2026 20:22:40 +0000"
-   },
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg\" alt=\"OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat\" class=\"type:primaryImage\"></p><p>The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography. </p>",
-    "published": "Sun, 06 Dec 2026 07:40:00 +0000"
-   }
-  ]
- },
- {
-  "id": "ad0bab3d154fde9c",
-  "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "published": "Sat, 05 Dec 2026 18:51:03 +0000"
-   }
-  ]
- },
- {
-  "id": "601ea175c07c5eec",
-  "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-    "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-    "published": "Sat, 05 Dec 2026 17:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "f2f0fc4c341458c7",
-  "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-    "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-    "published": "Sat, 05 Dec 2026 16:15:00 +0000"
-   }
-  ]
- },
- {
-  "id": "6837082ad86e0fef",
-  "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-    "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-    "published": "Sat, 05 Dec 2026 15:18:36 +0000"
-   }
-  ]
- },
- {
-  "id": "41e5a048147fbac9",
-  "title": "France\u2019s DeFi liability proposal could leave platforms paying",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg\" alt=\"France\u2019s DeFi liability proposal could leave platforms paying\" class=\"type:primaryImage\"></p><p>France\u2019s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.</p>",
-    "published": "Sun, 06 Dec 2026 14:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "953d3a1fe8e9bf3c",
-  "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg\" alt=\"Meta has cut 1.5M teen accounts following Australia social media ban: Reuters\" class=\"type:primaryImage\"></p><p>Regulations went into effect last December to address concerns about children\u2019s health.</p>",
-    "published": "Sun, 06 Dec 2026 10:40:00 +0000"
-   }
-  ]
- },
- {
-  "id": "ee15c5b8f713bdb5",
-  "title": "LLM UI Smells and How to Avoid Them",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "summary": "<p>Article URL: <a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783703\">https://news.ycombinator.com/item?id=50783703</a></p> <p>Points: 98</p> <p># Comments: 53</p>",
-    "published": "Sun, 06 Dec 2026 13:36:11 +0000"
-   }
-  ]
- },
- {
-  "id": "70da2683838be833",
-  "title": "An Antikythera Field Trip",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://analogue.press/p/an-antikythera-field-trip",
-    "summary": "<p>Article URL: <a href=\"https://analogue.press/p/an-antikythera-field-trip\">https://analogue.press/p/an-antikythera-field-trip</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783448\">https://news.ycombinator.com/item?id=50783448</a></p> <p>Points: 9</p> <p># Comments: 1</p>",
-    "published": "Sun, 06 Dec 2026 12:57:20 +0000"
-   }
-  ]
- },
- {
-  "id": "59391ecc1c0948a9",
-  "title": "Local models are good enough now",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-    "summary": "<p>Article URL: <a href=\"https://www.potluria.com/blog/local-models-are-good-enough-now\">https://www.potluria.com/blog/local-models-are-good-enough-now</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783316\">https://news.ycombinator.com/item?id=50783316</a></p> <p>Points: 92</p> <p># Comments: 44</p>",
-    "published": "Sun, 06 Dec 2026 12:32:50 +0000"
-   }
-  ]
- },
- {
-  "id": "98cd7671b794d7d9",
-  "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-    "summary": "<p>Article URL: <a href=\"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781892\">https://news.ycombinator.com/item?id=50781892</a></p> <p>Points: 196</p> <p># Comments: 98</p>",
-    "published": "Sun, 06 Dec 2026 07:53:47 +0000"
-   }
-  ]
- },
- {
-  "id": "096e562cfe0f2b93",
-  "title": "Minisign 2 Is Here",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://00f.net/2026/12/04/minisign2/",
-    "summary": "<p>Article URL: <a href=\"https://00f.net/2026/12/04/minisign2/\">https://00f.net/2026/12/04/minisign2/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781605\">https://news.ycombinator.com/item?id=50781605</a></p> <p>Points: 135</p> <p># Comments: 15</p>",
-    "published": "Sun, 06 Dec 2026 06:49:14 +0000"
-   }
-  ]
- },
- {
-  "id": "a0ed7c740be10e6f",
-  "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-    "summary": "<p>Article URL: <a href=\"https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812\">https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781441\">https://news.ycombinator.com/item?id=50781441</a></p> <p>Points: 42</p> <p># Comments: 22</p>",
-    "published": "Sun, 06 Dec 2026 06:12:48 +0000"
-   }
-  ]
- },
- {
-  "id": "5995cf01a403c69e",
-  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-    "summary": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://news.ycombinator.com/item?id=50781297</a></p> <p>Points: 293</p> <p># Comments: 81</p>",
-    "published": "Sun, 06 Dec 2026 05:37:18 +0000"
    }
   ]
  },
@@ -3233,11 +2807,17 @@
   "id": "e4b89381288c77be",
   "title": "Nothing\u2019s $199 notetaking earbuds is the company\u2019s first bet at AI productivity",
   "topic": "ai",
-  "source_count": 1,
+  "source_count": 2,
   "sources": [
    {
     "source": "techcrunch",
     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000"
+   },
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
     "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
     "published": "Tue, 08 Dec 2026 16:00:00 +0000"
    }
@@ -3394,6 +2974,510 @@
     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
     "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "32a73805d6620782",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "openai",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "published": "Tue, 08 Dec 2026 18:00:00 GMT"
+   }
+  ]
+ },
+ {
+  "id": "cc87b25e86111816",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "openai",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+   }
+  ]
+ },
+ {
+  "id": "9828de93e91c9269",
+  "title": "Anthropic restricts frontier AI models from code-breaking research",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg\" alt=\"Anthropic restricts frontier AI models from code-breaking research\" class=\"type:primaryImage\"></p><p>The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.</p>",
+    "published": "Wed, 09 Dec 2026 01:27:31 +0000"
+   }
+  ]
+ },
+ {
+  "id": "bf47b2f0fbf2a12f",
+  "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BYZMHB4FCTH4X4ZJBGEX15/hi-how-to-buy-bitcoin-gamestop.jpg\" alt=\"GameStop empties Bitcoin holdings less than 18 months after first buy\" class=\"type:primaryImage\"></p><p>GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.</p>",
+    "published": "Tue, 08 Dec 2026 23:35:03 +0000"
+   }
+  ]
+ },
+ {
+  "id": "16bbfb11b5daee6c",
+  "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png\" alt=\"Nexo eyes two crypto exchange deals before year-end as funding tightens\" class=\"type:primaryImage\"></p><p>The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin\u2019s downturn squeezes the industry.</p>",
+    "published": "Tue, 08 Dec 2026 21:19:13 +0000"
+   }
+  ]
+ },
+ {
+  "id": "e39c7cd75cad9465",
+  "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png\" alt=\"Tether plans stake in Ethena Labs to widen its DeFi reach\" class=\"type:primaryImage\"></p><p>Ethena will launch a USDT lending business in early 2027 and expand its use of Tether\u2019s gold-backed token in strategies supporting USDe.</p>",
+    "published": "Tue, 08 Dec 2026 19:36:24 +0000"
+   }
+  ]
+ },
+ {
+  "id": "8a2dc0a60395e98e",
+  "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering.png\" alt=\"Crypto in 401(k)s gets new ground rules from US Labor Department\" class=\"type:primaryImage\"></p><p>The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.</p>",
+    "published": "Tue, 08 Dec 2026 18:14:25 +0000"
+   }
+  ]
+ },
+ {
+  "id": "70378e80ebdf709a",
+  "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "summary": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
+    "published": "Tue, 08 Dec 2026 22:16:53 +0000"
+   }
+  ]
+ },
+ {
+  "id": "e2e13c5385cb6b94",
+  "title": "Circle defeats medtech company\u2019s bid to recover $1 million in USDC lost to a typo",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+    "summary": "The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls.",
+    "published": "Tue, 08 Dec 2026 22:04:15 +0000"
+   }
+  ]
+ },
+ {
+  "id": "b986d3491dba2173",
+  "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+    "summary": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.",
+    "published": "Tue, 08 Dec 2026 19:38:12 +0000"
+   }
+  ]
+ },
+ {
+  "id": "caf91500b3428a9d",
+  "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+    "summary": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+    "published": "Tue, 08 Dec 2026 19:14:01 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a6c949ec4b232a8a",
+  "title": "Solana on track to \u2018smash\u2019 its post-quantum security deadlines, Anza CEO says",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+    "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
+    "published": "Tue, 08 Dec 2026 18:56:21 +0000"
+   }
+  ]
+ },
+ {
+  "id": "7530bbfb64b17b81",
+  "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+    "summary": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
+    "published": "Tue, 08 Dec 2026 18:09:18 +0000"
+   }
+  ]
+ },
+ {
+  "id": "8952831a2600dbc8",
+  "title": "GameStop exits its entire Bitcoin position at below purchase price",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "summary": "<p><a href=\"https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx\" rel=\"nofollow\">https://investor.gamestop.com/news-releases/news-details/202...</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50816784\">https://news.ycombinator.com/item?id=50816784</a></p> <p>Points: 149</p> <p># Comments: 80</p>",
+    "published": "Wed, 09 Dec 2026 00:32:14 +0000"
+   }
+  ]
+ },
+ {
+  "id": "822d43672cad8f7e",
+  "title": "After the Lead Detonation in Iowa",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "summary": "<p>Article URL: <a href=\"https://www.science.org/content/blog-post/after-lead-detonation-iowa\">https://www.science.org/content/blog-post/after-lead-detonation-iowa</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814491\">https://news.ycombinator.com/item?id=50814491</a></p> <p>Points: 301</p> <p># Comments: 202</p>",
+    "published": "Tue, 08 Dec 2026 20:58:32 +0000"
+   }
+  ]
+ },
+ {
+  "id": "93dba85b8cfaaf44",
+  "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "summary": "<p>Article URL: <a href=\"https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/\">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814250\">https://news.ycombinator.com/item?id=50814250</a></p> <p>Points: 94</p> <p># Comments: 31</p>",
+    "published": "Tue, 08 Dec 2026 20:39:37 +0000"
+   }
+  ]
+ },
+ {
+  "id": "c4d12c020c937e9f",
+  "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "summary": "<p>Article URL: <a href=\"https://web.eecs.umich.edu/~paulgrub/essay.html\">https://web.eecs.umich.edu/~paulgrub/essay.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50813672\">https://news.ycombinator.com/item?id=50813672</a></p> <p>Points: 243</p> <p># Comments: 85</p>",
+    "published": "Tue, 08 Dec 2026 19:57:30 +0000"
+   }
+  ]
+ },
+ {
+  "id": "35c58d1d62c1c865",
+  "title": "Vega",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "summary": "<p>Article URL: <a href=\"https://www.nianticspatial.com/blog/vega\">https://www.nianticspatial.com/blog/vega</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50813095\">https://news.ycombinator.com/item?id=50813095</a></p> <p>Points: 314</p> <p># Comments: 82</p>",
+    "published": "Tue, 08 Dec 2026 19:19:10 +0000"
+   }
+  ]
+ },
+ {
+  "id": "f1ea1853403cc824",
+  "title": "A.I. may threaten vital tool for digital security, NSA fears",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+    "summary": "<p><a href=\"https://archive.ph/aWuLs\" rel=\"nofollow\">https://archive.ph/aWuLs</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50812735\">https://news.ycombinator.com/item?id=50812735</a></p> <p>Points: 42</p> <p># Comments: 60</p>",
+    "published": "Tue, 08 Dec 2026 18:55:56 +0000"
+   }
+  ]
+ },
+ {
+  "id": "0d5f0719e6b2f83b",
+  "title": "Copilot Fusion",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "summary": "<p>Article URL: <a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50811663\">https://news.ycombinator.com/item?id=50811663</a></p> <p>Points: 167</p> <p># Comments: 102</p>",
+    "published": "Tue, 08 Dec 2026 17:50:55 +0000"
+   }
+  ]
+ },
+ {
+  "id": "9e5d683e023b351b",
+  "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "summary": "<p>Article URL: <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">https://claude.com/changelog/cyber-safeguards-cryptanalysis</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50811208\">https://news.ycombinator.com/item?id=50811208</a></p> <p>Points: 127</p> <p># Comments: 76</p>",
+    "published": "Tue, 08 Dec 2026 17:19:39 +0000"
+   }
+  ]
+ },
+ {
+  "id": "fdbeda72aadb5181",
+  "title": "Frank Miller has died",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+    "summary": "<p>Article URL: <a href=\"https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/\">https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50811152\">https://news.ycombinator.com/item?id=50811152</a></p> <p>Points: 269</p> <p># Comments: 114</p>",
+    "published": "Tue, 08 Dec 2026 17:15:28 +0000"
+   }
+  ]
+ },
+ {
+  "id": "bb3d53942d34235a",
+  "title": "State of AI, 2026",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "summary": "<p>Article URL: <a href=\"https://openrouter.ai/state-of-ai/2026\">https://openrouter.ai/state-of-ai/2026</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810899\">https://news.ycombinator.com/item?id=50810899</a></p> <p>Points: 339</p> <p># Comments: 123</p>",
+    "published": "Tue, 08 Dec 2026 17:00:16 +0000"
+   }
+  ]
+ },
+ {
+  "id": "663ac73a4391d8a0",
+  "title": "Every infra tool eventually hosts a Minecraft server",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+    "summary": "<p>Article URL: <a href=\"https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/\">https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50808399\">https://news.ycombinator.com/item?id=50808399</a></p> <p>Points: 65</p> <p># Comments: 11</p>",
+    "published": "Tue, 08 Dec 2026 14:01:33 +0000"
+   }
+  ]
+ },
+ {
+  "id": "719fb748b2d4e567",
+  "title": "Local LLM development is here?",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "summary": "<p>Article URL: <a href=\"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/\">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50806994\">https://news.ycombinator.com/item?id=50806994</a></p> <p>Points: 269</p> <p># Comments: 290</p>",
+    "published": "Tue, 08 Dec 2026 11:43:29 +0000"
+   }
+  ]
+ },
+ {
+  "id": "8f283be08d28c7cc",
+  "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "published": "Tue, 08 Dec 2026 23:54:44 +0000"
+   }
+  ]
+ },
+ {
+  "id": "20245a4e49f54061",
+  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "published": "Tue, 08 Dec 2026 23:06:51 +0000"
+   }
+  ]
+ },
+ {
+  "id": "4207a7e95a73c4a0",
+  "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+    "published": "Tue, 08 Dec 2026 22:54:27 +0000"
+   }
+  ]
+ },
+ {
+  "id": "e7d39140dfd90dc7",
+  "title": "Vevo is shutting down in 2027",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+    "summary": "Artists\u2019 music videos will continue to be accessible through their official YouTube channels.",
+    "published": "Tue, 08 Dec 2026 21:26:35 +0000"
+   }
+  ]
+ },
+ {
+  "id": "060f092dad158130",
+  "title": "Making sense of Silicon Valley\u2019s fears of broken web encryption",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+    "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+    "published": "Tue, 08 Dec 2026 21:20:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "ca039f23cbf95d0c",
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "summary": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think that's a huge missing link within agents today\u201d",
+    "published": "Tue, 08 Dec 2026 20:32:13 +0000"
+   }
+  ]
+ },
+ {
+  "id": "cc13536b529a3f25",
+  "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "published": "Tue, 08 Dec 2026 20:08:46 +0000"
+   }
+  ]
+ },
+ {
+  "id": "0c74f7b722d83b2b",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "published": "Tue, 08 Dec 2026 19:45:07 +0000"
+   }
+  ]
+ },
+ {
+  "id": "ccbd5e3cd6876cc5",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "published": "Tue, 08 Dec 2026 18:04:02 +0000"
+   }
+  ]
+ },
+ {
+  "id": "fe45116b5387f054",
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "published": "Tue, 08 Dec 2026 18:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "13623f9ec07775ce",
+  "title": "Uber backs Brazil\u2019s newest unicorn Mottu in $125M deal",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+    "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+    "published": "Tue, 08 Dec 2026 18:00:00 +0000"
    }
   ]
  }
