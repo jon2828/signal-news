@@ -1,43 +1,37 @@
 [
  {
-  "id": "ca47f1e58267918c",
-  "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+  "id": "0e3d0b15df40fa59",
+  "title": "Anthropic, OpenAI discover \u2018serious\u2019 weakness in elliptic-curve cryptography: NYT",
   "topic": "bitcoin",
-  "story": "ai-crypto-weakness",
+  "story": "ecc-crypto-flaw",
   "score": 9,
   "raw_score": 9,
   "weight": 1.0,
-  "reason": "Major security disclosure from frontier labs regarding internet cryptography with immediate market reaction.",
+  "reason": "Discovery of a serious cryptographic weakness by frontier AI labs is a critical security and market-moving event.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-    "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
-    "published": "Sat, 05 Dec 2026 21:31:28 +0000"
+    "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+    "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
+    "published": "Tue, 08 Dec 2026 05:13:03 +0000"
    }
   ]
  },
  {
-  "id": "27479bbb88ee5600",
-  "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+  "id": "aa9f5062ab444ed1",
+  "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
   "topic": "bitcoin",
-  "story": "ai-crypto-vulnerability",
+  "story": "bitcoin-quantum-upgrade",
   "score": 9,
   "raw_score": 9,
   "weight": 1.0,
-  "reason": "NSA regulatory response and confirmation that frontier labs found the weaknesses is a major development.",
+  "reason": "Detailed technical design for Bitcoin's post-quantum upgrade is a high-importance protocol development.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-    "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
-    "published": "Sun, 06 Dec 2026 21:53:21 +0000"
-   },
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg\" alt=\"NSA mulls restrictions on AI-powered cryptography research: Reuters\" class=\"type:primaryImage\"></p><p>Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.</p>",
-    "published": "Mon, 07 Dec 2026 00:57:00 +0000"
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+    "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
+    "published": "Tue, 08 Dec 2026 05:11:37 +0000"
    }
   ]
  }
