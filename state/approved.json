@@ -1,37 +1,19 @@
 [
  {
-  "id": "0e3d0b15df40fa59",
-  "title": "Anthropic, OpenAI discover \u2018serious\u2019 weakness in elliptic-curve cryptography: NYT",
-  "topic": "bitcoin",
-  "story": "ecc-crypto-flaw",
-  "score": 9,
-  "raw_score": 9,
-  "weight": 1.0,
-  "reason": "Discovery of a serious cryptographic weakness by frontier AI labs is a critical security and market-moving event.",
+  "id": "9b4ea3bd6d90950a",
+  "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "topic": "ai",
+  "story": "nvidia-china-deal",
+  "score": 7,
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "Reported secret Nvidia-Beijing arrangement and DeepSeek's use of covered technology is significant, sourced AI-industry news with geopolitical and market implications.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
-    "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
-    "published": "Tue, 08 Dec 2026 05:13:03 +0000"
-   }
-  ]
- },
- {
-  "id": "aa9f5062ab444ed1",
-  "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-  "topic": "bitcoin",
-  "story": "bitcoin-quantum-upgrade",
-  "score": 9,
-  "raw_score": 9,
-  "weight": 1.0,
-  "reason": "Detailed technical design for Bitcoin's post-quantum upgrade is a high-importance protocol development.",
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-    "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
-    "published": "Tue, 08 Dec 2026 05:11:37 +0000"
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "published": "Mon, 07 Dec 2026 21:23:35 +0000"
    }
   ]
  }
