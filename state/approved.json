@@ -1,19 +1,19 @@
 [
  {
-  "id": "9b4ea3bd6d90950a",
-  "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
-  "topic": "ai",
-  "story": "nvidia-china-deal",
+  "id": "54a8a6710432169a",
+  "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+  "topic": "bitcoin",
+  "story": "sec-broker-dealer-proposal",
   "score": 7,
   "raw_score": 8,
   "weight": 0.9,
-  "reason": "Reported secret Nvidia-Beijing arrangement and DeepSeek's use of covered technology is significant, sourced AI-industry news with geopolitical and market implications.",
+  "reason": "An SEC proposal to unify crypto and securities broker-dealer oversight is major regulatory movement with clear attribution.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-    "published": "Mon, 07 Dec 2026 21:23:35 +0000"
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg\" alt=\"SEC proposes broker-dealer overhaul to bring crypto, securities under one roof\" class=\"type:primaryImage\"></p><p>The US SEC\u2019s proposed rules could make it easier for traditional financial firms to offer crypto services.</p>",
+    "published": "Tue, 08 Dec 2026 16:18:59 +0000"
    }
   ]
  }
