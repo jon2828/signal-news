@@ -1,19 +1,49 @@
 [
  {
-  "id": "9e5d683e023b351b",
-  "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-  "topic": "both",
-  "story": "anthropic-crypto-ban",
-  "score": 7,
+  "id": "4e08ed6109cf492b",
+  "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+  "topic": "bitcoin",
+  "story": "sec-custody-rules",
+  "score": 8,
   "raw_score": 8,
+  "weight": 1.0,
+  "reason": "A formal SEC proposal extending broker-dealer custody and capital rules to crypto is a major regulatory milestone with concrete terms.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+    "summary": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins.",
+    "published": "Tue, 08 Dec 2026 16:18:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "e57e32f7c1be4f9e",
+  "title": "Nano Banana 3",
+  "topic": "both",
+  "story": "nano-banana-3",
+  "score": 8,
+  "raw_score": 9,
   "weight": 0.9,
-  "reason": "Official policy update from a frontier lab restricting cryptanalysis, directly impacting the AI-security intersection.",
+  "reason": "A frontier lab's new image model release, corroborated by three sources, is a frontier-shifting AI event.",
   "sources": [
    {
     "source": "hn",
-    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-    "summary": "<p>Article URL: <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">https://claude.com/changelog/cyber-safeguards-cryptanalysis</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50811208\">https://news.ycombinator.com/item?id=50811208</a></p> <p>Points: 127</p> <p># Comments: 76</p>",
-    "published": "Tue, 08 Dec 2026 17:19:39 +0000"
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810966\">https://news.ycombinator.com/item?id=50810966</a></p> <p>Points: 112</p> <p># Comments: 40</p>",
+    "published": "Tue, 08 Dec 2026 17:03:55 +0000"
+   },
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+   },
+   {
+    "source": "tldr-ai",
+    "url": "https://tldr.tech/ai/2026-12-09",
+    "summary": "",
+    "published": "Wed, 09 Dec 2026 00:00:00 GMT"
    }
   ]
  }
