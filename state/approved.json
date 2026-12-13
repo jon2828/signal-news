@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "3103d26b49827f26",
+  "title": "SEC\u2019s Trading and Markets Division to prioritize framework for self-custodial wallets",
+  "topic": "bitcoin",
+  "story": "sec-self-custody-framework",
+  "score": 7,
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "Named SEC official prioritizing a self-custodial wallet framework is a significant regulatory development for Bitcoin holders.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+    "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
+    "published": "Thu, 10 Dec 2026 03:17:20 +0000"
+   }
+  ]
+ },
+ {
+  "id": "1eeca6e0621d7e85",
+  "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+  "topic": "both",
+  "story": "safe-ai-act-draft",
+  "score": 7,
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "Draft US legislation restricting open-weights AI publication is frontier-shifting regulatory news with the primary document as a source.",
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "summary": "<p>Article URL: <a href=\"https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833479\">https://news.ycombinator.com/item?id=50833479</a></p> <p>Points: 216</p> <p># Comments: 138</p>",
+    "published": "Thu, 10 Dec 2026 04:24:35 +0000"
+   }
+  ]
+ }
+]

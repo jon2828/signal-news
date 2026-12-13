@@ -1,613 +1,5 @@
 [
  {
-  "id": "dc20b4ae2d33a1a7",
-  "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://arxiv.org/abs/2612.13694",
-    "summary": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.13694\">https://arxiv.org/abs/2612.13694</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50821821\">https://news.ycombinator.com/item?id=50821821</a></p> <p>Points: 91</p> <p># Comments: 87</p>",
-    "published": "Wed, 09 Dec 2026 12:34:13 +0000"
-   }
-  ]
- },
- {
-  "id": "34d2663a43cad8c1",
-  "title": "Ask HN: What are the best resources/examples for writing well?",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://news.ycombinator.com/item?id=50820868",
-    "summary": "<p>In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.<p>Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems.<p>For anyone that doesn't want to write like Claude, and needs to be able to present information in a comprehensive and understandable way, what are the books ",
-    "published": "Wed, 09 Dec 2026 10:29:58 +0000"
-   }
-  ]
- },
- {
-  "id": "7e84fb87e1de1c36",
-  "title": "We Are All Playable Characters",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-    "summary": "<p>Article URL: <a href=\"https://asteriskmag.com/issues/16/we-are-all-playable-characters\">https://asteriskmag.com/issues/16/we-are-all-playable-characters</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50820041\">https://news.ycombinator.com/item?id=50820041</a></p> <p>Points: 80</p> <p># Comments: 67</p>",
-    "published": "Wed, 09 Dec 2026 08:25:08 +0000"
-   }
-  ]
- },
- {
-  "id": "3890e33a6f13753b",
-  "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world\u2019s information\" much like Google's mission in its early days.",
-    "published": "Wed, 09 Dec 2026 19:11:23 +0000"
-   }
-  ]
- },
- {
-  "id": "827b8056b75b1997",
-  "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "summary": "Anthropic is also releasing a curated page of public artifacts.",
-    "published": "Wed, 09 Dec 2026 19:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "78515a54a9d5be1f",
-  "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant.",
-    "published": "Wed, 09 Dec 2026 17:50:19 +0000"
-   }
-  ]
- },
- {
-  "id": "6567bd8cced096fd",
-  "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-    "published": "Wed, 09 Dec 2026 17:47:47 +0000"
-   }
-  ]
- },
- {
-  "id": "ad7824c4b950c818",
-  "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "published": "Wed, 09 Dec 2026 17:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "774200f6cf46ccf7",
-  "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-    "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
-    "published": "Wed, 09 Dec 2026 16:44:28 +0000"
-   }
-  ]
- },
- {
-  "id": "c2f601a9ae57f858",
-  "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-    "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
-    "published": "Wed, 09 Dec 2026 16:33:45 +0000"
-   }
-  ]
- },
- {
-  "id": "8422e0c93fad916f",
-  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-    "published": "Wed, 09 Dec 2026 16:30:00 +0000"
-   }
-  ]
- },
- {
-  "id": "dce2acad49b2442f",
-  "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "published": "Wed, 09 Dec 2026 15:25:26 +0000"
-   }
-  ]
- },
- {
-  "id": "b3f11b2dc03060b2",
-  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "summary": "Google has launched its own breed of cute little AI helpers.",
-    "published": "Wed, 09 Dec 2026 14:30:00 +0000"
-   }
-  ]
- },
- {
-  "id": "7f03a6474c589aa7",
-  "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-    "published": "Wed, 09 Dec 2026 14:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "d6633e76acccc2c3",
-  "title": "Rivian\u2019s answer to Tesla FSD will unlock another $250M investment from Uber",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-    "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla\u2019s Full Self-Driving software \u2014 an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
-    "published": "Wed, 09 Dec 2026 14:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "2c24c2ce0337aa17",
-  "title": "Spotify lays off 400 people as part of broad restructuring exercise",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
-    "summary": "Spotify is proposing structural changes that may impact 250 roles next year",
-    "published": "Wed, 09 Dec 2026 12:15:01 +0000"
-   }
-  ]
- },
- {
-  "id": "8040a17154acf2e0",
-  "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",
-    "published": "Wed, 09 Dec 2026 12:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "cfcc89e9d030d400",
-  "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-    "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-    "published": "Wed, 09 Dec 2026 10:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "3c6f4e3927621459",
-  "title": "We\u2019re co-designing an AI research assistant for policymakers.",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "blog-google-ai",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-    "published": "Wed, 09 Dec 2026 17:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "550e879ddd76b94f",
-  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-    "published": "Wed, 09 Dec 2026 18:00:00 GMT"
-   }
-  ]
- },
- {
-  "id": "e76431827bf285ba",
-  "title": "How much water and electricity does AI use?",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-    "published": "Wed, 09 Dec 2026 09:00:00 GMT"
-   }
-  ]
- },
- {
-  "id": "128996ee12643c8d",
-  "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-  "topic": "bitcoin",
-  "source_count": 2,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ETWPKJQ2FRZR8YE55J9WRH/hong-kong-bridge-2.jpg\" alt=\"Hong Kong passes crypto tax break, courting funds and family offices\" class=\"type:primaryImage\"></p><p>The legislation comes as Hong Kong\u2019s single-family office sector has grown 25% in two years to an estimated 3,384 firms.</p>",
-    "published": "Thu, 10 Dec 2026 03:03:46 +0000"
-   },
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-    "summary": "The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.",
-    "published": "Thu, 10 Dec 2026 09:37:13 +0000"
-   }
-  ]
- },
- {
-  "id": "01279b7f72397463",
-  "title": "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg\" alt=\"Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019\" class=\"type:primaryImage\"></p><p>Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.</p>",
-    "published": "Thu, 10 Dec 2026 01:03:24 +0000"
-   }
-  ]
- },
- {
-  "id": "649c1e8f379ee132",
-  "title": "Broadridge pilots stock tokenization for employee shareholders",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png\" alt=\"Broadridge pilots stock tokenization for employee shareholders\" class=\"type:primaryImage\"></p><p>The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.</p>",
-    "published": "Wed, 09 Dec 2026 23:10:25 +0000"
-   }
-  ]
- },
- {
-  "id": "2bb11a0eabdd35c1",
-  "title": "Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg\" alt=\"Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief\" class=\"type:primaryImage\"></p><p>The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.</p>",
-    "published": "Wed, 09 Dec 2026 22:23:37 +0000"
-   }
-  ]
- },
- {
-  "id": "3b7614be2e4996cf",
-  "title": "Cypherpunk moves to shore up share price with reverse stock split",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png\" alt=\"Cypherpunk moves to shore up share price with reverse stock split\" class=\"type:primaryImage\"></p><p>The Zcash treasury and mining company\u2019s shares have fallen 41% over the past month, nearing Nasdaq\u2019s $1 minimum bid price requirement.</p>",
-    "published": "Wed, 09 Dec 2026 21:19:34 +0000"
-   }
-  ]
- },
- {
-  "id": "600af5f6d9ca6d9b",
-  "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png\" alt=\"Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint\" class=\"type:primaryImage\"></p><p>Speaking at the Blockchain Association\u2019s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.</p>",
-    "published": "Wed, 09 Dec 2026 20:54:53 +0000"
-   }
-  ]
- },
- {
-  "id": "88ee26e2e1084dd3",
-  "title": "CryptoQuant says Bitcoin\u2019s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
-    "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
-    "published": "Thu, 10 Dec 2026 05:20:00 +0000"
-   }
-  ]
- },
- {
-  "id": "3103d26b49827f26",
-  "title": "SEC\u2019s Trading and Markets Division to prioritize framework for self-custodial wallets",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
-    "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
-    "published": "Thu, 10 Dec 2026 03:17:20 +0000"
-   }
-  ]
- },
- {
-  "id": "e31a5a346c030f69",
-  "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-    "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
-    "published": "Wed, 09 Dec 2026 22:20:42 +0000"
-   }
-  ]
- },
- {
-  "id": "18fada8993e19e90",
-  "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-    "summary": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
-    "published": "Wed, 09 Dec 2026 20:23:39 +0000"
-   }
-  ]
- },
- {
-  "id": "c581b66a0838e30e",
-  "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/apple-aiml-research/ml-simplefold",
-    "summary": "<p>Article URL: <a href=\"https://github.com/apple-aiml-research/ml-simplefold\">https://github.com/apple-aiml-research/ml-simplefold</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50834275\">https://news.ycombinator.com/item?id=50834275</a></p> <p>Points: 3</p> <p># Comments: 0</p>",
-    "published": "Thu, 10 Dec 2026 06:20:01 +0000"
-   }
-  ]
- },
- {
-  "id": "dc3278902414a252",
-  "title": "Show HN: Ultra-wideband pt. 1 \u2013 how it works",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://awill.co/uwb-pt1",
-    "summary": "<p>an introduction to magical technology known as ultra-wideband(uwb).</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833907\">https://news.ycombinator.com/item?id=50833907</a></p> <p>Points: 15</p> <p># Comments: 6</p>",
-    "published": "Thu, 10 Dec 2026 05:26:16 +0000"
-   }
-  ]
- },
- {
-  "id": "823d6b6e06234f6c",
-  "title": "Run iOS 27 as an App on Android",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/tiann/iDroid",
-    "summary": "<p>Article URL: <a href=\"https://github.com/tiann/iDroid\">https://github.com/tiann/iDroid</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833569\">https://news.ycombinator.com/item?id=50833569</a></p> <p>Points: 111</p> <p># Comments: 27</p>",
-    "published": "Thu, 10 Dec 2026 04:39:10 +0000"
-   }
-  ]
- },
- {
-  "id": "1eeca6e0621d7e85",
-  "title": "US draft law that could restrict publication of open weights AI models [pdf]",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "summary": "<p>Article URL: <a href=\"https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833479\">https://news.ycombinator.com/item?id=50833479</a></p> <p>Points: 216</p> <p># Comments: 138</p>",
-    "published": "Thu, 10 Dec 2026 04:24:35 +0000"
-   }
-  ]
- },
- {
-  "id": "e48dacd50913994f",
-  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/facebookresearch/universal-brain",
-    "summary": "<p>Article URL: <a href=\"https://github.com/facebookresearch/universal-brain\">https://github.com/facebookresearch/universal-brain</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50832741\">https://news.ycombinator.com/item?id=50832741</a></p> <p>Points: 183</p> <p># Comments: 101</p>",
-    "published": "Thu, 10 Dec 2026 02:39:35 +0000"
-   }
-  ]
- },
- {
-  "id": "31a1a8d7854385e8",
-  "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-    "summary": "<p>Article URL: <a href=\"https://www.fortiguard.com/psirt/FG-IR-26-290\">https://www.fortiguard.com/psirt/FG-IR-26-290</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831882\">https://news.ycombinator.com/item?id=50831882</a></p> <p>Points: 136</p> <p># Comments: 29</p>",
-    "published": "Thu, 10 Dec 2026 01:10:32 +0000"
-   }
-  ]
- },
- {
-  "id": "6a22cbe12112bf2c",
-  "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
-    "summary": "<p>Article URL: <a href=\"https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds\">https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831834\">https://news.ycombinator.com/item?id=50831834</a></p> <p>Points: 137</p> <p># Comments: 65</p>",
-    "published": "Thu, 10 Dec 2026 01:02:39 +0000"
-   }
-  ]
- },
- {
-  "id": "4819570b9f88016c",
-  "title": "Oil Wells Hidden in Plain Sight in L.A",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://lamag.com/technology/hidden-oil-wells/",
-    "summary": "<p>Article URL: <a href=\"https://lamag.com/technology/hidden-oil-wells/\">https://lamag.com/technology/hidden-oil-wells/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831582\">https://news.ycombinator.com/item?id=50831582</a></p> <p>Points: 53</p> <p># Comments: 18</p>",
-    "published": "Thu, 10 Dec 2026 00:34:37 +0000"
-   }
-  ]
- },
- {
-  "id": "e5f3f1d927c1dcf2",
-  "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-    "summary": "<p>Article URL: <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831338\">https://news.ycombinator.com/item?id=50831338</a></p> <p>Points: 156</p> <p># Comments: 65</p>",
-    "published": "Thu, 10 Dec 2026 00:10:33 +0000"
-   }
-  ]
- },
- {
-  "id": "869e6acd58c424da",
-  "title": "Additional privacy information for Australian users",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/policies/au-privacy-information",
-    "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
-    "published": "Thu, 10 Dec 2026 12:00:00 GMT"
-   }
-  ]
- },
- {
-  "id": "f21ee4ef23ad2b69",
-  "title": "Reconstructing molecular structures with AI",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "published": "Thu, 10 Dec 2026 08:00:00 GMT"
-   }
-  ]
- },
- {
-  "id": "4918f150cb1f82a6",
-  "title": "Claude Explore \ud83e\udd16, Midjourney v9 \ud83d\uddbc\ufe0f, Gemini agents \ud83c\udf10",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "tldr-ai",
-    "url": "https://tldr.tech/ai/2026-12-10",
-    "summary": "",
-    "published": "Thu, 10 Dec 2026 00:00:00 GMT"
-   }
-  ]
- },
- {
   "id": "ad96dad222cc80ed",
   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
   "topic": "bitcoin",
@@ -3249,13 +2641,19 @@
   "id": "d9f55bf9074bbbc8",
   "title": "Ask HN: What Are You Optimistic About?",
   "topic": "both",
-  "source_count": 1,
+  "source_count": 2,
   "sources": [
    {
     "source": "hn",
     "url": "https://news.ycombinator.com/item?id=50872798",
     "summary": "<p>I\u2019m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.<p>Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872798\">https://news.ycombinator.com/item?id=50872798</a></p> <p>Points: 20</p> <p># Comments: 15</p>",
     "published": "Sun, 13 Dec 2026 04:16:47 +0000"
+   },
+   {
+    "source": "hn",
+    "url": "https://news.ycombinator.com/item?id=50880426",
+    "summary": "<p>What are you working on? What have you been curious about lately?</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880426\">https://news.ycombinator.com/item?id=50880426</a></p> <p>Points: 30</p> <p># Comments: 52</p>",
+    "published": "Sun, 13 Dec 2026 19:58:37 +0000"
    }
   ]
  },
@@ -3424,6 +2822,370 @@
     "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
     "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
     "published": "Sat, 12 Dec 2026 22:10:44 +0000"
+   }
+  ]
+ },
+ {
+  "id": "2f35fc68530db831",
+  "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg\" alt=\"Sports betting reportedly linked to increases in US bankruptcy, suicide\" class=\"type:primaryImage\"></p><p>\u201cFor the average citizen, online sports betting is inescapable,\u201d the report said.</p>",
+    "published": "Sun, 13 Dec 2026 12:15:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a4e63042fb0342da",
+  "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg\" alt=\"Australian PM to discuss wave of cyberattacks with AI chiefs at G-20\" class=\"type:primaryImage\"></p><p>Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026. </p>",
+    "published": "Sun, 13 Dec 2026 10:11:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "cc7ac009ee2eba5e",
+  "title": "Saylor hints at another bitcoin buy as Strategy\u2019s STRC buybacks top $2 billion this quarter",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+    "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+    "published": "Sun, 13 Dec 2026 19:49:19 +0000"
+   }
+  ]
+ },
+ {
+  "id": "38fe9cee1c15f652",
+  "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+    "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+    "published": "Sun, 13 Dec 2026 17:01:42 +0000"
+   }
+  ]
+ },
+ {
+  "id": "d3f217c09bf6726a",
+  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "summary": "<p>Article URL: <a href=\"https://gravitylinux.org/blog/m4-release/\">https://gravitylinux.org/blog/m4-release/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880229\">https://news.ycombinator.com/item?id=50880229</a></p> <p>Points: 49</p> <p># Comments: 10</p>",
+    "published": "Sun, 13 Dec 2026 19:39:58 +0000"
+   }
+  ]
+ },
+ {
+  "id": "d80592ee5eb63a91",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "summary": "<p>Article URL: <a href=\"https://www.sid.ai/research/llm-output-vs-human-text\">https://www.sid.ai/research/llm-output-vs-human-text</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879862\">https://news.ycombinator.com/item?id=50879862</a></p> <p>Points: 137</p> <p># Comments: 118</p>",
+    "published": "Sun, 13 Dec 2026 19:06:06 +0000"
+   }
+  ]
+ },
+ {
+  "id": "ca5d63000dc5241d",
+  "title": "Google Fi adds Verizon as a second 5G network",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "summary": "<p><a href=\"https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_network_is_verizon/\" rel=\"nofollow\">https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...</a><p><a href=\"https://arstechnica.com/google/2026/11/google-fi-adds-support-for-a-second-5g-network-wont-say-which-one/\" rel=\"nofollow\">https://arstechnica.com/google/2026/11/google-fi-adds-suppor...</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879762\">https://news.ycombinator.com/item?id=50879762</a></p> <p>Points: 70</p> <p># Comments: 47</p>",
+    "published": "Sun, 13 Dec 2026 18:56:23 +0000"
+   }
+  ]
+ },
+ {
+  "id": "ae1b2b438d8b91fb",
+  "title": "Consider the Lobster (2004) [pdf]",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+    "summary": "<p>Article URL: <a href=\"https://www.columbia.edu/~col8/lobsterarticle.pdf\">https://www.columbia.edu/~col8/lobsterarticle.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879699\">https://news.ycombinator.com/item?id=50879699</a></p> <p>Points: 42</p> <p># Comments: 10</p>",
+    "published": "Sun, 13 Dec 2026 18:50:14 +0000"
+   }
+  ]
+ },
+ {
+  "id": "9509cdd83ffcbd8a",
+  "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "summary": "<p>Article URL: <a href=\"https://www.air.security/blog-posts/ai-hulud\">https://www.air.security/blog-posts/ai-hulud</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879674\">https://news.ycombinator.com/item?id=50879674</a></p> <p>Points: 61</p> <p># Comments: 26</p>",
+    "published": "Sun, 13 Dec 2026 18:47:49 +0000"
+   }
+  ]
+ },
+ {
+  "id": "b49a1dfa14ade006",
+  "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+    "summary": "<p>Article URL: <a href=\"https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006\">https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50878719\">https://news.ycombinator.com/item?id=50878719</a></p> <p>Points: 78</p> <p># Comments: 26</p>",
+    "published": "Sun, 13 Dec 2026 17:06:04 +0000"
+   }
+  ]
+ },
+ {
+  "id": "f2c1fc701501891c",
+  "title": "A Language for Nobody",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "summary": "<p>Article URL: <a href=\"https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/\">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50878383\">https://news.ycombinator.com/item?id=50878383</a></p> <p>Points: 25</p> <p># Comments: 5</p>",
+    "published": "Sun, 13 Dec 2026 16:38:05 +0000"
+   }
+  ]
+ },
+ {
+  "id": "fbe5f7aee0206ba5",
+  "title": "Rust Needs to Decentralize",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "summary": "<p>Article URL: <a href=\"https://jyn.dev/rust-needs-to-decentralize/\">https://jyn.dev/rust-needs-to-decentralize/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50877748\">https://news.ycombinator.com/item?id=50877748</a></p> <p>Points: 85</p> <p># Comments: 46</p>",
+    "published": "Sun, 13 Dec 2026 15:46:35 +0000"
+   }
+  ]
+ },
+ {
+  "id": "c2d1c84be2676a21",
+  "title": "First steps on a new server",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+    "summary": "<p>Article URL: <a href=\"https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876802\">https://news.ycombinator.com/item?id=50876802</a></p> <p>Points: 272</p> <p># Comments: 137</p>",
+    "published": "Sun, 13 Dec 2026 14:28:14 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a7f7925340cb73bc",
+  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "summary": "<p>Article URL: <a href=\"https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md\">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876782\">https://news.ycombinator.com/item?id=50876782</a></p> <p>Points: 184</p> <p># Comments: 31</p>",
+    "published": "Sun, 13 Dec 2026 14:26:20 +0000"
+   }
+  ]
+ },
+ {
+  "id": "650eeb60f92d1a8f",
+  "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "summary": "<p>Article URL: <a href=\"https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/\">https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876644\">https://news.ycombinator.com/item?id=50876644</a></p> <p>Points: 240</p> <p># Comments: 113</p>",
+    "published": "Sun, 13 Dec 2026 14:14:38 +0000"
+   }
+  ]
+ },
+ {
+  "id": "3b69687c43d87035",
+  "title": "Ask HN: Best Podcasts of 2026?",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://news.ycombinator.com/item?id=50876124",
+    "summary": "<p>For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll\u2019s Mindscape - Cheeky Pint</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876124\">https://news.ycombinator.com/item?id=50876124</a></p> <p>Points: 93</p> <p># Comments: 143</p>",
+    "published": "Sun, 13 Dec 2026 13:22:22 +0000"
+   }
+  ]
+ },
+ {
+  "id": "9ff235c7f76ee222",
+  "title": "Apple's password reset is offline with error 503",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://iforgot.apple.com/",
+    "summary": "<p>Article URL: <a href=\"https://iforgot.apple.com/\">https://iforgot.apple.com/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50875702\">https://news.ycombinator.com/item?id=50875702</a></p> <p>Points: 342</p> <p># Comments: 188</p>",
+    "published": "Sun, 13 Dec 2026 12:37:27 +0000"
+   }
+  ]
+ },
+ {
+  "id": "604068ff8b988343",
+  "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "summary": "<p>Article URL: <a href=\"https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat\">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50875205\">https://news.ycombinator.com/item?id=50875205</a></p> <p>Points: 205</p> <p># Comments: 98</p>",
+    "published": "Sun, 13 Dec 2026 11:30:43 +0000"
+   }
+  ]
+ },
+ {
+  "id": "c52bdd6fb0d11da8",
+  "title": "Disappearing White Christmas",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "summary": "<p>Article URL: <a href=\"https://www.adriankrebs.ch/blog/white-christmas/\">https://www.adriankrebs.ch/blog/white-christmas/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50874752\">https://news.ycombinator.com/item?id=50874752</a></p> <p>Points: 326</p> <p># Comments: 179</p>",
+    "published": "Sun, 13 Dec 2026 10:33:27 +0000"
+   }
+  ]
+ },
+ {
+  "id": "7309c4b10776fc25",
+  "title": "A guide through civil court for people who show up alone",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://free.law/justice-initiatives/litigant-portal/",
+    "summary": "<p>Article URL: <a href=\"https://free.law/justice-initiatives/litigant-portal/\">https://free.law/justice-initiatives/litigant-portal/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872748\">https://news.ycombinator.com/item?id=50872748</a></p> <p>Points: 20</p> <p># Comments: 0</p>",
+    "published": "Sun, 13 Dec 2026 04:08:35 +0000"
+   }
+  ]
+ },
+ {
+  "id": "2dd85e8c219c3ee4",
+  "title": "The best apps to make new friends right now",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+    "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+    "published": "Sun, 13 Dec 2026 20:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "602f3ea3b04b6803",
+  "title": "Claude users\u2019 biggest request is AI safety",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "published": "Sun, 13 Dec 2026 19:33:17 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a53e858f3d3411f4",
+  "title": "The quiet DC outfit that helped crack open Megaspeed says it\u2019s \u2018just the tip of the iceberg\u2019",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+    "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+    "published": "Sun, 13 Dec 2026 18:46:34 +0000"
+   }
+  ]
+ },
+ {
+  "id": "2d9a66113ad67f0e",
+  "title": "TechCrunch Mobility: Rivian\u2019s big autonomy bet is starting to pay off",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "published": "Sun, 13 Dec 2026 17:05:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "392619e752cb566f",
+  "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "published": "Sun, 13 Dec 2026 16:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "4d64bf9561c2cf8d",
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "published": "Sun, 13 Dec 2026 15:00:00 +0000"
    }
   ]
  }
