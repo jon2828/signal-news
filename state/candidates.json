@@ -42,62 +42,6 @@
   ]
  },
  {
-  "id": "b0c5abc71e6a39ab",
-  "title": "The Intel 8087 chip: logarithm algorithms",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-    "summary": "<p>Article URL: <a href=\"http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50819142\">https://news.ycombinator.com/item?id=50819142</a></p> <p>Points: 153</p> <p># Comments: 35</p>",
-    "published": "Wed, 09 Dec 2026 06:28:47 +0000"
-   }
-  ]
- },
- {
-  "id": "33c4ae8283d619a1",
-  "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-    "summary": "<p>Article URL: <a href=\"https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/\">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818663\">https://news.ycombinator.com/item?id=50818663</a></p> <p>Points: 435</p> <p># Comments: 213</p>",
-    "published": "Wed, 09 Dec 2026 05:08:06 +0000"
-   }
-  ]
- },
- {
-  "id": "5da8d85e7e61eeea",
-  "title": "Building a networking switch ASIC chip",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://essenceia.github.io/projects/expresso/",
-    "summary": "<p>Article URL: <a href=\"https://essenceia.github.io/projects/expresso/\">https://essenceia.github.io/projects/expresso/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818230\">https://news.ycombinator.com/item?id=50818230</a></p> <p>Points: 200</p> <p># Comments: 24</p>",
-    "published": "Wed, 09 Dec 2026 03:59:54 +0000"
-   }
-  ]
- },
- {
-  "id": "c6fc9559d3306599",
-  "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/google/anneal",
-    "summary": "<p>Article URL: <a href=\"https://github.com/google/anneal\">https://github.com/google/anneal</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818064\">https://news.ycombinator.com/item?id=50818064</a></p> <p>Points: 696</p> <p># Comments: 200</p>",
-    "published": "Wed, 09 Dec 2026 03:30:24 +0000"
-   }
-  ]
- },
- {
   "id": "3890e33a6f13753b",
   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
   "topic": "ai",
@@ -618,292 +562,6 @@
     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
     "summary": "<p>Article URL: <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831338\">https://news.ycombinator.com/item?id=50831338</a></p> <p>Points: 156</p> <p># Comments: 65</p>",
     "published": "Thu, 10 Dec 2026 00:10:33 +0000"
-   }
-  ]
- },
- {
-  "id": "7f620094f3e091db",
-  "title": "Anthropic announces Explore, a Claude artifacts app store",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://claude.com/resources/articles/explore-artifacts",
-    "summary": "<p>Article URL: <a href=\"https://claude.com/resources/articles/explore-artifacts\">https://claude.com/resources/articles/explore-artifacts</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829443\">https://news.ycombinator.com/item?id=50829443</a></p> <p>Points: 122</p> <p># Comments: 71</p>",
-    "published": "Wed, 09 Dec 2026 21:50:25 +0000"
-   }
-  ]
- },
- {
-  "id": "0308e45488a425aa",
-  "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://olo-desktop.com/",
-    "summary": "<p>Article URL: <a href=\"https://olo-desktop.com/\">https://olo-desktop.com/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829167\">https://news.ycombinator.com/item?id=50829167</a></p> <p>Points: 356</p> <p># Comments: 173</p>",
-    "published": "Wed, 09 Dec 2026 21:29:44 +0000"
-   }
-  ]
- },
- {
-  "id": "fb3aef2c67cbc18a",
-  "title": "After Oakland installed classroom air purifiers, kids missed less school",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-    "summary": "<p>Article URL: <a href=\"https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/\">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828982\">https://news.ycombinator.com/item?id=50828982</a></p> <p>Points: 545</p> <p># Comments: 263</p>",
-    "published": "Wed, 09 Dec 2026 21:16:45 +0000"
-   }
-  ]
- },
- {
-  "id": "0032c2ba63d6c14a",
-  "title": ".NET Framework flaw lets unauthenticated attackers run code",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-    "summary": "<p>Article URL: <a href=\"https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce\">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828804\">https://news.ycombinator.com/item?id=50828804</a></p> <p>Points: 200</p> <p># Comments: 79</p>",
-    "published": "Wed, 09 Dec 2026 21:03:04 +0000"
-   }
-  ]
- },
- {
-  "id": "a507283dc2b1daef",
-  "title": "Plants That Live Off Fungi",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
-    "summary": "<p>Article URL: <a href=\"https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html\">https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828344\">https://news.ycombinator.com/item?id=50828344</a></p> <p>Points: 95</p> <p># Comments: 5</p>",
-    "published": "Wed, 09 Dec 2026 20:29:36 +0000"
-   }
-  ]
- },
- {
-  "id": "0d82f49dcbda47c8",
-  "title": "GPUI Has Its Own Repository",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://zed.dev/blog/gpui-own-repository",
-    "summary": "<p>Article URL: <a href=\"https://zed.dev/blog/gpui-own-repository\">https://zed.dev/blog/gpui-own-repository</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50827147\">https://news.ycombinator.com/item?id=50827147</a></p> <p>Points: 213</p> <p># Comments: 60</p>",
-    "published": "Wed, 09 Dec 2026 19:05:35 +0000"
-   }
-  ]
- },
- {
-  "id": "5f4091683812d8c6",
-  "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://twitter.com/i/trending/2130681329087906197",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/i/trending/2130681329087906197\">https://twitter.com/i/trending/2130681329087906197</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50826766\">https://news.ycombinator.com/item?id=50826766</a></p> <p>Points: 864</p> <p># Comments: 472</p>",
-    "published": "Wed, 09 Dec 2026 18:43:50 +0000"
-   }
-  ]
- },
- {
-  "id": "df4c6874f5362530",
-  "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-    "published": "Thu, 10 Dec 2026 02:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "1a0feb354722ac3a",
-  "title": "Nvidia just issued a slew of new warnings about problems with its business",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-    "published": "Thu, 10 Dec 2026 00:38:14 +0000"
-   }
-  ]
- },
- {
-  "id": "a0d5e8bba767529f",
-  "title": "Former product chief at X launches trust infrastructure startup called Foil",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-    "published": "Wed, 09 Dec 2026 22:26:39 +0000"
-   }
-  ]
- },
- {
-  "id": "0a521836f987a2ec",
-  "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-    "published": "Wed, 09 Dec 2026 22:19:32 +0000"
-   }
-  ]
- },
- {
-  "id": "151246065bbc30fc",
-  "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-    "published": "Wed, 09 Dec 2026 21:48:56 +0000"
-   }
-  ]
- },
- {
-  "id": "d69fe83d1e87157a",
-  "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
-    "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
-    "published": "Wed, 09 Dec 2026 21:43:58 +0000"
-   }
-  ]
- },
- {
-  "id": "950960376221d264",
-  "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "published": "Wed, 09 Dec 2026 21:17:22 +0000"
-   }
-  ]
- },
- {
-  "id": "c8daf44ca4b775bf",
-  "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-    "published": "Wed, 09 Dec 2026 20:53:13 +0000"
-   }
-  ]
- },
- {
-  "id": "8716d92078f74979",
-  "title": "You might be able to get an iPhone Duo for the holidays after all",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-    "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
-    "published": "Wed, 09 Dec 2026 20:21:26 +0000"
-   }
-  ]
- },
- {
-  "id": "35de322c1006cee4",
-  "title": "AI\u2019s Jevons paradox may be losing steam",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-    "published": "Wed, 09 Dec 2026 20:04:30 +0000"
-   }
-  ]
- },
- {
-  "id": "ede7fc8631d5ca63",
-  "title": "Try your Google AI Ultra plan in eligible coding agents",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "blog-google-ai",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-    "published": "Wed, 09 Dec 2026 22:30:00 +0000"
-   }
-  ]
- },
- {
-  "id": "6038bf24f14a4bd6",
-  "title": "Investing in San Francisco",
-  "topic": "ai",
-  "source_count": 2,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "published": "Thu, 10 Dec 2026 15:00:00 GMT"
-   },
-   {
-    "source": "hn",
-    "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-    "summary": "<p>Article URL: <a href=\"https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure\">https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844617\">https://news.ycombinator.com/item?id=50844617</a></p> <p>Points: 0</p> <p># Comments: 0</p>",
-    "published": "Thu, 10 Dec 2026 21:16:05 +0000"
-   }
-  ]
- },
- {
-  "id": "26704865ba4f1c54",
-  "title": "Honoring human rights defenders",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "published": "Thu, 10 Dec 2026 14:00:00 GMT"
    }
   ]
  },
@@ -3291,13 +2949,19 @@
   "id": "2eec2fd949748517",
   "title": "Where we live, and where we don't",
   "topic": "both",
-  "source_count": 1,
+  "source_count": 2,
   "sources": [
    {
     "source": "hn",
     "url": "https://wherewelive.bogachev.fr/",
     "summary": "<p>Article URL: <a href=\"https://wherewelive.bogachev.fr/\">https://wherewelive.bogachev.fr/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50866224\">https://news.ycombinator.com/item?id=50866224</a></p> <p>Points: 128</p> <p># Comments: 53</p>",
     "published": "Sat, 12 Dec 2026 15:10:30 +0000"
+   },
+   {
+    "source": "hn",
+    "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+    "summary": "<p>Article URL: <a href=\"https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/\">https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872367\">https://news.ycombinator.com/item?id=50872367</a></p> <p>Points: 42</p> <p># Comments: 11</p>",
+    "published": "Sun, 13 Dec 2026 02:51:43 +0000"
    }
   ]
  },
@@ -3494,6 +3158,272 @@
     "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
     "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
     "published": "Sat, 12 Dec 2026 16:12:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "1e415b9d56cb3153",
+  "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg\" alt=\"Hylo offers 10% bounty to recover funds after $9.86M Solana exploit\" class=\"type:primaryImage\"></p><p>The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.</p>",
+    "published": "Sun, 13 Dec 2026 07:07:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "b934ff30cfa4308c",
+  "title": "Memory safe C and C++, checked at compile time",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://safe-c-project.github.io/",
+    "summary": "<p>Article URL: <a href=\"https://safe-c-project.github.io/\">https://safe-c-project.github.io/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50873078\">https://news.ycombinator.com/item?id=50873078</a></p> <p>Points: 51</p> <p># Comments: 13</p>",
+    "published": "Sun, 13 Dec 2026 05:21:47 +0000"
+   }
+  ]
+ },
+ {
+  "id": "22d96e970ccb85ed",
+  "title": "OriDomi \u2013 fold the DOM like paper",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://oridomi.dmotz.net/",
+    "summary": "<p>Article URL: <a href=\"https://oridomi.dmotz.net/\">https://oridomi.dmotz.net/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50873021\">https://news.ycombinator.com/item?id=50873021</a></p> <p>Points: 17</p> <p># Comments: 0</p>",
+    "published": "Sun, 13 Dec 2026 05:05:25 +0000"
+   }
+  ]
+ },
+ {
+  "id": "594ae86d07377692",
+  "title": "SciFi Book Awards Browser",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+    "summary": "<p>Article URL: <a href=\"https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid\">https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872955\">https://news.ycombinator.com/item?id=50872955</a></p> <p>Points: 10</p> <p># Comments: 5</p>",
+    "published": "Sun, 13 Dec 2026 04:48:48 +0000"
+   }
+  ]
+ },
+ {
+  "id": "f0cbd2dcdfd68f83",
+  "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+    "summary": "<p>Article URL: <a href=\"https://www.mattmontag.com/music/nokia-chippy-soundbank\">https://www.mattmontag.com/music/nokia-chippy-soundbank</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872944\">https://news.ycombinator.com/item?id=50872944</a></p> <p>Points: 9</p> <p># Comments: 0</p>",
+    "published": "Sun, 13 Dec 2026 04:45:55 +0000"
+   }
+  ]
+ },
+ {
+  "id": "715cf49565af2ef0",
+  "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "summary": "<p>Article URL: <a href=\"https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872883\">https://news.ycombinator.com/item?id=50872883</a></p> <p>Points: 47</p> <p># Comments: 3</p>",
+    "published": "Sun, 13 Dec 2026 04:34:55 +0000"
+   }
+  ]
+ },
+ {
+  "id": "d9f55bf9074bbbc8",
+  "title": "Ask HN: What Are You Optimistic About?",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "summary": "<p>I\u2019m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.<p>Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872798\">https://news.ycombinator.com/item?id=50872798</a></p> <p>Points: 20</p> <p># Comments: 15</p>",
+    "published": "Sun, 13 Dec 2026 04:16:47 +0000"
+   }
+  ]
+ },
+ {
+  "id": "cfca9e74c8e30e5e",
+  "title": "An Agreement with Andr\u00e9, and What's Next",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+    "summary": "<p>Article URL: <a href=\"https://rubycentral.org/news/an-agreement-and-whats-next/\">https://rubycentral.org/news/an-agreement-and-whats-next/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872758\">https://news.ycombinator.com/item?id=50872758</a></p> <p>Points: 15</p> <p># Comments: 1</p>",
+    "published": "Sun, 13 Dec 2026 04:10:39 +0000"
+   }
+  ]
+ },
+ {
+  "id": "e498a05c2424a65b",
+  "title": "SSH-only operating system for the Macintosh SE",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+    "summary": "<p>Article URL: <a href=\"https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/\">https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872481\">https://news.ycombinator.com/item?id=50872481</a></p> <p>Points: 26</p> <p># Comments: 3</p>",
+    "published": "Sun, 13 Dec 2026 03:11:46 +0000"
+   }
+  ]
+ },
+ {
+  "id": "ce9c2de0806faa31",
+  "title": "Unblockable Communication with Gravity [pdf]",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://arxiv.org/abs/2511.16710",
+    "summary": "<p>Article URL: <a href=\"https://arxiv.org/abs/2511.16710\">https://arxiv.org/abs/2511.16710</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872467\">https://news.ycombinator.com/item?id=50872467</a></p> <p>Points: 25</p> <p># Comments: 10</p>",
+    "published": "Sun, 13 Dec 2026 03:09:09 +0000"
+   }
+  ]
+ },
+ {
+  "id": "f44c2232bc72c4ec",
+  "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+    "summary": "<p>Article URL: <a href=\"https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage\">https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50871734\">https://news.yc",
+    "published": "Sun, 13 Dec 2026 01:05:38 +0000"
+   }
+  ]
+ },
+ {
+  "id": "0cbc633c77819e58",
+  "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+    "summary": "<p>Article URL: <a href=\"https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/\">https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50871717\">https://news.ycombinator.com/item?id=50871717</a></p> <p>Points: 66</p> <p># Comments: 9</p>",
+    "published": "Sun, 13 Dec 2026 01:03:29 +0000"
+   }
+  ]
+ },
+ {
+  "id": "40e34f264d166ccd",
+  "title": "Installing PWA just became way easier",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "summary": "<p>Article URL: <a href=\"https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\">https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50871407\">https://news.ycombinator.com/item?id=50871407</a></p> <p>Points: 152</p> <p># Comments: 49</p>",
+    "published": "Sun, 13 Dec 2026 00:21:40 +0000"
+   }
+  ]
+ },
+ {
+  "id": "05e71a1c0e213c28",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "summary": "<p>Article URL: <a href=\"https://math.mit.edu/~drew/erh/\">https://math.mit.edu/~drew/erh/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50870672\">https://news.ycombinator.com/item?id=50870672</a></p> <p>Points: 315</p> <p># Comments: 172</p>",
+    "published": "Sat, 12 Dec 2026 22:48:46 +0000"
+   }
+  ]
+ },
+ {
+  "id": "301bc62a44569359",
+  "title": "BMDS \u2013 Bare Metal Do Stuff",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://github.com/jthwho/bmds",
+    "summary": "<p>Article URL: <a href=\"https://github.com/jthwho/bmds\">https://github.com/jthwho/bmds</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50870327\">https://news.ycombinator.com/item?id=50870327</a></p> <p>Points: 76</p> <p># Comments: 16</p>",
+    "published": "Sat, 12 Dec 2026 22:17:45 +0000"
+   }
+  ]
+ },
+ {
+  "id": "2ad653dffea3c8f4",
+  "title": "I found re-used images in Alzheimer's papers",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "summary": "<p>Article URL: <a href=\"https://science.caseyhandmer.com/alzheimers/\">https://science.caseyhandmer.com/alzheimers/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50870018\">https://news.ycombinator.com/item?id=50870018</a></p> <p>Points: 470</p> <p># Comments: 216</p>",
+    "published": "Sat, 12 Dec 2026 21:44:48 +0000"
+   }
+  ]
+ },
+ {
+  "id": "258eb225db681dca",
+  "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+    "summary": "<p>Article URL: <a href=\"https://www.tunbury.org/2026/12/02/zinc-fpga/\">https://www.tunbury.org/2026/12/02/zinc-fpga/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50869674\">https://news.ycombinator.com/item?id=50869674</a></p> <p>Points: 115</p> <p># Comments: 5</p>",
+    "published": "Sat, 12 Dec 2026 21:13:04 +0000"
+   }
+  ]
+ },
+ {
+  "id": "dd8257127485ce29",
+  "title": "Cat Petting Simulator",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://pet-the-cat.pages.dev/",
+    "summary": "<p>Article URL: <a href=\"https://pet-the-cat.pages.dev/\">https://pet-the-cat.pages.dev/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50869171\">https://news.ycombinator.com/item?id=50869171</a></p> <p>Points: 242</p> <p># Comments: 79</p>",
+    "published": "Sat, 12 Dec 2026 20:19:27 +0000"
+   }
+  ]
+ },
+ {
+  "id": "2314ab1e43fe7fb7",
+  "title": "Brooklyn\u2019s Pioneer Works says it\u2019s \u2018deeply sorry\u2019 for hosting Palantir party",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "published": "Sat, 12 Dec 2026 22:10:44 +0000"
    }
   ]
  }
