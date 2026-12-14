@@ -1,37 +1,37 @@
 [
  {
-  "id": "3103d26b49827f26",
-  "title": "SEC\u2019s Trading and Markets Division to prioritize framework for self-custodial wallets",
+  "id": "97801fe88c861933",
+  "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
   "topic": "bitcoin",
-  "story": "sec-self-custody-framework",
-  "score": 7,
-  "raw_score": 7,
+  "story": "ethereum-quantum-consensus",
+  "score": 8,
+  "raw_score": 8,
   "weight": 1.0,
-  "reason": "Named SEC official prioritizing a self-custodial wallet framework is a significant regulatory development for Bitcoin holders.",
+  "reason": "Vitalik Buterin confirming the shelving of non-critical upgrades to prioritize quantum-safe consensus is a major protocol direction change.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
-    "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
-    "published": "Thu, 10 Dec 2026 03:17:20 +0000"
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+    "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
+    "published": "Thu, 10 Dec 2026 18:41:19 +0000"
    }
   ]
  },
  {
-  "id": "1eeca6e0621d7e85",
-  "title": "US draft law that could restrict publication of open weights AI models [pdf]",
-  "topic": "both",
-  "story": "safe-ai-act-draft",
+  "id": "ff8a94e4620157b1",
+  "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+  "topic": "bitcoin",
+  "story": "deepseek-ipo",
   "score": 7,
   "raw_score": 8,
   "weight": 0.9,
-  "reason": "Draft US legislation restricting open-weights AI publication is frontier-shifting regulatory news with the primary document as a source.",
+  "reason": "A $250B IPO valuation for a major AI lab is a significant financial milestone and market-moving event for the AI sector.",
   "sources": [
    {
-    "source": "hn",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "summary": "<p>Article URL: <a href=\"https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833479\">https://news.ycombinator.com/item?id=50833479</a></p> <p>Points: 216</p> <p># Comments: 138</p>",
-    "published": "Thu, 10 Dec 2026 04:24:35 +0000"
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg\" alt=\"DeepSeek eyes $250B IPO valuation with February filing target: Report\" class=\"type:primaryImage\"></p><p>DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.</p>",
+    "published": "Thu, 10 Dec 2026 10:26:36 +0000"
    }
   ]
  }
