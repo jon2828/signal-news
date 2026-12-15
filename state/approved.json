@@ -1,37 +1,61 @@
 [
  {
-  "id": "97801fe88c861933",
-  "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+  "id": "672ba649299492a5",
+  "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
   "topic": "bitcoin",
-  "story": "ethereum-quantum-consensus",
-  "score": 8,
-  "raw_score": 8,
+  "story": "coinbase-staking-ruling",
+  "score": 9,
+  "raw_score": 9,
   "weight": 1.0,
-  "reason": "Vitalik Buterin confirming the shelving of non-critical upgrades to prioritize quantum-safe consensus is a major protocol direction change.",
+  "reason": "Regulatory verdict ending a 3.5-year case against a major exchange, corroborated by two sources.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-    "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
-    "published": "Thu, 10 Dec 2026 18:41:19 +0000"
+    "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+    "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
+    "published": "Fri, 11 Dec 2026 06:00:20 +0000"
+   },
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg\" alt=\"Washington state judge rules Coinbase staking is not a security\" class=\"type:primaryImage\"></p><p>A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.</p>",
+    "published": "Fri, 11 Dec 2026 09:14:53 +0000"
    }
   ]
  },
  {
-  "id": "ff8a94e4620157b1",
-  "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-  "topic": "bitcoin",
-  "story": "deepseek-ipo",
-  "score": 7,
-  "raw_score": 8,
-  "weight": 0.9,
-  "reason": "A $250B IPO valuation for a major AI lab is a significant financial milestone and market-moving event for the AI sector.",
+  "id": "a0beaac744c1327e",
+  "title": "Introducing GPT\u20116.3 Astra",
+  "topic": "ai",
+  "story": "gpt-6-astra-release",
+  "score": 9,
+  "raw_score": 9,
+  "weight": 1.0,
+  "reason": "Frontier lab flagship model release, corroborated by four sources including independent benchmarks.",
   "sources": [
    {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg\" alt=\"DeepSeek eyes $250B IPO valuation with February filing target: Report\" class=\"type:primaryImage\"></p><p>DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.</p>",
-    "published": "Thu, 10 Dec 2026 10:26:36 +0000"
+    "source": "openai",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "summary": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
+    "published": "Fri, 11 Dec 2026 19:00:00 GMT"
+   },
+   {
+    "source": "hn",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "summary": "<p>Article URL: <a href=\"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859326\">https://news.ycombinator.com/item?id=50859326</a></p> <p>Points: 44</p> <p># Comments: 11</p>",
+    "published": "Fri, 11 Dec 2026 21:12:51 +0000"
+   },
+   {
+    "source": "hn",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "summary": "<p><a href=\"https://x.com/ArtificialAnlys/status/2131467792155312418\" rel=\"nofollow\">https://x.com/ArtificialAnlys/status/2131467792155312418</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857431\">https://news.ycombinator.com/item?id=50857431</a></p> <p>Points: 847</p> <p># Comments: 485</p>",
+    "published": "Fri, 11 Dec 2026 18:57:48 +0000"
+   },
+   {
+    "source": "tldr-ai",
+    "url": "https://tldr.tech/ai/2026-12-14",
+    "summary": "",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
    }
   ]
  }
