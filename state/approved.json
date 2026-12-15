@@ -1,61 +1,37 @@
 [
  {
-  "id": "672ba649299492a5",
-  "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+  "id": "33d552150978d9d8",
+  "title": "Bitcoin cryptographer says moving to new signature cryptography \u2018has to be Bitcoin\u2019s top priority\u2019",
   "topic": "bitcoin",
-  "story": "coinbase-staking-ruling",
+  "story": "bitcoin-signature-attack",
   "score": 9,
   "raw_score": 9,
   "weight": 1.0,
-  "reason": "Regulatory verdict ending a 3.5-year case against a major exchange, corroborated by two sources.",
+  "reason": "Frontier labs discovering an attack on Bitcoin signatures and a named cryptographer calling for a protocol-priority migration is frontier-shifting for Bitcoin.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-    "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
-    "published": "Fri, 11 Dec 2026 06:00:20 +0000"
-   },
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg\" alt=\"Washington state judge rules Coinbase staking is not a security\" class=\"type:primaryImage\"></p><p>A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.</p>",
-    "published": "Fri, 11 Dec 2026 09:14:53 +0000"
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+    "published": "Sat, 12 Dec 2026 21:12:07 +0000"
    }
   ]
  },
  {
-  "id": "a0beaac744c1327e",
-  "title": "Introducing GPT\u20116.3 Astra",
-  "topic": "ai",
-  "story": "gpt-6-astra-release",
-  "score": 9,
-  "raw_score": 9,
+  "id": "96e3d7f792770e12",
+  "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+  "topic": "bitcoin",
+  "story": "hylo-exploit",
+  "score": 7,
+  "raw_score": 7,
   "weight": 1.0,
-  "reason": "Frontier lab flagship model release, corroborated by four sources including independent benchmarks.",
+  "reason": "Confirmed $5.2 million exploit of a named protocol with onchain evidence is clearly publishable security news.",
   "sources": [
    {
-    "source": "openai",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "summary": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-    "published": "Fri, 11 Dec 2026 19:00:00 GMT"
-   },
-   {
-    "source": "hn",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "summary": "<p>Article URL: <a href=\"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859326\">https://news.ycombinator.com/item?id=50859326</a></p> <p>Points: 44</p> <p># Comments: 11</p>",
-    "published": "Fri, 11 Dec 2026 21:12:51 +0000"
-   },
-   {
-    "source": "hn",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "summary": "<p><a href=\"https://x.com/ArtificialAnlys/status/2131467792155312418\" rel=\"nofollow\">https://x.com/ArtificialAnlys/status/2131467792155312418</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857431\">https://news.ycombinator.com/item?id=50857431</a></p> <p>Points: 847</p> <p># Comments: 485</p>",
-    "published": "Fri, 11 Dec 2026 18:57:48 +0000"
-   },
-   {
-    "source": "tldr-ai",
-    "url": "https://tldr.tech/ai/2026-12-14",
-    "summary": "",
-    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+    "published": "Sat, 12 Dec 2026 16:12:33 +0000"
    }
   ]
  }
