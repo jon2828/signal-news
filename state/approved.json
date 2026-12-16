@@ -1,49 +1,43 @@
 [
  {
-  "id": "b9456b2e0643cb41",
-  "title": "Gemini Agent",
-  "topic": "both",
-  "story": "gemini-agent-launch",
+  "id": "88522bec31b164ff",
+  "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+  "topic": "bitcoin",
+  "story": "ethereum-160-bit-proposal",
   "score": 7,
-  "raw_score": 8,
-  "weight": 0.9,
-  "reason": "Google's frontier agent rollout across four countries is a major lab release corroborated by three sources.",
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "A concrete protocol-security proposal from a named, influential figure at the AI-crypto intersection is clearly publishable, though it is a proposal rather than an upgrade.",
   "sources": [
    {
-    "source": "hn",
-    "url": "https://gemini.google/overview/agent/",
-    "summary": "<p>Article URL: <a href=\"https://gemini.google/overview/agent/\">https://gemini.google/overview/agent/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893169\">https://news.ycombinator.com/item?id=50893169</a></p> <p>Points: 377</p> <p># Comments: 201</p>",
-    "published": "Mon, 14 Dec 2026 17:12:31 +0000"
-   },
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-    "published": "Mon, 14 Dec 2026 17:00:00 +0000"
-   },
-   {
-    "source": "tldr-ai",
-    "url": "https://tldr.tech/ai/2026-12-15",
-    "summary": "",
-    "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "summary": "Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.",
+    "published": "Tue, 15 Dec 2026 07:20:59 +0000"
    }
   ]
  },
  {
-  "id": "8ca008eca865b866",
-  "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
-  "topic": "bitcoin",
-  "story": "chainlink-nyse-data",
+  "id": "4474ad40f1555cd4",
+  "title": "Dynamic Weird Machine Programming",
+  "topic": "ai",
+  "story": "gpt6-cyber-nginx-vuln",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "Real-time NYSE equity data flowing to 70+ blockchains is an important infrastructure change enabling tokenized stocks and collateral.",
+  "reason": "A frontier lab demonstrating AI-driven exploitation of a real NGINX vulnerability, corroborated by two sources, is a notable and consequential research result.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
-    "summary": "Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ blockchains to help price tokenized stocks and ETFs and value collateral.",
-    "published": "Tue, 15 Dec 2026 13:31:02 +0000"
+    "source": "openai",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+   },
+   {
+    "source": "hn",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "summary": "<p>Article URL: <a href=\"https://openai.com/index/dynamic-weird-machine-programming/\">https://openai.com/index/dynamic-weird-machine-programming/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50919046\">https://news.ycombinator.com/item?id=50919046</a></p> <p>Points: 37</p> <p># Comments: 20</p>",
+    "published": "Wed, 16 Dec 2026 13:05:07 +0000"
    }
   ]
  }
