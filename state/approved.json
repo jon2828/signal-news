@@ -1,37 +1,19 @@
 [
  {
-  "id": "33d552150978d9d8",
-  "title": "Bitcoin cryptographer says moving to new signature cryptography \u2018has to be Bitcoin\u2019s top priority\u2019",
+  "id": "38fe9cee1c15f652",
+  "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
   "topic": "bitcoin",
-  "story": "bitcoin-signature-attack",
-  "score": 9,
-  "raw_score": 9,
-  "weight": 1.0,
-  "reason": "Frontier labs discovering an attack on Bitcoin signatures and a named cryptographer calling for a protocol-priority migration is frontier-shifting for Bitcoin.",
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-    "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
-    "published": "Sat, 12 Dec 2026 21:12:07 +0000"
-   }
-  ]
- },
- {
-  "id": "96e3d7f792770e12",
-  "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-  "topic": "bitcoin",
-  "story": "hylo-exploit",
+  "story": "a7-usdt-sanctions",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "Confirmed $5.2 million exploit of a named protocol with onchain evidence is clearly publishable security news.",
+  "reason": "A $10 billion sanctions-evasion scheme involving Tether, sourced to the FT, is a significant and concrete development for stablecoin readers.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
-    "published": "Sat, 12 Dec 2026 16:12:33 +0000"
+    "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+    "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+    "published": "Sun, 13 Dec 2026 17:01:42 +0000"
    }
   ]
  }
