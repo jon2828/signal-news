@@ -1,19 +1,43 @@
 [
  {
-  "id": "38fe9cee1c15f652",
-  "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
-  "topic": "bitcoin",
-  "story": "a7-usdt-sanctions",
+  "id": "250fe17bbcbb989e",
+  "title": "Meet Skydive",
+  "topic": "ai",
+  "story": "openai-skydive",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "A $10 billion sanctions-evasion scheme involving Tether, sourced to the FT, is a significant and concrete development for stablecoin readers.",
+  "reason": "A new OpenAI agent product that lets ChatGPT operate a Mac in real time is a notable frontier-lab release, corroborated by two sources.",
+  "sources": [
+   {
+    "source": "openai",
+    "url": "https://openai.com/index/meet-skydive",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+   },
+   {
+    "source": "hn",
+    "url": "https://openai.com/index/meet-skydive/",
+    "summary": "<p>Article URL: <a href=\"https://openai.com/index/meet-skydive/\">https://openai.com/index/meet-skydive/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50895017\">https://news.ycombinator.com/item?id=50895017</a></p> <p>Points: 948</p> <p># Comments: 896</p>",
+    "published": "Mon, 14 Dec 2026 19:02:44 +0000"
+   }
+  ]
+ },
+ {
+  "id": "9cc551377b3dce94",
+  "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+  "topic": "bitcoin",
+  "story": "occ-stablecoin-licensing",
+  "score": 7,
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "OCC opening the federal licensing window under the GENIUS Act is important regulatory infrastructure for stablecoin issuers.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-    "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
-    "published": "Sun, 13 Dec 2026 17:01:42 +0000"
+    "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+    "summary": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
+    "published": "Mon, 14 Dec 2026 20:32:08 +0000"
    }
   ]
  }
