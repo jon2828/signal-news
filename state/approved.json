@@ -1,43 +1,49 @@
 [
  {
-  "id": "250fe17bbcbb989e",
-  "title": "Meet Skydive",
-  "topic": "ai",
-  "story": "openai-skydive",
+  "id": "b9456b2e0643cb41",
+  "title": "Gemini Agent",
+  "topic": "both",
+  "story": "gemini-agent-launch",
   "score": 7,
-  "raw_score": 7,
-  "weight": 1.0,
-  "reason": "A new OpenAI agent product that lets ChatGPT operate a Mac in real time is a notable frontier-lab release, corroborated by two sources.",
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "Google's frontier agent rollout across four countries is a major lab release corroborated by three sources.",
   "sources": [
    {
-    "source": "openai",
-    "url": "https://openai.com/index/meet-skydive",
-    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+    "source": "hn",
+    "url": "https://gemini.google/overview/agent/",
+    "summary": "<p>Article URL: <a href=\"https://gemini.google/overview/agent/\">https://gemini.google/overview/agent/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893169\">https://news.ycombinator.com/item?id=50893169</a></p> <p>Points: 377</p> <p># Comments: 201</p>",
+    "published": "Mon, 14 Dec 2026 17:12:31 +0000"
    },
    {
-    "source": "hn",
-    "url": "https://openai.com/index/meet-skydive/",
-    "summary": "<p>Article URL: <a href=\"https://openai.com/index/meet-skydive/\">https://openai.com/index/meet-skydive/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50895017\">https://news.ycombinator.com/item?id=50895017</a></p> <p>Points: 948</p> <p># Comments: 896</p>",
-    "published": "Mon, 14 Dec 2026 19:02:44 +0000"
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+   },
+   {
+    "source": "tldr-ai",
+    "url": "https://tldr.tech/ai/2026-12-15",
+    "summary": "",
+    "published": "Tue, 15 Dec 2026 00:00:00 GMT"
    }
   ]
  },
  {
-  "id": "9cc551377b3dce94",
-  "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+  "id": "8ca008eca865b866",
+  "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
   "topic": "bitcoin",
-  "story": "occ-stablecoin-licensing",
+  "story": "chainlink-nyse-data",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "OCC opening the federal licensing window under the GENIUS Act is important regulatory infrastructure for stablecoin issuers.",
+  "reason": "Real-time NYSE equity data flowing to 70+ blockchains is an important infrastructure change enabling tokenized stocks and collateral.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-    "summary": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
-    "published": "Mon, 14 Dec 2026 20:32:08 +0000"
+    "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+    "summary": "Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ blockchains to help price tokenized stocks and ETFs and value collateral.",
+    "published": "Tue, 15 Dec 2026 13:31:02 +0000"
    }
   ]
  }
