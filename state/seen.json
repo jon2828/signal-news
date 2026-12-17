@@ -43188,5 +43188,335 @@
   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
   "first_seen": "2026-12-17T12:24:29.727089+00:00"
+ },
+ "7379159793efdd5e": {
+  "url": "https://openai.com/index/global-post-election-report",
+  "title": "Global post-election report",
+  "first_seen": "2026-12-17T21:54:26.275759+00:00"
+ },
+ "6367424bcb106446": {
+  "url": "https://tldr.tech/ai/2026-12-17",
+  "title": "Gemini Titanium \ud83d\udd10, Muse Video 2 \ud83c\udfac, Jev 1.16 \ud83d\udca1",
+  "first_seen": "2026-12-17T21:54:26.363778+00:00"
+ },
+ "af77b1259622f7bf": {
+  "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+  "first_seen": "2026-12-17T21:54:27.103823+00:00"
+ },
+ "6468795b2d1261b6": {
+  "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
+  "first_seen": "2026-12-17T21:54:27.103840+00:00"
+ },
+ "3b7c24e26d2c858c": {
+  "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+  "first_seen": "2026-12-17T21:54:27.103845+00:00"
+ },
+ "f9efb070d84e1a7e": {
+  "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Russia, Brazil move to close gaps in crypto regulation",
+  "first_seen": "2026-12-17T21:54:27.103850+00:00"
+ },
+ "77700f0b0c467916": {
+  "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+  "first_seen": "2026-12-17T21:54:27.103853+00:00"
+ },
+ "20714f3dfbb87dca": {
+  "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+  "first_seen": "2026-12-17T21:54:27.103857+00:00"
+ },
+ "e51ebe69258420bf": {
+  "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+  "first_seen": "2026-12-17T21:54:27.103861+00:00"
+ },
+ "e86a9f2c6ef0008c": {
+  "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+  "first_seen": "2026-12-17T21:54:27.103866+00:00"
+ },
+ "3fca93ccee699ca3": {
+  "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+  "first_seen": "2026-12-17T21:54:27.103869+00:00"
+ },
+ "9b2f7aeab07c323b": {
+  "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+  "first_seen": "2026-12-17T21:54:27.103872+00:00"
+ },
+ "a2bfbe9fae636991": {
+  "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+  "title": "JPMorgan says bitcoin positioning turns \u2018extremely bearish\u2019 amid quantum fears",
+  "first_seen": "2026-12-17T21:54:27.161227+00:00"
+ },
+ "81b06376f747e437": {
+  "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+  "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+  "first_seen": "2026-12-17T21:54:27.161239+00:00"
+ },
+ "4aac5b37b4cabb7e": {
+  "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+  "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+  "first_seen": "2026-12-17T21:54:27.161243+00:00"
+ },
+ "517aaad79e5fc442": {
+  "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+  "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+  "first_seen": "2026-12-17T21:54:27.161248+00:00"
+ },
+ "9bc955db7da47424": {
+  "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+  "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+  "first_seen": "2026-12-17T21:54:27.161252+00:00"
+ },
+ "e5b7c994bd199568": {
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+  "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+  "first_seen": "2026-12-17T21:54:27.161256+00:00"
+ },
+ "3eb60bbfaec1e068": {
+  "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+  "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+  "first_seen": "2026-12-17T21:54:27.161259+00:00"
+ },
+ "d16138edb5839383": {
+  "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+  "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+  "first_seen": "2026-12-17T21:54:27.161262+00:00"
+ },
+ "293a42fd6052e0e7": {
+  "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+  "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+  "first_seen": "2026-12-17T21:54:27.161265+00:00"
+ },
+ "51b078bf9cfb0b28": {
+  "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+  "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+  "first_seen": "2026-12-17T21:54:27.161268+00:00"
+ },
+ "94facd5c596aa657": {
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+  "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+  "first_seen": "2026-12-17T21:54:27.161271+00:00"
+ },
+ "204799bf70ab8fe6": {
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+  "title": "Ethereum Foundation researchers found a \u2018much more devastating\u2019 attack on elliptic curve cryptography, Justin Drake says",
+  "first_seen": "2026-12-17T21:54:27.161275+00:00"
+ },
+ "1501d4588131e70c": {
+  "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+  "title": "AI companies said the quiet part out loud",
+  "first_seen": "2026-12-17T21:54:27.247254+00:00"
+ },
+ "7543a9d564250e09": {
+  "url": "https://www.workatastartup.com/jobs/131519",
+  "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+  "first_seen": "2026-12-17T21:54:27.247267+00:00"
+ },
+ "b2038f33b6766e39": {
+  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+  "first_seen": "2026-12-17T21:54:27.247274+00:00"
+ },
+ "2956c199b1d8b730": {
+  "url": "https://blog.magnolia-ca.eu/hello/",
+  "title": "Magnolia, a free post-quantum CA operated in Europe",
+  "first_seen": "2026-12-17T21:54:27.247286+00:00"
+ },
+ "c55bd63f68de37c1": {
+  "url": "https://mojolang.org/releases/v1.3.0/",
+  "title": "Mojo v1.3.0",
+  "first_seen": "2026-12-17T21:54:27.247294+00:00"
+ },
+ "ec20de4376eeaa1d": {
+  "url": "https://mistral.ai/news/mistral-5/",
+  "title": "Mistral 5 Nano and Flash",
+  "first_seen": "2026-12-17T21:54:27.247302+00:00"
+ },
+ "ea1cc6005f3688dd": {
+  "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+  "title": "1Password autofill leaked name, email and partial card numbers",
+  "first_seen": "2026-12-17T21:54:27.247312+00:00"
+ },
+ "b2935d86292ca82d": {
+  "url": "https://go.dev/doc/go1.28",
+  "title": "Go 1.28 Release Candidate is released",
+  "first_seen": "2026-12-17T21:54:27.247316+00:00"
+ },
+ "98485e87b11cdb2c": {
+  "url": "https://www.anthropic.com/conjectures",
+  "title": "Claude Conjectures",
+  "first_seen": "2026-12-17T21:54:27.247319+00:00"
+ },
+ "80ce1a27b74a7526": {
+  "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+  "title": "WebKit Features for Safari 27.3",
+  "first_seen": "2026-12-17T21:54:27.247323+00:00"
+ },
+ "7db858478857828e": {
+  "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+  "title": "USB Lidar",
+  "first_seen": "2026-12-17T21:54:27.247326+00:00"
+ },
+ "883d468a91081744": {
+  "url": "https://opencode.ai/changelog/v2.6.0",
+  "title": "Goodbye Electron: Native desktop and web on Rune",
+  "first_seen": "2026-12-17T21:54:27.247328+00:00"
+ },
+ "ef284b6edbe46d7c": {
+  "url": "https://openii.gs/",
+  "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+  "first_seen": "2026-12-17T21:54:27.247337+00:00"
+ },
+ "45a93c46fa75e239": {
+  "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+  "title": "Bill C-22's passage is a generational mistake",
+  "first_seen": "2026-12-17T21:54:27.247344+00:00"
+ },
+ "2dca75d021ad9234": {
+  "url": "https://news.ycombinator.com/item?id=50936177",
+  "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+  "first_seen": "2026-12-17T21:54:27.247350+00:00"
+ },
+ "20ae73f558605a22": {
+  "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+  "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+  "first_seen": "2026-12-17T21:54:27.247355+00:00"
+ },
+ "d8bbd0a9f934f432": {
+  "url": "https://www.bxfoundry.com/bx3d/",
+  "title": "BX3D Engine for NES",
+  "first_seen": "2026-12-17T21:54:27.247359+00:00"
+ },
+ "0c408eb57745ee74": {
+  "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+  "title": "UK House of Lords to be replaced with elected Senate",
+  "first_seen": "2026-12-17T21:54:27.247363+00:00"
+ },
+ "a49aeaae9a8ab093": {
+  "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+  "title": "Sergey Brin's remaking of Google",
+  "first_seen": "2026-12-17T21:54:27.247366+00:00"
+ },
+ "6b561a800bd7ed78": {
+  "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+  "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+  "first_seen": "2026-12-17T21:54:27.313139+00:00"
+ },
+ "6ee19beacb8e0e85": {
+  "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "first_seen": "2026-12-17T21:54:27.313149+00:00"
+ },
+ "1671aa9739a9aec7": {
+  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "first_seen": "2026-12-17T21:54:27.313153+00:00"
+ },
+ "25955f3191810eee": {
+  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+  "first_seen": "2026-12-17T21:54:27.313157+00:00"
+ },
+ "4dbfecb42e160048": {
+  "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "title": "Small pipes could be a big business\u2014if Autofac can automate it",
+  "first_seen": "2026-12-17T21:54:27.313161+00:00"
+ },
+ "b097f8584ac878ca": {
+  "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+  "title": "Google Finance lands on iPhone with a dedicated iOS app",
+  "first_seen": "2026-12-17T21:54:27.313164+00:00"
+ },
+ "76c0668f7fa6f655": {
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+  "first_seen": "2026-12-17T21:54:27.313167+00:00"
+ },
+ "c202a2d7eca8cf87": {
+  "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "title": "Lovable now lets you vibe-code native iOS and Android apps",
+  "first_seen": "2026-12-17T21:54:27.313169+00:00"
+ },
+ "c8730a398a65be67": {
+  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "title": "Meta\u2019s Muse wants to be the voice of your app",
+  "first_seen": "2026-12-17T21:54:27.313173+00:00"
+ },
+ "c2548b031d4fa200": {
+  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "first_seen": "2026-12-17T21:54:27.313177+00:00"
+ },
+ "20d7738e2d905c63": {
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+  "first_seen": "2026-12-17T21:54:27.313180+00:00"
+ },
+ "130d159fbca791b3": {
+  "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+  "title": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
+  "first_seen": "2026-12-17T21:54:27.313184+00:00"
+ },
+ "bf1d22588e66b2fc": {
+  "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+  "title": "Pool introduces \u2018Sign in with Photos\u2019 to give apps smarter access to your camera roll",
+  "first_seen": "2026-12-17T21:54:27.313187+00:00"
+ },
+ "fbd471c91c49638b": {
+  "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "first_seen": "2026-12-17T21:54:27.313190+00:00"
+ },
+ "9cbe9561140ae5dd": {
+  "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+  "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+  "first_seen": "2026-12-17T21:54:27.313193+00:00"
+ },
+ "ac77a2305e260a10": {
+  "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+  "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+  "first_seen": "2026-12-17T21:54:27.313197+00:00"
+ },
+ "5537250a4071b8bb": {
+  "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+  "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+  "first_seen": "2026-12-17T21:54:27.313201+00:00"
+ },
+ "68b2281ef8dc9452": {
+  "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+  "title": "TikTok fined $2B by EU over harmful impact of its \u2018addictive design\u2019",
+  "first_seen": "2026-12-17T21:54:27.313204+00:00"
+ },
+ "e8db62dccb815445": {
+  "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+  "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+  "first_seen": "2026-12-17T21:54:27.313207+00:00"
+ },
+ "0ce3a2b942003cf8": {
+  "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+  "title": "Spotify now lets users upload and stream their own audio across devices",
+  "first_seen": "2026-12-17T21:54:27.313210+00:00"
+ },
+ "68b223ca4c39b4c8": {
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "first_seen": "2026-12-17T21:54:27.845256+00:00"
+ },
+ "839530fbda4853bd": {
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "first_seen": "2026-12-17T21:54:27.845270+00:00"
+ },
+ "9536f9f14d7960b7": {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "title": "What artists taught us about creative tools in 2026",
+  "first_seen": "2026-12-17T21:54:27.845275+00:00"
  }
 }
