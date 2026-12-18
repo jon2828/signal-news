@@ -1,43 +1,43 @@
 [
  {
-  "id": "48433b39df14aee4",
-  "title": "Lyria 4: Evolving music generation into co-production",
+  "id": "05865f2fd7b53585",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
   "topic": "both",
-  "story": "lyria-4",
+  "story": "gemini-live-duplex",
   "score": 7,
   "raw_score": 8,
   "weight": 0.9,
-  "reason": "A new generation of DeepMind's music model is a genuine frontier-lab release with a primary source, significant to AI followers even if not market-moving.",
+  "reason": "Significant frontier model release from Google introducing full-duplex video capabilities.",
   "sources": [
    {
     "source": "hn",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50908817\">https://news.ycombinator.com/item?id=50908817</a></p> <p>Points: 72</p> <p># Comments: 67</p>",
-    "published": "Tue, 15 Dec 2026 18:36:08 +0000"
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925298\">https://news.ycombinator.com/item?id=50925298</a></p> <p>Points: 193</p> <p># Comments: 80</p>",
+    "published": "Wed, 16 Dec 2026 20:07:25 +0000"
+   },
+   {
+    "source": "openai",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+    "published": "Fri, 18 Dec 2026 08:00:00 GMT"
    }
   ]
  },
  {
-  "id": "49d14c1f92e54aec",
-  "title": "Gemini Titanium",
-  "topic": "both",
-  "story": "gemini-titanium",
+  "id": "e2f5b0c8406b9ae5",
+  "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+  "topic": "bitcoin",
+  "story": "zcash-quantum-upgrade",
   "score": 7,
-  "raw_score": 8,
-  "weight": 0.9,
-  "reason": "A frontier-lab model release in cyber defense with two independent sources, squarely relevant to AI-security readers.",
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "Same Zcash quantum-resistant upgrade event as the Cointelegraph report, corroborated by a second source.",
   "sources": [
    {
-    "source": "hn",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921547\">https://news.ycombinator.com/item?id=50921547</a></p> <p>Points: 120</p> <p># Comments: 52</p>",
-    "published": "Wed, 16 Dec 2026 16:03:28 +0000"
-   },
-   {
-    "source": "tldr-ai",
-    "url": "https://tldr.tech/ai/2026-12-17",
-    "summary": "",
-    "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+    "summary": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
+    "published": "Thu, 17 Dec 2026 11:08:57 +0000"
    }
   ]
  }
