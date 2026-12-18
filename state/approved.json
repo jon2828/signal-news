@@ -1,37 +1,43 @@
 [
  {
-  "id": "4c570655c8eea9e7",
-  "title": "SEC no-action letter opens the door for WisdomTree\u2019s tokenized 500-company ETF",
-  "topic": "bitcoin",
-  "story": "wisdomtree-tokenized-etf",
+  "id": "48433b39df14aee4",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "topic": "both",
+  "story": "lyria-4",
   "score": 7,
-  "raw_score": 7,
-  "weight": 1.0,
-  "reason": "SEC no-action letter is a concrete regulatory verdict enabling a tokenized ETF, corroborated by a second outlet.",
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "A new generation of DeepMind's music model is a genuine frontier-lab release with a primary source, significant to AI followers even if not market-moving.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-    "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-    "published": "Tue, 15 Dec 2026 17:37:29 +0000"
+    "source": "hn",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50908817\">https://news.ycombinator.com/item?id=50908817</a></p> <p>Points: 72</p> <p># Comments: 67</p>",
+    "published": "Tue, 15 Dec 2026 18:36:08 +0000"
    }
   ]
  },
  {
-  "id": "a73518c95199b896",
-  "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it\u2019s \u2018all hands on deck\u2019",
-  "topic": "bitcoin",
-  "story": "coinbase-post-quantum",
+  "id": "49d14c1f92e54aec",
+  "title": "Gemini Titanium",
+  "topic": "both",
+  "story": "gemini-titanium",
   "score": 7,
-  "raw_score": 7,
-  "weight": 1.0,
-  "reason": "A major exchange accelerating post-quantum migration with a named cryptography chief is a significant security-infrastructure story.",
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "A frontier-lab model release in cyber defense with two independent sources, squarely relevant to AI-security readers.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-    "summary": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell.",
-    "published": "Tue, 15 Dec 2026 16:39:55 +0000"
+    "source": "hn",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921547\">https://news.ycombinator.com/item?id=50921547</a></p> <p>Points: 120</p> <p># Comments: 52</p>",
+    "published": "Wed, 16 Dec 2026 16:03:28 +0000"
+   },
+   {
+    "source": "tldr-ai",
+    "url": "https://tldr.tech/ai/2026-12-17",
+    "summary": "",
+    "published": "Thu, 17 Dec 2026 00:00:00 GMT"
    }
   ]
  }
