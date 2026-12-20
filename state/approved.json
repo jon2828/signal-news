@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "30be574f6391ccf3",
+  "title": "Gemini Helium",
+  "topic": "both",
+  "story": "gemini-helium",
+  "score": 8,
+  "raw_score": 9,
+  "weight": 0.9,
+  "reason": "New Gemini model announcement on Google's official blog is a frontier-lab model release, squarely 9-10 territory.",
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953587\">https://news.ycombinator.com/item?id=50953587</a></p> <p>Points: 718</p> <p># Comments: 584</p>",
+    "published": "Fri, 18 Dec 2026 16:33:12 +0000"
+   }
+  ]
+ },
+ {
+  "id": "81b06376f747e437",
+  "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+  "topic": "bitcoin",
+  "story": "binance-post-quantum",
+  "score": 7,
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "Concrete infrastructure and wallet-migration deadlines plus $10M funding from the largest exchange is an important security infrastructure change.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+    "summary": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+    "published": "Thu, 17 Dec 2026 19:08:48 +0000"
+   }
+  ]
+ }
+]
