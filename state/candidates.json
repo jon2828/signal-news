@@ -1,841 +1,21 @@
 [
  {
-  "id": "8730673310f1cfe0",
-  "title": "\u2018Serial liar\u2019: Witkoff and Justin Sun continue to clash over World Liberty\u2019s USD1 stablecoin",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-    "summary": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
-    "published": "Fri, 18 Dec 2026 18:06:12 +0000"
-   }
-  ]
- },
- {
-  "id": "22887545355e223e",
-  "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-    "summary": "Ethereum developers dropped 20 Hegot\u00e1 proposals to prioritize the network's post-quantum migration.",
-    "published": "Fri, 18 Dec 2026 16:53:55 +0000"
-   }
-  ]
- },
- {
-  "id": "7afde620551d0ec5",
-  "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
-    "summary": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
-    "published": "Fri, 18 Dec 2026 14:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "d62a01499d2c9a79",
-  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "published": "Fri, 18 Dec 2026 20:48:26 +0000"
-   }
-  ]
- },
- {
-  "id": "ff226f55783bd130",
-  "title": "TechCrunch\u2019s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-    "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-    "published": "Fri, 18 Dec 2026 19:29:10 +0000"
-   }
-  ]
- },
- {
-  "id": "5c0b14703c28558c",
-  "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a \u2018security concern\u2019",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-    "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-    "published": "Fri, 18 Dec 2026 17:04:15 +0000"
-   }
-  ]
- },
- {
-  "id": "2eef5e54d0f9770d",
-  "title": "OpenAI adds live video chat to ChatGPT",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "published": "Fri, 18 Dec 2026 16:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "2311d667b1478598",
-  "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "blog-google-ai",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-    "published": "Fri, 18 Dec 2026 16:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "82e2ef08ecd121b5",
-  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
-    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-   }
-  ]
- },
- {
-  "id": "d0c14dbf5a76a849",
-  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
-    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-   }
-  ]
- },
- {
-  "id": "d89c0cd582d77935",
-  "title": "From better models to faster inference with Etched",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "openai",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
-    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-   }
-  ]
- },
- {
-  "id": "e1591a6fd4520002",
-  "title": "Binance restricts KuCoin transactions following EU sanctions",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png\" alt=\"Binance restricts KuCoin transactions following EU sanctions\" class=\"type:primaryImage\"></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>",
-    "published": "Fri, 18 Dec 2026 22:05:48 +0000"
-   }
-  ]
- },
- {
-  "id": "de289ad7650da89b",
-  "title": "Bitcoin\u2019s \u2018Waystone\u2019 quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-    "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-    "published": "Sat, 19 Dec 2026 05:30:00 +0000"
-   }
-  ]
- },
- {
-  "id": "c95cbf15df9a4440",
-  "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-    "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
-    "published": "Fri, 18 Dec 2026 22:09:09 +0000"
-   }
-  ]
- },
- {
-  "id": "1dfcfc69a6951967",
-  "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://news.ycombinator.com/item?id=50962809",
-    "summary": "<p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code). I filed an ICANN complaint, but res",
-    "published": "Sat, 19 Dec 2026 08:04:59 +0000"
-   }
-  ]
- },
- {
-  "id": "8e43121a6f6e3f78",
-  "title": "Show HN: ML News \u2013 Hacker News for machine learning related content",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://mlnews.fyi/",
-    "summary": "<p>I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see <a href=\"https://tradernews.fyi\" rel=\"nofollow\">https://tradernews.fyi</a> and <a href=\"https://venturenews.fyi\" rel=\"nofollow\">https://venturenews.fyi</a>).<p>ML News (<a href=\"https://mlnews.fyi/\" rel=\"nofollow\">https://mlnews.fyi/</a>) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.<p>It also has:<p>* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you",
-    "published": "Sat, 19 Dec 2026 07:25:36 +0000"
-   }
-  ]
- },
- {
-  "id": "4b5a7d5644404d2f",
-  "title": "Discord: Enabling Project Phoenix",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-    "summary": "<p>Article URL: <a href=\"http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/\">http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962124\">https://news.ycombinator.com/item?id=50962124</a></p> <p>Points: 23</p> <p># Comments: 20</p>",
-    "published": "Sat, 19 Dec 2026 06:16:28 +0000"
-   }
-  ]
- },
- {
-  "id": "a123c3cfef3407c9",
-  "title": "\u201cReject all\u201d didn\u2019t stop tracking on popular websites where the click worked",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://opendingo.com/research/2026-11-popular-websites",
-    "summary": "<p>Article URL: <a href=\"https://opendingo.com/research/2026-11-popular-websites\">https://opendingo.com/research/2026-11-popular-websites</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961743\">https://news.ycombinator.com/item?id=50961743</a></p> <p>Points: 292</p> <p># Comments: 141</p>",
-    "published": "Sat, 19 Dec 2026 05:17:10 +0000"
-   }
-  ]
- },
- {
   "id": "77b29d4cb375b94c",
   "title": "Gitlab.com now supports post-quantum SSH keys",
   "topic": "both",
-  "source_count": 1,
+  "source_count": 2,
   "sources": [
    {
     "source": "hn",
     "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
     "summary": "<p>Article URL: <a href=\"https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\">https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961089\">https://news.ycombinator.com/item?id=50961089</a></p> <p>Points: 100</p> <p># Comments: 9</p>",
     "published": "Sat, 19 Dec 2026 03:32:27 +0000"
-   }
-  ]
- },
- {
-  "id": "550f5b152a1e19b5",
-  "title": "Ask HN: How can one help improve open models?",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
+   },
    {
     "source": "hn",
-    "url": "https://news.ycombinator.com/item?id=50960937",
-    "summary": "<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960937\">https://news.ycombinator.com/item?id=50960937</a></p> <p>Points: 266</p> <p># Comments: 88</p>",
-    "published": "Sat, 19 Dec 2026 03:07:18 +0000"
-   }
-  ]
- },
- {
-  "id": "dbac23fc743de97b",
-  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://news.ycombinator.com/item?id=50968353",
-    "summary": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a",
-    "published": "Sat, 19 Dec 2026 18:29:30 +0000"
-   }
-  ]
- },
- {
-  "id": "08b75f4398e67291",
-  "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-    "summary": "<p>Article URL: <a href=\"https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege\">https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968279\">https://news.ycombinator.com/item?id=50968279</a></p> <p>Points: 85</p> <p># Comments: 31</p>",
-    "published": "Sat, 19 Dec 2026 18:23:30 +0000"
-   }
-  ]
- },
- {
-  "id": "2c39a11c4d8d5249",
-  "title": "Brilliant Computer Chip Din\u00e9 Weaving",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "summary": "<p>Article URL: <a href=\"http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967977\">https://news.ycombinator.com/item?id=50967977</a></p> <p>Points: 76</p> <p># Comments: 10</p>",
-    "published": "Sat, 19 Dec 2026 17:58:06 +0000"
-   }
-  ]
- },
- {
-  "id": "259fe96a689c4712",
-  "title": "Are we over Electron yet?",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://areweoverelectronyet.com/",
-    "summary": "<p>Article URL: <a href=\"https://areweoverelectronyet.com/\">https://areweoverelectronyet.com/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967898\">https://news.ycombinator.com/item?id=50967898</a></p> <p>Points: 93</p> <p># Comments: 56</p>",
-    "published": "Sat, 19 Dec 2026 17:52:01 +0000"
-   }
-  ]
- },
- {
-  "id": "908a49343d738772",
-  "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-    "summary": "<p>Article URL: <a href=\"https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/\">https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967791\">https://news.ycombinator.com/item?id=50967791</a></p> <p>Points: 111</p> <p># Comments: 16</p>",
-    "published": "Sat, 19 Dec 2026 17:41:49 +0000"
-   }
-  ]
- },
- {
-  "id": "53b45cb5c6bf5cb4",
-  "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "summary": "<p>Article URL: <a href=\"https://www.manifold.security/blog/chicane-open-source-web-decoy\">https://www.manifold.security/blog/chicane-open-source-web-decoy</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967788\">https://news.ycombinator.com/item?id=50967788</a></p> <p>Points: 39</p> <p># Comments: 3</p>",
-    "published": "Sat, 19 Dec 2026 17:41:33 +0000"
-   }
-  ]
- },
- {
-  "id": "78e4131623c51b68",
-  "title": "Low Tech Webring Directory",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://emreed.net/LowTech_Directory",
-    "summary": "<p>Article URL: <a href=\"https://emreed.net/LowTech_Directory\">https://emreed.net/LowTech_Directory</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966622\">https://news.ycombinator.com/item?id=50966622</a></p> <p>Points: 70</p> <p># Comments: 22</p>",
-    "published": "Sat, 19 Dec 2026 16:16:56 +0000"
-   }
-  ]
- },
- {
-  "id": "d608a5b0482f64b6",
-  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/the-shop/mitnc",
-    "summary": "<p>Article URL: <a href=\"https://github.com/the-shop/mitnc\">https://github.com/the-shop/mitnc</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966598\">https://news.ycombinator.com/item?id=50966598</a></p> <p>Points: 1268</p> <p># Comments: 344</p>",
-    "published": "Sat, 19 Dec 2026 16:14:51 +0000"
-   }
-  ]
- },
- {
-  "id": "cd8dcf1dd68550da",
-  "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-    "summary": "<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/\">https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966333\">https://news.ycombinator.com/item?id=50966333</a></p> <p>Points: 226</p> <p># Comments: 65</p>",
-    "published": "Sat, 19 Dec 2026 15:58:33 +0000"
-   }
-  ]
- },
- {
-  "id": "8eeea7a521723974",
-  "title": "Semantic versioning is dead?",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-    "summary": "<p>Article URL: <a href=\"https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html\">https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966255\">https://news.ycombinator.com/item?id=50966255</a></p> <p>Points: 47</p> <p># Comments: 61</p>",
-    "published": "Sat, 19 Dec 2026 15:53:34 +0000"
-   }
-  ]
- },
- {
-  "id": "73562f1d93a25fb8",
-  "title": "1Password to stop using Linux devices after fake job interview led to breach",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "summary": "<p>Article URL: <a href=\"https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662\">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965782\">https://news.ycombinator.com/item?id=50965782</a></p> <p>Points: 136</p> <p># Comments: 133</p>",
-    "published": "Sat, 19 Dec 2026 15:15:45 +0000"
-   }
-  ]
- },
- {
-  "id": "5d2209092211df3a",
-  "title": "What code looks like when you're blind",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://quin.fyi/posts/what-code-looks-like.html",
-    "summary": "<p>Article URL: <a href=\"https://quin.fyi/posts/what-code-looks-like.html\">https://quin.fyi/posts/what-code-looks-like.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965110\">https://news.ycombinator.com/item?id=50965110</a></p> <p>Points: 8</p> <p># Comments: 0</p>",
-    "published": "Sat, 19 Dec 2026 14:10:05 +0000"
-   }
-  ]
- },
- {
-  "id": "c8674f293dc35d69",
-  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "summary": "<p><a href=\"https://twitter.com/ylecun/status/2134295429923676256\" rel=\"nofollow\">https://twitter.com/ylecun/status/2134295429923676256</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965083\">https://news.ycombinator.com/item?id=50965083</a></p> <p>Points: 1451</p> <p># Comments: 574</p>",
-    "published": "Sat, 19 Dec 2026 14:06:24 +0000"
-   }
-  ]
- },
- {
-  "id": "87c17ee81ac27b28",
-  "title": "The wastefulness of tech",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-    "summary": "<p>Article URL: <a href=\"https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\">https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964784\">https://news.ycombinator.com/item?id=50964784</a></p> <p>Points: 382</p> <p># Comments: 252</p>",
-    "published": "Sat, 19 Dec 2026 13:30:02 +0000"
-   }
-  ]
- },
- {
-  "id": "fe54f6060297e10a",
-  "title": "Pwning the Wii: Contentbomb",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://layle.me/posts/contentbomb/",
-    "summary": "<p>See also https://layle.me/posts/contentbomb-update/</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964485\">https://news.ycombinator.com/item?id=50964485</a></p> <p>Points: 20</p> <p># Comments: 2</p>",
-    "published": "Sat, 19 Dec 2026 12:47:13 +0000"
-   }
-  ]
- },
- {
-  "id": "ec58ed4a7e9cc211",
-  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
-    "published": "Sat, 19 Dec 2026 20:43:28 +0000"
-   }
-  ]
- },
- {
-  "id": "a064e7997338f178",
-  "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "published": "Sat, 19 Dec 2026 20:05:57 +0000"
-   }
-  ]
- },
- {
-  "id": "ff3b62ea322d0d59",
-  "title": "The Xteink X4 Classic is a great mini-reader, but it\u2019s not really distraction-free",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-    "published": "Sat, 19 Dec 2026 18:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "b0ef875cf3d2b54c",
-  "title": "The best gadgets to make traveling easier this holiday season",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-    "published": "Sat, 19 Dec 2026 17:23:18 +0000"
-   }
-  ]
- },
- {
-  "id": "a29103c3ed700016",
-  "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg\" alt=\"Ethereum wallets should be quantum-safe without moving funds in 2027\" class=\"type:primaryImage\"></p><p>Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year</p>",
-    "published": "Sun, 20 Dec 2026 09:05:00 +0000"
-   }
-  ]
- },
- {
-  "id": "7c74eb3890a72eb9",
-  "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg\" alt=\"Korean crypto investors feeling quantum anxiety as they near retirement: Report\" class=\"type:primaryImage\"></p><p>Investors 40 and above make up about 80 percent of crypto holdings in Korea.</p>",
-    "published": "Sun, 20 Dec 2026 07:43:00 +0000"
-   }
-  ]
- },
- {
-  "id": "ccd3bcf86a44ad14",
-  "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-    "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
-    "published": "Sat, 19 Dec 2026 23:08:53 +0000"
-   }
-  ]
- },
- {
-  "id": "9c8295f1c3f94582",
-  "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-    "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
-    "published": "Sat, 19 Dec 2026 21:47:34 +0000"
-   }
-  ]
- },
- {
-  "id": "5bd7b0f8eb5b7143",
-  "title": "Google confirms sign-in requirement for extensive search results",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-    "summary": "<p>Article URL: <a href=\"https://www.androidauthority.com/google-search-account-comment-3747661/\">https://www.androidauthority.com/google-search-account-comment-3747661/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975289\">https://news.ycombinator.com/item?id=50975289</a></p> <p>Points: 24</p> <p># Comments: 3</p>",
-    "published": "Sun, 20 Dec 2026 10:19:42 +0000"
-   }
-  ]
- },
- {
-  "id": "d8bb5bc31996eba1",
-  "title": "Show HN: A web browser for going down rabbit holes",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://news.ycombinator.com/item?id=50975131",
-    "summary": "<p>Hey HN! I'm John, the solo dev behind Canvas Browser.<p>I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I'm sharing my little experiment: <a href=\"https://canvasbrowser.io\" rel=\"nofollow\">https://canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally.",
-    "published": "Sun, 20 Dec 2026 09:50:06 +0000"
-   }
-  ]
- },
- {
-  "id": "6d89e8592c1df816",
-  "title": "TypeScript's new Content Mapper API is a big deal",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "summary": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974454\">https://news.ycombinator.com/item?id=50974454</a></p> <p>Points: 197</p> <p># Comments: 41</p>",
-    "published": "Sun, 20 Dec 2026 07:48:49 +0000"
-   }
-  ]
- },
- {
-  "id": "21c74e1c7af306cf",
-  "title": "AMD's Venice SoC: Navigating the Data Canals",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-    "summary": "<p>Article URL: <a href=\"https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973175\">https://news.ycombinator.com/item?id=50973175</a></p> <p>Points: 70</p> <p># Comments: 13</p>",
-    "published": "Sun, 20 Dec 2026 03:36:13 +0000"
-   }
-  ]
- },
- {
-  "id": "63cf05c9cb3f9b48",
-  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "summary": "<p>Article URL: <a href=\"https://compute.cheap/models/deepseek-v4-1-flash\">https://compute.cheap/models/deepseek-v4-1-flash</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972876\">https://news.ycombinator.com/item?id=50972876</a></p> <p>Points: 440</p> <p># Comments: 199</p>",
-    "published": "Sun, 20 Dec 2026 02:44:21 +0000"
-   }
-  ]
- },
- {
-  "id": "a9a8f0b66970cea9",
-  "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://github.com/gianklug/esp-dect",
-    "summary": "<p>Article URL: <a href=\"https://github.com/gianklug/esp-dect\">https://github.com/gianklug/esp-dect</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972864\">https://news.ycombinator.com/item?id=50972864</a></p> <p>Points: 102</p> <p># Comments: 30</p>",
-    "published": "Sun, 20 Dec 2026 02:43:03 +0000"
-   }
-  ]
- },
- {
-  "id": "8c7e53a88b515fdb",
-  "title": "Claudnt: A chatbot that refuses every request",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.daniellitt.com/research-preview/",
-    "summary": "<p>Article URL: <a href=\"https://www.daniellitt.com/research-preview/\">https://www.daniellitt.com/research-preview/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972693\">https://news.ycombinator.com/item?id=50972693</a></p> <p>Points: 319</p> <p># Comments: 58</p>",
-    "published": "Sun, 20 Dec 2026 02:16:33 +0000"
-   }
-  ]
- },
- {
-  "id": "53b2031ed3417b77",
-  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "summary": "<p><a href=\"https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https://github.com/openai/math/tree/82134501e62799757b9ca899...</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972208\">https://news.ycombinator.com/item?id=50972208</a></p> <p>Points: 278</p> <p># Comments: 225</p>",
-    "published": "Sun, 20 Dec 2026 00:59:15 +0000"
-   }
-  ]
- },
- {
-  "id": "7bbd39d1de256f50",
-  "title": "Don't pay Claude API rates",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "summary": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971112\">https://news.ycombinator.com/item?id=50971112</a></p> <p>Points: 806</p> <p># Comments: 371</p>",
-    "published": "Sat, 19 Dec 2026 22:47:07 +0000"
-   }
-  ]
- },
- {
-  "id": "5b078142736e554d",
-  "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "summary": "<p>Article URL: <a href=\"https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html\">https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50969462\">https://news.ycombinator.com/item?id=50969462</a></p> <p>Points: 109</p> <p># Comments: 8</p>",
-    "published": "Sat, 19 Dec 2026 20:02:01 +0000"
-   }
-  ]
- },
- {
-  "id": "6ef56e4d176bb88b",
-  "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "summary": "<p>Article URL: <a href=\"https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter\">https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961166\">https://news.ycombinator.com/item?id=50961166</a></p> <p>Points: 356</p> <p># Comments: 180</p>",
-    "published": "Sat, 19 Dec 2026 03:48:35 +0000"
-   }
-  ]
- },
- {
-  "id": "3def782965e27a19",
-  "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-    "summary": "<p>Article URL: <a href=\"https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133\">https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958100\">https://news.ycombinator.com/item?id=50958100</a></p> <p>Points: 55</p> <p># Comments: 25</p>",
-    "published": "Fri, 18 Dec 2026 22:15:24 +0000"
-   }
-  ]
- },
- {
-  "id": "abcc08cba2d1ce22",
-  "title": "City Wikis could make the internet kinda fun again",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-    "summary": "<p>Article URL: <a href=\"https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again\">https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955613\">https://news.ycombinator.com/item?id=50955613</a></p> <p>Points: 293</p> <p># Comments: 104</p>",
-    "published": "Fri, 18 Dec 2026 18:47:10 +0000"
-   }
-  ]
- },
- {
-  "id": "e7bf0e1671d1e510",
-  "title": "Replicas halved p99 for my vector search; shards didn't",
-  "topic": "both",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "hn",
-    "url": "https://philipychen.com/writing/replicate-vs-shard/",
-    "summary": "<p>Article URL: <a href=\"https://philipychen.com/writing/replicate-vs-shard/\">https://philipychen.com/writing/replicate-vs-shard/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955262\">https://news.ycombinator.com/item?id=50955262</a></p> <p>Points: 27</p> <p># Comments: 3</p>",
-    "published": "Fri, 18 Dec 2026 18:23:16 +0000"
-   }
-  ]
- },
- {
-  "id": "bf7e826993dd83fe",
-  "title": "Kathy Hochul\u2019s veto looks like good news for NYC surveillance pricing ban",
-  "topic": "ai",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-    "summary": "NYC passed a separate ban on December 12.",
-    "published": "Sat, 19 Dec 2026 21:26:42 +0000"
-   }
-  ]
- },
- {
-  "id": "093007218c03b62c",
-  "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png\" alt=\"Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything\" class=\"type:primaryImage\"></p><p>It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler\u2019s Digest 2026 year in review.</p>",
-    "published": "Sun, 20 Dec 2026 19:00:00 +0000"
-   }
-  ]
- },
- {
-  "id": "7b1d48122731a07a",
-  "title": "How the fight against financial crime is helping criminals",
-  "topic": "bitcoin",
-  "source_count": 1,
-  "sources": [
-   {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg\" alt=\"How the fight against financial crime is helping criminals\" class=\"type:primaryImage\"></p><p>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk.</p>",
-    "published": "Sun, 20 Dec 2026 14:00:00 +0000"
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "summary": "<p>Article URL: <a href=\"https://words.filippo.io/yubikey-agent-pqc/\">https://words.filippo.io/yubikey-agent-pqc/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984249\">https://news.ycombinator.com/item?id=50984249</a></p> <p>Points: 137</p> <p># Comments: 27</p>",
+    "published": "Mon, 21 Dec 2026 01:59:29 +0000"
    }
   ]
  },
@@ -885,13 +65,19 @@
   "id": "547c0ca2531de8c2",
   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
   "topic": "bitcoin",
-  "source_count": 1,
+  "source_count": 2,
   "sources": [
    {
     "source": "theblock",
     "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
     "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
     "published": "Sun, 20 Dec 2026 14:53:50 +0000"
+   },
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg\" alt=\"US Senate confirms four new SEC, CFTC commissioners\" class=\"type:primaryImage\"></p><p>The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency\u2019s sole sitting commissioner.</p>",
+    "published": "Mon, 21 Dec 2026 10:32:11 +0000"
    }
   ]
  },
@@ -1186,6 +372,480 @@
     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
     "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
     "published": "Sun, 20 Dec 2026 16:10:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "6c6bf9729b708b2e",
+  "title": "Introducing OpenAI Voyager",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "openai",
+    "url": "https://openai.com/index/voyager",
+    "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+    "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+   }
+  ]
+ },
+ {
+  "id": "161319e6b534ba7a",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "openai",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+    "published": "Mon, 21 Dec 2026 06:00:00 GMT"
+   }
+  ]
+ },
+ {
+  "id": "f63c4d8b71c53fa6",
+  "title": "The next generation of game development",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "openai",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+    "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+   }
+  ]
+ },
+ {
+  "id": "cea46e6eb06122a8",
+  "title": "Aptos community approves post-quantum signatures with 100% support",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg\" alt=\"Aptos community approves post-quantum signatures with 100% support\" class=\"type:primaryImage\"></p><p>AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.</p>",
+    "published": "Mon, 21 Dec 2026 13:51:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "963d8a712c3d9fc0",
+  "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg\" alt=\"Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M\" class=\"type:primaryImage\"></p><p>Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.</p>",
+    "published": "Mon, 21 Dec 2026 13:28:07 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a399056f482b0dca",
+  "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg\" alt=\"Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards\" class=\"type:primaryImage\"></p><p>The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.</p>",
+    "published": "Mon, 21 Dec 2026 12:53:55 +0000"
+   }
+  ]
+ },
+ {
+  "id": "f5e564d75b8cdac3",
+  "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+  "topic": "bitcoin",
+  "source_count": 2,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png\" alt=\"Coinbase, Kakao Pay partner on Korean won stablecoin business\" class=\"type:primaryImage\"></p><p>Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.</p>",
+    "published": "Mon, 21 Dec 2026 12:14:52 +0000"
+   },
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+    "summary": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
+    "published": "Mon, 21 Dec 2026 06:59:40 +0000"
+   }
+  ]
+ },
+ {
+  "id": "66a521c35170b14c",
+  "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report",
+  "topic": "bitcoin",
+  "source_count": 2,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg\" alt=\"Late Ondo founder\u2019s mother wins key ruling in battle for control: Report\" class=\"type:primaryImage\"></p><p>A Delaware court upheld Kathleen Allman\u2019s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.</p>",
+    "published": "Mon, 21 Dec 2026 10:22:30 +0000"
+   },
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+    "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
+    "published": "Sun, 20 Dec 2026 21:48:21 +0000"
+   }
+  ]
+ },
+ {
+  "id": "caa663e0e79c881e",
+  "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg\" alt=\"Bitcoin slips below $46k after $900M in weekly ETF outflows\" class=\"type:primaryImage\"></p><p>Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.</p>",
+    "published": "Mon, 21 Dec 2026 10:08:20 +0000"
+   }
+  ]
+ },
+ {
+  "id": "d8dacab0e1bba24e",
+  "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg\" alt=\"Bitget secures MiCA license in Austria, eyes European expansion\" class=\"type:primaryImage\"></p><p>Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.</p>",
+    "published": "Mon, 21 Dec 2026 09:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "0f6e5f6148266cf3",
+  "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg\" alt=\"Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate\" class=\"type:primaryImage\"></p><p>Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily. </p>",
+    "published": "Mon, 21 Dec 2026 03:52:03 +0000"
+   }
+  ]
+ },
+ {
+  "id": "ec7259f085447cc2",
+  "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg\" alt=\"Microsoft CEO warns AI risks tipping the scales in favor of hackers\" class=\"type:primaryImage\"></p><p>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model. </p>",
+    "published": "Mon, 21 Dec 2026 01:32:03 +0000"
+   }
+  ]
+ },
+ {
+  "id": "18e942346299dbd7",
+  "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+    "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
+    "published": "Mon, 21 Dec 2026 14:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "4a1da3b3d7879b13",
+  "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+    "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
+    "published": "Mon, 21 Dec 2026 13:01:10 +0000"
+   }
+  ]
+ },
+ {
+  "id": "940c93a274129739",
+  "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+  "topic": "bitcoin",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+    "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+    "published": "Mon, 21 Dec 2026 08:26:17 +0000"
+   }
+  ]
+ },
+ {
+  "id": "bd1888c24de18beb",
+  "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "summary": "<p>Article URL: <a href=\"https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds\">https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989948\">https://news.ycombinator.com/item?id=50989948</a></p> <p>Points: 42</p> <p># Comments: 8</p>",
+    "published": "Mon, 21 Dec 2026 12:54:46 +0000"
+   }
+  ]
+ },
+ {
+  "id": "27448f7f45e7123a",
+  "title": "Meta Spies on Muse Conversations",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "summary": "<p>Article URL: <a href=\"https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html\">https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989599\">https://news.ycombinator.com/item?id=50989599</a></p> <p>Points: 97</p> <p># Comments: 40</p>",
+    "published": "Mon, 21 Dec 2026 12:23:01 +0000"
+   }
+  ]
+ },
+ {
+  "id": "73b9f095e256fbe7",
+  "title": "ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://zerossl.com/p/plans-2027",
+    "summary": "<p>Article URL: <a href=\"https://zerossl.com/p/plans-2027\">https://zerossl.com/p/plans-2027</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989538\">https://news.ycombinator.com/item?id=50989538</a></p> <p>Points: 14</p> <p># Comments: 7</p>",
+    "published": "Mon, 21 Dec 2026 12:17:31 +0000"
+   }
+  ]
+ },
+ {
+  "id": "3780e07cffce4686",
+  "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://actionmeshv2.rsabathier.com/",
+    "summary": "<p>Article URL: <a href=\"https://actionmeshv2.rsabathier.com/\">https://actionmeshv2.rsabathier.com/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989370\">https://news.ycombinator.com/item?id=50989370</a></p> <p>Points: 61</p> <p># Comments: 8</p>",
+    "published": "Mon, 21 Dec 2026 12:01:44 +0000"
+   }
+  ]
+ },
+ {
+  "id": "905d2dcd5cb512e1",
+  "title": "Working on Servo and improving the web platform for everyone",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "summary": "<p>Article URL: <a href=\"https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/\">https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50988234\">https://news.ycombinator.com/item?id=50988234</a></p> <p>Points: 221</p> <p># Comments: 68</p>",
+    "published": "Mon, 21 Dec 2026 09:47:28 +0000"
+   }
+  ]
+ },
+ {
+  "id": "61da5091a3f27f03",
+  "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/arthurmensch/status/2134902728568774739\">https://twitter.com/arthurmensch/status/2134902728568774739</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50988103\">https://news.ycombinator.com/item?id=50988103</a></p> <p>Points: 687</p> <p># Comments: 280</p>",
+    "published": "Mon, 21 Dec 2026 09:32:34 +0000"
+   }
+  ]
+ },
+ {
+  "id": "9dfa62a9a516b70d",
+  "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+    "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=A2WoI4e50XU\">https://www.youtube.com/watch?v=A2WoI4e50XU</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50987861\">https://news.ycombinator.com/item?id=50987861</a></p> <p>Points: 106</p> <p># Comments: 43</p>",
+    "published": "Mon, 21 Dec 2026 09:02:41 +0000"
+   }
+  ]
+ },
+ {
+  "id": "3026b04ecfb18c23",
+  "title": "Free the Firmware",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://freethefirmware.org/",
+    "summary": "<p>Article URL: <a href=\"https://freethefirmware.org/\">https://freethefirmware.org/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50987260\">https://news.ycombinator.com/item?id=50987260</a></p> <p>Points: 32</p> <p># Comments: 9</p>",
+    "published": "Mon, 21 Dec 2026 07:45:21 +0000"
+   }
+  ]
+ },
+ {
+  "id": "99b170705692d71a",
+  "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "summary": "<p>Article URL: <a href=\"https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984976\">https://news.ycombinator.com/item?id=50984976</a></p> <p>Points: 139</p> <p># Comments: 108</p>",
+    "published": "Mon, 21 Dec 2026 03:14:44 +0000"
+   }
+  ]
+ },
+ {
+  "id": "21d801111d4ffaf6",
+  "title": "MIT IAP 2027",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+    "summary": "<p>Article URL: <a href=\"https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/\">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984568\">https://news.ycombinator.com/item?id=50984568</a></p> <p>Points: 66</p> <p># Comments: 11</p>",
+    "published": "Mon, 21 Dec 2026 02:36:01 +0000"
+   }
+  ]
+ },
+ {
+  "id": "85dbbc76112a4da2",
+  "title": "The digital library of inscriptions and calligraphies",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
+    "summary": "<p>Article URL: <a href=\"https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en\">https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983544\">https://news.ycombinator.com/item?id=50983544</a></p> <p>Points: 4</p> <p># Comments: 0</p>",
+    "published": "Mon, 21 Dec 2026 00:29:23 +0000"
+   }
+  ]
+ },
+ {
+  "id": "1ac4be8efeb70550",
+  "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "summary": "<p>Article URL: <a href=\"https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\">https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983461\">https://news.ycombinator.com/item?id=50983461</a></p> <p>Points: 245</p> <p># Comments: 102</p>",
+    "published": "Mon, 21 Dec 2026 00:22:16 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a93e991505fd1630",
+  "title": "Goodbye, Anthropic",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "summary": "<p>Article URL: <a href=\"https://verne.sh/goodbye-anthropic/\">https://verne.sh/goodbye-anthropic/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983207\">https://news.ycombinator.com/item?id=50983207</a></p> <p>Points: 1575</p> <p># Comments: 793</p>",
+    "published": "Sun, 20 Dec 2026 23:50:36 +0000"
+   }
+  ]
+ },
+ {
+  "id": "5030f056451fed9f",
+  "title": "Unexpected goal drift during use of an internal model",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "summary": "<p><a href=\"https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\" rel=\"nofollow\">https://www.reuters.com/business/openai-halts-ai-experiment-...</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50982847\">https://news.ycombinator.com/item?id=50982847</a></p> <p>Points: 445</p> <p># Comments: 457</p>",
+    "published": "Sun, 20 Dec 2026 23:00:07 +0000"
+   }
+  ]
+ },
+ {
+  "id": "0701b6365593a13f",
+  "title": "Mixture-of-Loops Transformer",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "summary": "<p>Article URL: <a href=\"https://arxiv.org/abs/2611.34923\">https://arxiv.org/abs/2611.34923</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50982646\">https://news.ycombinator.com/item?id=50982646</a></p> <p>Points: 146</p> <p># Comments: 7</p>",
+    "published": "Sun, 20 Dec 2026 22:37:03 +0000"
+   }
+  ]
+ },
+ {
+  "id": "4a48f04e641888d4",
+  "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+  "topic": "both",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "hn",
+    "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
+    "summary": "<p>Article URL: <a href=\"https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be\">https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50980673\">https://news.ycombinator.com/item?id=50980673</a></p> <p>Points: 3</p> <p># Comments: 0</p>",
+    "published": "Sun, 20 Dec 2026 19:33:52 +0000"
+   }
+  ]
+ },
+ {
+  "id": "53b50c02e22b87a3",
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "published": "Mon, 21 Dec 2026 01:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "id": "a7de0e012d46f7b3",
+  "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+  "topic": "ai",
+  "source_count": 1,
+  "sources": [
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "published": "Sun, 20 Dec 2026 21:48:42 +0000"
    }
   ]
  }
