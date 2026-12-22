@@ -1,19 +1,19 @@
 [
  {
-  "id": "22887545355e223e",
-  "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-  "topic": "bitcoin",
-  "story": "ethereum-post-quantum",
-  "score": 7,
-  "raw_score": 7,
+  "id": "996a2b0ffaad8494",
+  "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+  "topic": "ai",
+  "story": "gpt-6-cyber",
+  "score": 9,
+  "raw_score": 9,
   "weight": 1.0,
-  "reason": "Ethereum developers deprioritizing 20 proposals to prioritize post-quantum security is a significant protocol-direction change.",
+  "reason": "A new model release from OpenAI, a frontier lab, targeted at cybersecurity and vulnerability research is frontier-shifting for AI readers.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-    "summary": "Ethereum developers dropped 20 Hegot\u00e1 proposals to prioritize the network's post-quantum migration.",
-    "published": "Fri, 18 Dec 2026 16:53:55 +0000"
+    "source": "openai",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "summary": "<p>Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+    "published": "Mon, 21 Dec 2026 00:00:00 GMT"
    }
   ]
  }
