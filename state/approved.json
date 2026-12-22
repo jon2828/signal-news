@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "722b21cd11206fe6",
+  "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of \u2018systemic risk\u2019",
+  "topic": "bitcoin",
+  "story": "hashstone-quantum-debate",
+  "score": 8,
+  "raw_score": 8,
+  "weight": 1.0,
+  "reason": "An open clash between competing Bitcoin quantum-safety proposals with a named co-author warning of systemic risk is a significant protocol-level development for Bitcoin readers.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+    "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
+    "published": "Sun, 20 Dec 2026 18:12:08 +0000"
+   }
+  ]
+ },
+ {
+  "id": "ca04c7890e8ab29d",
+  "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+  "topic": "bitcoin",
+  "story": "doge-bridge-exploit",
+  "score": 7,
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "Concrete security breach with a specific protocol, an eye-catching mint figure, and a named source, though the $5M haul keeps it below frontier-shifting.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+    "published": "Sun, 20 Dec 2026 21:13:10 +0000"
+   }
+  ]
+ }
+]
