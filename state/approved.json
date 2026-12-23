@@ -1,37 +1,49 @@
 [
  {
-  "id": "722b21cd11206fe6",
-  "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of \u2018systemic risk\u2019",
-  "topic": "bitcoin",
-  "story": "hashstone-quantum-debate",
+  "id": "945597f48594e545",
+  "title": "Opus 5.6 and Sonnet 5.6",
+  "topic": "both",
+  "story": "claude-5-6-release",
   "score": 8,
-  "raw_score": 8,
-  "weight": 1.0,
-  "reason": "An open clash between competing Bitcoin quantum-safety proposals with a named co-author warning of systemic risk is a significant protocol-level development for Bitcoin readers.",
+  "raw_score": 9,
+  "weight": 0.9,
+  "reason": "Release of new frontier models from Anthropic is a major AI development.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-    "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
-    "published": "Sun, 20 Dec 2026 18:12:08 +0000"
+    "source": "hn",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "summary": "<p>System card: <a href=\"https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50995718\">https://news.ycombinator.com/item?id=50995718</a></p> <p>Points: 893</p> <p># Comments: 1045</p>",
+    "published": "Mon, 21 Dec 2026 19:36:02 +0000"
+   },
+   {
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "summary": "Pricing will remain the same for both models.",
+    "published": "Mon, 21 Dec 2026 19:30:00 +0000"
+   },
+   {
+    "source": "hn",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "summary": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Dec/21/claude-5-6/\">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999634\">https://news.ycombinator.com/item?id=50999634</a></p> <p>Points: 552</p> <p># Comments: 83</p>",
+    "published": "Tue, 22 Dec 2026 00:09:39 +0000"
    }
   ]
  },
  {
-  "id": "ca04c7890e8ab29d",
-  "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-  "topic": "bitcoin",
-  "story": "doge-bridge-exploit",
+  "id": "3dba3987313eb997",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "topic": "ai",
+  "story": "openai-cyber-model",
   "score": 7,
-  "raw_score": 7,
-  "weight": 1.0,
-  "reason": "Concrete security breach with a specific protocol, an eye-catching mint figure, and a named source, though the $5M haul keeps it below frontier-shifting.",
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "OpenAI releasing a specialized cybersecurity model is a significant product and policy shift.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-    "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
-    "published": "Sun, 20 Dec 2026 21:13:10 +0000"
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "published": "Mon, 21 Dec 2026 21:35:40 +0000"
    }
   ]
  }
