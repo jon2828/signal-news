@@ -1,49 +1,49 @@
 [
  {
-  "id": "945597f48594e545",
-  "title": "Opus 5.6 and Sonnet 5.6",
-  "topic": "both",
-  "story": "claude-5-6-release",
-  "score": 8,
-  "raw_score": 9,
-  "weight": 0.9,
-  "reason": "Release of new frontier models from Anthropic is a major AI development.",
+  "id": "aeb6ccc70b9b6bc6",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "topic": "ai",
+  "story": "gpt-6-3-astra",
+  "score": 7,
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "New frontier model release (GPT-6.3 Astra) with specific enterprise focus, significant for AI industry.",
   "sources": [
    {
-    "source": "hn",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "summary": "<p>System card: <a href=\"https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</a></p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50995718\">https://news.ycombinator.com/item?id=50995718</a></p> <p>Points: 893</p> <p># Comments: 1045</p>",
-    "published": "Mon, 21 Dec 2026 19:36:02 +0000"
-   },
-   {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "summary": "Pricing will remain the same for both models.",
-    "published": "Mon, 21 Dec 2026 19:30:00 +0000"
-   },
-   {
-    "source": "hn",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "summary": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Dec/21/claude-5-6/\">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999634\">https://news.ycombinator.com/item?id=50999634</a></p> <p>Points: 552</p> <p># Comments: 83</p>",
-    "published": "Tue, 22 Dec 2026 00:09:39 +0000"
+    "source": "openai",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+    "published": "Tue, 22 Dec 2026 19:00:00 GMT"
    }
   ]
  },
  {
-  "id": "3dba3987313eb997",
-  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-  "topic": "ai",
-  "story": "openai-cyber-model",
+  "id": "84dc53f964ec4c8c",
+  "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+  "topic": "bitcoin",
+  "story": "anthropic-post-quantum-notes",
   "score": 7,
-  "raw_score": 8,
-  "weight": 0.9,
-  "reason": "OpenAI releasing a specialized cybersecurity model is a significant product and policy shift.",
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "A frontier lab publishing post-quantum research notes with a clear, sourced 25% Zcash move and three independent sources is a notable AI-crypto intersection event.",
   "sources": [
    {
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "published": "Mon, 21 Dec 2026 21:35:40 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+    "summary": "Zcash rallied",
+    "published": "Tue, 22 Dec 2026 21:25:07 +0000"
+   },
+   {
+    "source": "hn",
+    "url": "https://github.com/anthropics/crypto-notes/tree/main",
+    "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/crypto-notes/tree/main\">https://github.com/anthropics/crypto-notes/tree/main</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014616\">https://news.ycombinator.com/item?id=51014616</a></p> <p>Points: 10</p> <p># Comments: 1</p>",
+    "published": "Tue, 22 Dec 2026 22:11:17 +0000"
+   },
+   {
+    "source": "hn",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/crypto-notes\">https://github.com/anthropics/crypto-notes</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012335\">https://news.ycombinator.com/item?id=51012335</a></p> <p>Points: 103</p> <p># Comments: 41</p>",
+    "published": "Tue, 22 Dec 2026 19:56:29 +0000"
    }
   ]
  }
