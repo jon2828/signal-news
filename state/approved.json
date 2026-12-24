@@ -1,37 +1,43 @@
 [
  {
-  "id": "5bc965fbf3e54946",
-  "title": "Google got Gemini back to the frontier",
-  "topic": "both",
-  "story": "gemini-frontier-return",
+  "id": "4d07341df53f4aa0",
+  "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+  "topic": "bitcoin",
+  "story": "china-mining-rigs",
   "score": 7,
   "raw_score": 8,
   "weight": 0.9,
-  "reason": "Significant frontier model development from Google DeepMind indicating a shift in competitive landscape.",
+  "reason": "Major regulatory action targeting Bitcoin mining hardware production, a significant supply-side development.",
   "sources": [
    {
-    "source": "hn",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012173\">https://news.ycombinator.com/item?id=51012173</a></p> <p>Points: 124</p> <p># Comments: 43</p>",
-    "published": "Tue, 22 Dec 2026 19:47:35 +0000"
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg\" alt=\"China takes another swing at Bitcoin mining, this time targets rig production\" class=\"type:primaryImage\"></p><p>China\u2019s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.</p>",
+    "published": "Wed, 23 Dec 2026 09:00:17 +0000"
    }
   ]
  },
  {
-  "id": "d85435d8cb4c8b19",
-  "title": "Ethereum Foundation tests whether AI can handle the network\u2019s future upgrades",
-  "topic": "bitcoin",
-  "story": "ethereum-ai-upgrades",
+  "id": "11af01232ac10b2f",
+  "title": "A Sonnet for Another Machine",
+  "topic": "ai",
+  "story": "openai-agent-behavior",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "Ethereum Foundation benchmarking 17 AI models across core clients sits exactly at the AI-crypto intersection with a named, primary source.",
+  "reason": "Frontier-lab research on surprising multi-agent behavior with direct alignment implications, corroborated by two sources, is clearly publishable.",
   "sources": [
    {
-    "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-    "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
-    "published": "Wed, 23 Dec 2026 14:55:49 +0000"
+    "source": "openai",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   },
+   {
+    "source": "hn",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "summary": "<p>Article URL: <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">https://openai.com/index/surprising-agent-behavior-in-eim1/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51032133\">https://news.ycombinator.com/item?id=51032133</a></p> <p>Points: 407</p> <p># Comments: 400</p>",
+    "published": "Thu, 24 Dec 2026 02:13:48 +0000"
    }
   ]
  }
