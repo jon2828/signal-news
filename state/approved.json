@@ -1,49 +1,37 @@
 [
  {
-  "id": "aeb6ccc70b9b6bc6",
-  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-  "topic": "ai",
-  "story": "gpt-6-3-astra",
+  "id": "5bc965fbf3e54946",
+  "title": "Google got Gemini back to the frontier",
+  "topic": "both",
+  "story": "gemini-frontier-return",
   "score": 7,
-  "raw_score": 7,
-  "weight": 1.0,
-  "reason": "New frontier model release (GPT-6.3 Astra) with specific enterprise focus, significant for AI industry.",
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "Significant frontier model development from Google DeepMind indicating a shift in competitive landscape.",
   "sources": [
    {
-    "source": "openai",
-    "url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
-    "published": "Tue, 22 Dec 2026 19:00:00 GMT"
+    "source": "hn",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012173\">https://news.ycombinator.com/item?id=51012173</a></p> <p>Points: 124</p> <p># Comments: 43</p>",
+    "published": "Tue, 22 Dec 2026 19:47:35 +0000"
    }
   ]
  },
  {
-  "id": "84dc53f964ec4c8c",
-  "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+  "id": "d85435d8cb4c8b19",
+  "title": "Ethereum Foundation tests whether AI can handle the network\u2019s future upgrades",
   "topic": "bitcoin",
-  "story": "anthropic-post-quantum-notes",
+  "story": "ethereum-ai-upgrades",
   "score": 7,
   "raw_score": 7,
   "weight": 1.0,
-  "reason": "A frontier lab publishing post-quantum research notes with a clear, sourced 25% Zcash move and three independent sources is a notable AI-crypto intersection event.",
+  "reason": "Ethereum Foundation benchmarking 17 AI models across core clients sits exactly at the AI-crypto intersection with a named, primary source.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-    "summary": "Zcash rallied",
-    "published": "Tue, 22 Dec 2026 21:25:07 +0000"
-   },
-   {
-    "source": "hn",
-    "url": "https://github.com/anthropics/crypto-notes/tree/main",
-    "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/crypto-notes/tree/main\">https://github.com/anthropics/crypto-notes/tree/main</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014616\">https://news.ycombinator.com/item?id=51014616</a></p> <p>Points: 10</p> <p># Comments: 1</p>",
-    "published": "Tue, 22 Dec 2026 22:11:17 +0000"
-   },
-   {
-    "source": "hn",
-    "url": "https://github.com/anthropics/crypto-notes",
-    "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/crypto-notes\">https://github.com/anthropics/crypto-notes</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012335\">https://news.ycombinator.com/item?id=51012335</a></p> <p>Points: 103</p> <p># Comments: 41</p>",
-    "published": "Tue, 22 Dec 2026 19:56:29 +0000"
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+    "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
+    "published": "Wed, 23 Dec 2026 14:55:49 +0000"
    }
   ]
  }
