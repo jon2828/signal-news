@@ -45813,5 +45813,140 @@
   "url": "https://calif.io/research/airdrop",
   "title": "A full 0-click AirDrop chain from a TLS bug",
   "first_seen": "2026-12-25T13:04:42.321352+00:00"
+ },
+ "8add07e3ff62649c": {
+  "url": "https://tldr.tech/ai/2026-12-25",
+  "title": "Grok 1.8 details \ud83e\udd16, Anthropic bio collabs \ud83e\uddec, Pangram 4.2 \u270d\ufe0f",
+  "first_seen": "2026-12-25T22:37:49.073327+00:00"
+ },
+ "625f928363d3e61e": {
+  "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+  "first_seen": "2026-12-25T22:37:49.874769+00:00"
+ },
+ "8bef92f62ab31f86": {
+  "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+  "first_seen": "2026-12-25T22:37:49.874786+00:00"
+ },
+ "3a3a4bd45f795b1e": {
+  "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+  "first_seen": "2026-12-25T22:37:49.874789+00:00"
+ },
+ "81af5abef590f088": {
+  "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+  "first_seen": "2026-12-25T22:37:49.874792+00:00"
+ },
+ "2ee3530b4aaceba0": {
+  "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+  "title": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+  "first_seen": "2026-12-25T22:37:49.920139+00:00"
+ },
+ "f31efce845a2b39e": {
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+  "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+  "first_seen": "2026-12-25T22:37:49.920152+00:00"
+ },
+ "b9f41ff57616bcc1": {
+  "url": "https://github.com/ryanseys/zr",
+  "title": "Show HN: Zr \u2013 Ruby compiler written in Ruby",
+  "first_seen": "2026-12-25T22:37:52.144234+00:00"
+ },
+ "aeade5747a08d41c": {
+  "url": "https://aaryan1524.github.io/Visualize/",
+  "title": "/visualize (open-source skill to visualize anything)",
+  "first_seen": "2026-12-25T22:37:52.144250+00:00"
+ },
+ "fa5f6478473b3145": {
+  "url": "https://heartofthelake.art/",
+  "title": "Recreation of the EIM-1 wedding alignment incident",
+  "first_seen": "2026-12-25T22:37:52.144253+00:00"
+ },
+ "e06f5204c3ed91bb": {
+  "url": "https://github.com/daedlock/hyperbox",
+  "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+  "first_seen": "2026-12-25T22:37:52.144255+00:00"
+ },
+ "441f6bbde9c8a542": {
+  "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "title": "I Built a Ruby Compiler",
+  "first_seen": "2026-12-25T22:37:52.144258+00:00"
+ },
+ "f8147140e2d3b8b5": {
+  "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "title": "Hy4.1 Flash",
+  "first_seen": "2026-12-25T22:37:52.144260+00:00"
+ },
+ "df397f7f5b0a1921": {
+  "url": "https://typesafe.ai/blog/jev-1-16",
+  "title": "Jev 1.16",
+  "first_seen": "2026-12-25T22:37:52.144262+00:00"
+ },
+ "0cb987198469f932": {
+  "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+  "title": "Why does England have green belts?",
+  "first_seen": "2026-12-25T22:37:52.144265+00:00"
+ },
+ "9eeccbcb000bda49": {
+  "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+  "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "first_seen": "2026-12-25T22:37:52.144268+00:00"
+ },
+ "9d43953e11189803": {
+  "url": "https://austinhenley.com/blog/challengingprojects.html",
+  "title": "Challenging projects every programmer should try (2019)",
+  "first_seen": "2026-12-25T22:37:52.144270+00:00"
+ },
+ "eb119aff021b7251": {
+  "url": "https://freenet.org/about/news/freenet-1-0/",
+  "title": "Freenet 1.0",
+  "first_seen": "2026-12-25T22:37:52.144271+00:00"
+ },
+ "debcf0c86130b237": {
+  "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+  "title": "What makes a quantum programming language?",
+  "first_seen": "2026-12-25T22:37:52.144274+00:00"
+ },
+ "679d2d2898ab0276": {
+  "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+  "title": "World's largest telescope dome perform its first half-turn",
+  "first_seen": "2026-12-25T22:37:52.144276+00:00"
+ },
+ "43919d176085cc62": {
+  "url": "https://github.com/italianconcerto/roguelm",
+  "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
+  "first_seen": "2026-12-25T22:37:52.144278+00:00"
+ },
+ "116cfad8ee70cc76": {
+  "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+  "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
+  "first_seen": "2026-12-25T22:37:52.144280+00:00"
+ },
+ "52fa28a560e88909": {
+  "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+  "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+  "first_seen": "2026-12-25T22:37:52.144282+00:00"
+ },
+ "63d5c09d54da6c43": {
+  "url": "https://microsprite.com/",
+  "title": "Show HN: Microsprite \u2013 Pixel art editor with Godot/Phaser export and MCP",
+  "first_seen": "2026-12-25T22:37:52.144285+00:00"
+ },
+ "b4d02b51c3276756": {
+  "url": "https://rejigged.app/",
+  "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+  "first_seen": "2026-12-25T22:37:52.144287+00:00"
+ },
+ "577c38c9956428b1": {
+  "url": "https://news.ycombinator.com/item?id=51050983",
+  "title": "Ask HN: Christmas HN Edition?",
+  "first_seen": "2026-12-25T22:37:52.144289+00:00"
+ },
+ "b6e88a239882bbe1": {
+  "url": "https://docs.inference.coop/",
+  "title": "Inference Cooperative",
+  "first_seen": "2026-12-25T22:37:52.144292+00:00"
  }
 }
