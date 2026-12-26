@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "a5a638c276e083b0",
+  "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
+  "topic": "bitcoin",
+  "story": "binance-nk-breach",
+  "score": 9,
+  "raw_score": 9,
+  "weight": 1.0,
+  "reason": "State-sponsored breach of a major exchange's executives tied to a $6.3 billion theft, sourced to WSJ \u2014 a major security breach with named sourcing.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+    "published": "Sat, 26 Dec 2026 19:09:56 +0000"
+   }
+  ]
+ },
+ {
+  "id": "41a75fb43d1a0c97",
+  "title": "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data",
+  "topic": "bitcoin",
+  "story": "coinbase-christmas-hack",
+  "score": 8,
+  "raw_score": 8,
+  "weight": 1.0,
+  "reason": "Large confirmed-scale theft from a top exchange backed by onchain data, though single-source and partially inferential.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+    "published": "Sat, 26 Dec 2026 18:12:39 +0000"
+   }
+  ]
+ }
+]
