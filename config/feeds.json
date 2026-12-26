@@ -23,11 +23,12 @@
       "weight": 1.1
     },
     {
-      "enabled": true,
+      "enabled": false,
       "name": "coindesk",
       "topic": "bitcoin",
       "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-      "weight": 1.0
+      "weight": 1.0,
+      "note": "Vercel bot mitigation: HTTP 429 on every run since 2026-12-07 (39 failures). Tested 2026-12-26 from hermes: 1 in 3 requests got 200, the rest 429 - not reliable. Retest before re-enabling; bitcoinmagazine is the replacement."
     },
     {
       "enabled": true,
@@ -58,11 +59,12 @@
       "weight": 0.9
     },
     {
-      "enabled": true,
+      "enabled": false,
       "name": "venturebeat-ai",
       "topic": "ai",
       "url": "https://venturebeat.com/category/ai/feed/",
-      "weight": 0.9
+      "weight": 0.9,
+      "note": "HTTP 429 on every run since 2026-09-29 (188 failures, 3 months). Dead feed - do not re-enable without a fresh test."
     },
     {
       "enabled": true,
@@ -87,12 +89,12 @@
       "note": "404 in live test 2026-09-29. Candidate replacement: https://github.com/bitcoin/bitcoin/releases.atom (also failed via extraction backend; retest from GitHub Actions, different network path)."
     },
     {
-      "enabled": false,
+      "enabled": true,
       "name": "bitcoinmagazine",
       "topic": "bitcoin",
       "url": "https://bitcoinmagazine.com/feed",
       "weight": 1.0,
-      "note": "fetch error in live test 2026-09-29; site may block non-browser agents. Retest with browser User-Agent from Actions."
+      "note": "Re-enabled 2026-12-26: live test returned 200 (was disabled 2026-09-29 on a fetch error). Replaces coindesk."
     },
     {
       "enabled": false,
