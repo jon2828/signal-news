@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "id": "d5eed9736cce90ac",
+  "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+  "topic": "bitcoin",
+  "story": "mining-difficulty-down-year",
+  "score": 7,
+  "raw_score": 7,
+  "weight": 1.0,
+  "reason": "First-ever down year in mining difficulty with an all-time-low miner revenue figure sourced to Luxor, plus a material miners-to-AI pivot angle relevant to both beats.",
+  "sources": [
+   {
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+    "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+    "published": "Sun, 27 Dec 2026 21:20:35 +0000"
+   }
+  ]
+ }
+]
