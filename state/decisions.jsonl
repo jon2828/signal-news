@@ -11156,3 +11156,11 @@
 {"ts": "2026-12-31T13:56:05.472935+00:00", "action": "published", "detail": "{\"file\": \"2026-12-31-us-agencies-flag-aithreatened-crypto-algorithms-push-for-qua-2b559103.md\", \"verdict\": \"rewrite\", \"reason\": \"Contains speculative statement presented as fact about AI confidence driving NIST timeline and vague concluding language.\"}"}
 {"ts": "2026-12-31T13:56:06.037980+00:00", "action": "announced", "detail": "{\"file\": \"2026-12-31-nsa-and-partners-push-urgent-shift-from-vulnerable-ellipticc-668baf56\", \"post_id\": \"2138635307633221735\", \"text\": \"NSA and partners push urgent shift from vulnerable elliptic\\u2011curve crypto\"}"}
 {"ts": "2026-12-31T13:56:06.248221+00:00", "action": "announced", "detail": "{\"file\": \"2026-12-31-us-agencies-flag-aithreatened-crypto-algorithms-push-for-qua-2b559103\", \"post_id\": \"2138635308442829093\", \"text\": \"US agencies flag AI\\u2011threatened crypto algorithms, push for quantum\\u2011resistant upgrades\"}"}
+{"ts": "2026-12-31T23:18:06.825811+00:00", "action": "feed_failed", "detail": "{\"feed\": \"coindesk\", \"error\": \"HTTPError: HTTP Error 429: Too Many Requests\"}"}
+{"ts": "2026-12-31T23:18:06.825879+00:00", "action": "feed_failed", "detail": "{\"feed\": \"venturebeat-ai\", \"error\": \"HTTPError: HTTP Error 429: Too Many Requests\"}"}
+{"ts": "2026-12-31T23:18:06.872885+00:00", "action": "dedupe", "detail": "35 items -> 54 candidates"}
+{"ts": "2026-12-31T23:18:06.918309+00:00", "action": "triage_skipped", "detail": "daily cap reached (2 posts today)"}
+{"ts": "2026-12-31T23:18:07.403777+00:00", "action": "write_provider_failed", "detail": "openrouter:moonshotai/kimi-k3: HTTPError: HTTP Error 402: Payment Required"}
+{"ts": "2026-12-31T23:18:10.122355+00:00", "action": "write_skipped_duplicate", "detail": "{\"id\": \"668baf567c9ffdb2\", \"title\": \"NSA and partners push urgent post\\u2011quantum shift for Bitcoin\\u2011linked curves\"}"}
+{"ts": "2026-12-31T23:18:10.390908+00:00", "action": "write_provider_failed", "detail": "openrouter:moonshotai/kimi-k3: HTTPError: HTTP Error 402: Payment Required"}
+{"ts": "2026-12-31T23:18:12.943926+00:00", "action": "write_skipped_duplicate", "detail": "{\"id\": \"2b55910352f6af57\", \"title\": \"US agencies warn AI could break key crypto algorithms\"}"}
