@@ -1,19 +1,37 @@
 [
  {
-  "id": "b52ac6c50c0c7169",
-  "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency \u2018acted unlawfully\u2019",
+  "id": "668baf567c9ffdb2",
+  "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
   "topic": "bitcoin",
-  "story": "cftc-perpetuals-ruling",
+  "story": "nsa-ai-crypto-risk",
   "score": 8,
   "raw_score": 8,
   "weight": 1.0,
-  "reason": "A federal judge halting a CFTC approval and calling the agency unlawful is a significant regulatory verdict with direct consequences for crypto derivatives.",
+  "reason": "NSA follow-up urging urgent post-quantum migration adds critical urgency and detail to the AI/crypto security threat.",
   "sources": [
    {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-    "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-    "published": "Tue, 29 Dec 2026 18:54:26 +0000"
+    "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+    "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
+    "published": "Thu, 31 Dec 2026 07:42:59 +0000"
+   }
+  ]
+ },
+ {
+  "id": "2b55910352f6af57",
+  "title": "NSA names cryptographic algorithms at risk from AI advances",
+  "topic": "bitcoin",
+  "story": "nsa-ai-crypto-risk",
+  "score": 7,
+  "raw_score": 8,
+  "weight": 0.9,
+  "reason": "NSA identifying cryptographic algorithms at risk from AI advances is a major frontier-shifting security development.",
+  "sources": [
+   {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg\" alt=\"NSA names cryptographic algorithms at risk from AI advances\" class=\"type:primaryImage\"></p><p>Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum\u2019s planned move to quantum-resistant validator signatures.</p>",
+    "published": "Wed, 30 Dec 2026 23:26:58 +0000"
    }
   ]
  }
