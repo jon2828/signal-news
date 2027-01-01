@@ -1,37 +1,43 @@
 [
  {
-  "id": "668baf567c9ffdb2",
-  "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+  "id": "3291b4fa40500075",
+  "title": "Trump signs law banning war, death bets on US prediction markets: Report",
   "topic": "bitcoin",
-  "story": "nsa-ai-crypto-risk",
+  "story": "prediction-market-ban",
   "score": 8,
-  "raw_score": 8,
-  "weight": 1.0,
-  "reason": "NSA follow-up urging urgent post-quantum migration adds critical urgency and detail to the AI/crypto security threat.",
+  "raw_score": 9,
+  "weight": 0.9,
+  "reason": "A signed federal law regulating prediction markets is a major regulatory shift with direct implications for crypto-adjacent financial instruments.",
   "sources": [
    {
+    "source": "cointelegraph",
+    "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg\" alt=\"Trump signs law banning war, death bets on US prediction markets: Report\" class=\"type:primaryImage\"></p><p>Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law\u2019s reach.</p>",
+    "published": "Wed, 30 Dec 2026 22:11:27 +0000"
+   },
+   {
     "source": "theblock",
-    "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-    "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
-    "published": "Thu, 31 Dec 2026 07:42:59 +0000"
+    "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+    "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+    "published": "Wed, 30 Dec 2026 19:13:50 +0000"
    }
   ]
  },
  {
-  "id": "2b55910352f6af57",
-  "title": "NSA names cryptographic algorithms at risk from AI advances",
+  "id": "6917134645dc39eb",
+  "title": "\u2018All done behind the scenes\u2019: Vitalik Buterin details Ethereum\u2019s planned switch to quantum-safe wallets",
   "topic": "bitcoin",
-  "story": "nsa-ai-crypto-risk",
-  "score": 7,
+  "story": "ethereum-quantum-upgrade",
+  "score": 8,
   "raw_score": 8,
-  "weight": 0.9,
-  "reason": "NSA identifying cryptographic algorithms at risk from AI advances is a major frontier-shifting security development.",
+  "weight": 1.0,
+  "reason": "Vitalik Buterin detailing the specific technical implementation of quantum-safe wallets is a major protocol development.",
   "sources": [
    {
-    "source": "cointelegraph",
-    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg\" alt=\"NSA names cryptographic algorithms at risk from AI advances\" class=\"type:primaryImage\"></p><p>Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum\u2019s planned move to quantum-resistant validator signatures.</p>",
-    "published": "Wed, 30 Dec 2026 23:26:58 +0000"
+    "source": "theblock",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+    "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+    "published": "Wed, 30 Dec 2026 22:00:42 +0000"
    }
   ]
  }
