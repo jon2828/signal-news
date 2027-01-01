@@ -11235,3 +11235,11 @@
 {"ts": "2027-01-01T14:32:36.154723+00:00", "action": "published", "detail": "{\"file\": \"2027-01-01-trump-signs-law-banning-war-and-death-bets-on-us-prediction-3291b4fa.md\", \"verdict\": \"rewrite\", \"reason\": \"The post includes an unsupported factual claim that several states have sued the CFTC, which is not found in the source material.\"}"}
 {"ts": "2027-01-01T14:32:36.747519+00:00", "action": "announced", "detail": "{\"file\": \"2027-01-01-ethereum-plans-singletransaction-switch-to-quantumsafe-walle-69171346\", \"post_id\": \"2139006883981570317\", \"text\": \"Ethereum plans single\\u2011transaction switch to quantum\\u2011safe wallets\"}"}
 {"ts": "2027-01-01T14:32:36.931119+00:00", "action": "announced", "detail": "{\"file\": \"2027-01-01-trump-signs-law-banning-war-and-death-bets-on-us-prediction-3291b4fa\", \"post_id\": \"2139006884786966589\", \"text\": \"Trump signs law banning war and death bets on US prediction markets\"}"}
+{"ts": "2027-01-01T23:24:58.970764+00:00", "action": "feed_failed", "detail": "{\"feed\": \"coindesk\", \"error\": \"HTTPError: HTTP Error 429: Too Many Requests\"}"}
+{"ts": "2027-01-01T23:24:58.970833+00:00", "action": "feed_failed", "detail": "{\"feed\": \"venturebeat-ai\", \"error\": \"HTTPError: HTTP Error 429: Too Many Requests\"}"}
+{"ts": "2027-01-01T23:24:59.016421+00:00", "action": "dedupe", "detail": "28 items -> 42 candidates"}
+{"ts": "2027-01-01T23:24:59.063240+00:00", "action": "triage_skipped", "detail": "daily cap reached (2 posts today)"}
+{"ts": "2027-01-01T23:24:59.697371+00:00", "action": "write_provider_failed", "detail": "openrouter:moonshotai/kimi-k3: HTTPError: HTTP Error 402: Payment Required"}
+{"ts": "2027-01-01T23:25:02.623088+00:00", "action": "write_skipped_duplicate", "detail": "{\"id\": \"3291b4fa40500075\", \"title\": \"Trump signs DEATH BETS Act, but offshore markets stay open\"}"}
+{"ts": "2027-01-01T23:25:02.887635+00:00", "action": "write_provider_failed", "detail": "openrouter:moonshotai/kimi-k3: HTTPError: HTTP Error 402: Payment Required"}
+{"ts": "2027-01-01T23:25:06.109075+00:00", "action": "write_skipped_duplicate", "detail": "{\"id\": \"6917134645dc39eb\", \"title\": \"Ethereum plans single\\u2011transaction switch to quantum\\u2011safe wallets\"}"}
